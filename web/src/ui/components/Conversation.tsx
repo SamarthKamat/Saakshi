@@ -60,7 +60,13 @@ function MessageView({ m, lang, subtitles, ev, pack }: { m: Message; lang: Lang;
               ? <span className="sk-claude-tag">read on device + Claude in {((meta.latency_ms as number) / 1000).toFixed(1)} s</span>
               : <span>read on device in {String(meta.latency_ms)} ms</span>
           ) : null}
-          {typeof meta.by === 'string' ? <span className="sk-claude-tag">{lang === 'hi' ? 'Claude ने समझा · आपकी पुष्टि ज़रूरी' : 'understood by Claude · needs your yes'}</span> : null}
+          {typeof meta.by === 'string' ? (
+            <span className="sk-claude-tag">
+              {m.kind === 'confirm'
+                ? lang === 'hi' ? 'Claude ने समझा · आपकी पुष्टि ज़रूरी' : 'understood by Claude · needs your yes'
+                : lang === 'hi' ? 'Claude ने जाँचा' : 'checked by Claude'}
+            </span>
+          ) : null}
         </div>
       </div>
     </div>
