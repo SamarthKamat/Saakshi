@@ -68,6 +68,12 @@ npm run eval
 
 `npm run dev` starts the app at `localhost:5173`, `npm test` runs the 191 tests and `npm run eval` rewrites `eval/results.json` and `eval/REPORT.md`.
 
+### Deploy your own copy
+
+The web app builds to a static site with no server, so it can run on any static host. `render.yaml` describes it for Render: build `npm ci && npm run build` in `web/`, publish `web/dist`, Node 22.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/SamarthKamat/Saakshi)
+
 ## How the code is organised
 
 | Folder | What is in it |
