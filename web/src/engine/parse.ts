@@ -263,9 +263,11 @@ export function parseUtterance(raw: string, pack: TaskPack, opts: ParseOptions):
         cueIndex = t.i;
       }
     }
-    // A bare "haan" / "nahi" answers the question only when nothing else was named.
+    // A bare "haan" / "nahi" answers the question only when nothing else was named. While a value is
+    // being read back it answers the read-back ("is that correct?"), never the field itself: read as
+    // the value, "haan" to "cable damage: no" would record damage.
     const boolFocus = unlabelled.filter((x) => x.type === 'boolean');
-    if (value === undefined && !isLabelled && labelled.length === 0 && (boolFocus.length === 1 || opts.confirming === f.id) && (intents.has('yes') || intents.has('no'))) {
+    if (value === undefined && !isLabelled && labelled.length === 0 && !opts.confirming && boolFocus.length === 1 && (intents.has('yes') || intents.has('no'))) {
       value = intents.has('yes');
       quote = tokens.join(' ');
     }

@@ -231,4 +231,18 @@ describe('unseen scenarios', () => {
     expect(field(p, 'old_meter_serial').status).toBe('corroborated');
     expect(said(p.state).some((l) => l.startsWith('Matches the photo'))).toBe(true);
   }, T);
+
+  it('takes "haan" to a yes/no read-back as "that is right", not as "yes, there is damage"', async () => {
+    // a noisy street: the observation is heard at low confidence, so it is read back before it counts
+    const p = await play('smart-meter-install', [...SM_IDENTIFY, ...SM_READING, say('service cable mein koi damage nahi hai', 0.6), say('haan')], 'en');
+    expect(said(p.state)).toContain('I heard service cable damage: no. Is that correct? Say yes or no.');
+    expect(field(p, 'cable_damage').value).toBe(false);
+    expect(p.state.escalations.filter((e) => e.status === 'open')).toEqual([]);
+  }, T);
+
+  it('takes "nahi" to a yes/no read-back as "that is wrong", and asks again', async () => {
+    const p = await play('smart-meter-install', [...SM_IDENTIFY, ...SM_READING, say('earth wire juda hua hai', 0.6), say('nahi')], 'en');
+    expect(field(p, 'earth_wire_present').value).toBeUndefined();
+    expect(said(p.state).at(-1)).toBe('OK. Please say the earth wire connected again.');
+  }, T);
 });

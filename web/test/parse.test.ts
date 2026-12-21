@@ -65,6 +65,16 @@ describe('negation and booleans', () => {
     expect(parse(sm, 'nahi', 'site_observations', { focus: ['tamper_signs'] }).values).toEqual({ tamper_signs: false });
   });
 
+  it('leaves a bare "haan" or "nahi" to the read-back while a value is being read back', () => {
+    // "haan" to "service cable damage: no. Is that correct?" says the read-back is right, not that the cable is damaged
+    expect(parse(sm, 'haan', 'site_observations', { focus: ['cable_damage'], confirming: 'cable_damage' }).values).toEqual({});
+    expect(parse(sm, 'nahi', 'site_observations', { focus: ['earth_wire_present'], confirming: 'earth_wire_present' }).values).toEqual({});
+    // nor does it answer the step's one yes/no question while a number is being read back
+    expect(parse(sm, 'haan', 'seal_and_supply', { confirming: 'voltage' }).values).toEqual({});
+    // a value the worker puts in words still counts
+    expect(parse(sm, 'cable kati hui hai', 'site_observations', { confirming: 'cable_damage' }).values).toEqual({ cable_damage: true });
+  });
+
   it('reads presence from the cue alone', () => {
     expect(parse(sm, 'koi tampering ke nishaan nahi hain', 'site_observations').values).toEqual({ tamper_signs: false });
     expect(parse(sm, 'bypass wire dikh raha hai', 'site_observations').values).toEqual({ tamper_signs: true });

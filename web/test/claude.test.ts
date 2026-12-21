@@ -79,6 +79,38 @@ describe('Claude reading a worker\'s words', () => {
     expect(analyze(sm, v.s).fields.old_reading.value).toBeUndefined();
   });
 
+  it('takes "haan" to a yes/no read-back as "that is right", whatever the value', () => {
+    const v = visit(sm);
+    v.goto('site_observations');
+    const turn = v.say('sab kuch saaf suthra hai, taar pe koi nishaan nahi, hara peela taar bolt se kasa hua hai, seal bhi salamat hai');
+    expect(v.last().meta).toMatchObject({ notUnderstood: true });
+    v.interpret(turn, [
+      { field: 'cable_damage', value: 'false', quote: 'taar pe koi nishaan nahi' },
+      { field: 'earth_wire_present', value: 'true', quote: 'hara peela taar bolt se kasa hua hai' },
+      { field: 'tamper_signs', value: 'false', quote: 'seal bhi salamat hai' },
+    ]);
+    for (let i = 0; i < 3; i++) {
+      expect(v.last().en).toMatch(/^Claude understood .+: (yes|no)\. Is that correct\?/);
+      v.say('haan');
+    }
+    const a = analyze(sm, v.s).fields;
+    expect([a.cable_damage.value, a.earth_wire_present.value, a.tamper_signs.value]).toEqual([false, true, false]);
+    expect(v.s.claims.map((c) => c.status)).toEqual(['active', 'active', 'active']);
+    // "haan" read as the value would have reported a damaged cable and tampering
+    expect(v.s.escalations.filter((e) => e.status === 'open')).toEqual([]);
+  });
+
+  it('takes "nahi" to a yes/no read-back as "that is wrong", and records nothing', () => {
+    const v = visit(sm);
+    v.goto('site_observations');
+    const turn = v.say('hara peela taar bolt se kasa hua hai');
+    v.interpret(turn, [{ field: 'earth_wire_present', value: 'true' }]);
+    v.say('nahi');
+    expect(v.claims('earth_wire_present').map((c) => c.status)).toEqual(['rejected']);
+    expect(analyze(sm, v.s).fields.earth_wire_present.value).toBeUndefined();
+    expect(v.last().en).toBe('OK. Please say the earth wire connected again.');
+  });
+
   it('asks again in Claude\'s words when the read-back goes unanswered', () => {
     const { v, turn } = unclearReading();
     v.interpret(turn, [{ field: 'old_reading', value: '4527' }]);

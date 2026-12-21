@@ -79,7 +79,7 @@ npm test
 npm run eval
 ```
 
-`npm run dev` starts the app at `localhost:5173`, `npm test` runs the 215 tests and `npm run eval` rewrites `eval/results.json` and `eval/REPORT.md`.
+`npm run dev` starts the app at `localhost:5173`, `npm test` runs the 220 tests and `npm run eval` rewrites `eval/results.json` and `eval/REPORT.md`.
 
 To try the Claude features, start the service in `ai/` with your Anthropic API key, then start the web app pointed at it. From `ai/`:
 
