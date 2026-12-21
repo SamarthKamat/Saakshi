@@ -55,7 +55,12 @@ function MessageView({ m, lang, subtitles, ev, pack }: { m: Message; lang: Lang;
             <span>speech {Math.round((meta.asrConfidence as number) * 100)}%</span>
           ) : null}
           {worker && source !== 'voice' ? <span>typed</span> : null}
-          {typeof meta.latency_ms === 'number' ? <span>read on device in {String(meta.latency_ms)} ms</span> : null}
+          {typeof meta.latency_ms === 'number' ? (
+            String(meta.provider ?? '').includes('claude')
+              ? <span className="sk-claude-tag">read on device + Claude in {((meta.latency_ms as number) / 1000).toFixed(1)} s</span>
+              : <span>read on device in {String(meta.latency_ms)} ms</span>
+          ) : null}
+          {typeof meta.by === 'string' ? <span className="sk-claude-tag">{lang === 'hi' ? 'Claude ने समझा · आपकी पुष्टि ज़रूरी' : 'understood by Claude · needs your yes'}</span> : null}
         </div>
       </div>
     </div>

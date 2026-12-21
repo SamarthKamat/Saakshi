@@ -4,6 +4,7 @@ import type { EvidenceReq } from '../../engine/types';
 import { analyze } from '../../engine/analysis';
 import { useBackend } from '../backend';
 import { captureEvidence } from '../capture';
+import { claudeReady } from '../claude';
 import { CaptureSheet } from '../components/CaptureSheet';
 import { Composer } from '../components/Composer';
 import { CloseJobButton, MobileTabs, SessionMain, SidePanels, useAutosave, useVoice, type ViewPrefs } from '../components/SessionView';
@@ -34,6 +35,7 @@ function LiveSession({ store }: { store: SessionStore }) {
   const [tab, setTab] = useState<'talk' | 'ledger'>('talk');
   const [sheet, setSheet] = useState<{ req?: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [claudeReading, setClaudeReading] = useState(false);
   const [error, setError] = useState('');
   useAutosave(store, backend);
   useVoice(s, prefs.voice);
@@ -49,7 +51,7 @@ function LiveSession({ store }: { store: SessionStore }) {
     setError('');
     try {
       const blob = src.blob ?? (await fetchBlob(src.url!));
-      await captureEvidence(store, backend, req, { blob, name: src.name, sample: src.sample }, now);
+      await captureEvidence(store, backend, req, { blob, name: src.name, sample: src.sample }, now, { claude: claudeReady(), onClaude: setClaudeReading });
       setSheet(null);
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
@@ -72,7 +74,7 @@ function LiveSession({ store }: { store: SessionStore }) {
         />
         <SidePanels store={store} s={s} a={a} />
       </div>
-      {sheet ? <CaptureSheet pack={store.pack} s={s} initialReq={sheet.req} busy={busy} onClose={() => setSheet(null)} onPick={onPick} /> : null}
+      {sheet ? <CaptureSheet pack={store.pack} s={s} initialReq={sheet.req} busy={busy} busyText={claudeReading ? (s.lang === 'hi' ? 'Claude फोटो पढ़ रहा है…' : 'Claude is reading the photo…') : undefined} onClose={() => setSheet(null)} onPick={onPick} /> : null}
     </div>
   );
 }

@@ -1,7 +1,9 @@
 // How the worker talks to the copilot: speech, typing, a photo, or the keypad when speech fails.
 import { useEffect, useRef, useState } from 'react';
-import { Backspace, Camera, DotsNine, Microphone, PaperPlaneRight, Stop, X } from '@phosphor-icons/react';
-import type { SessionState } from '../../engine/types';
+import { Backspace, Camera, DotsNine, Microphone, PaperPlaneRight, Sparkle, Stop, X } from '@phosphor-icons/react';
+import { analyze, isResolved } from '../../engine/analysis';
+import type { FieldDef, SessionState } from '../../engine/types';
+import { claudeReady, interpretSpeech, useClaude } from '../claude';
 import { asrAvailable, listen, type ListenHandle } from '../speech';
 import type { SessionStore } from '../store';
 import { L, UI } from '../ui-text';
@@ -16,6 +18,8 @@ export function Composer({ store, s, onPhoto, now = () => Date.now() }: { store:
   const [keypadOpen, setKeypadOpen] = useState(false);
   const dismissed = useRef<string | undefined>(undefined);
   const handle = useRef<ListenHandle | null>(null);
+  const [claudeTurn, setClaudeTurn] = useState<string | null>(null);
+  useClaude();
 
   useEffect(() => setAsr(asrAvailable()), []);
   useEffect(() => {
@@ -26,6 +30,31 @@ export function Composer({ store, s, onPhoto, now = () => Date.now() }: { store:
   const say = (t: string, source: 'voice' | 'typed', conf?: number, fieldHint?: string) => {
     if (!t.trim() || s.finished) return;
     store.dispatch({ t: 'utterance', at: now(), text: t.trim(), source, asrConfidence: conf, asrProvider: source === 'voice' ? 'web-speech' : undefined, fieldHint });
+    void askClaudeToInterpret();
+  };
+
+  // When the rule-based parser finds no value, Claude gets one try at the same words. What it hears
+  // is read back to the worker and recorded only after a "yes", so it is never a witness on its own.
+  const askClaudeToInterpret = async () => {
+    if (!claudeReady()) return;
+    const st = store.state;
+    const turn = st.turns[st.turns.length - 1];
+    if (!turn || !st.messages.some((m) => m.role === 'copilot' && m.meta?.notUnderstood && m.refs?.includes(turn.id))) return;
+    const pack = store.pack;
+    const step = pack.steps[st.stepIndex];
+    const a = analyze(pack, st);
+    const byId = (id: string) => pack.fields.find((f) => f.id === id);
+    const here = step.fields.map(byId).filter((f): f is FieldDef => !!f);
+    const open = pack.fields.filter((f) => !here.includes(f) && !isResolved(a.fields[f.id]));
+    setClaudeTurn(turn.id);
+    try {
+      const r = await interpretSpeech({ lang: st.lang, text: turn.text, step: { title: step.title.en, prompt: step.prompt.en }, fields: [...here, ...open].slice(0, 16) });
+      store.dispatch({ t: 'interpret', at: now(), turn: turn.id, by: r.model, values: r.values });
+    } catch (e) {
+      setNotice((lang === 'hi' ? 'Claude मदद नहीं कर सका: ' : 'Claude could not help with that: ') + (e instanceof Error ? e.message : String(e)));
+    } finally {
+      setClaudeTurn(null);
+    }
   };
 
   const toggleMic = () => {
@@ -46,6 +75,7 @@ export function Composer({ store, s, onPhoto, now = () => Date.now() }: { store:
   return (
     <>
       {interim ? <div className="sk-interim" aria-live="polite">{interim}</div> : null}
+      {claudeTurn ? <div className="sk-interim sk-claude-line" role="status"><Sparkle size={16} weight="fill" />{lang === 'hi' ? 'Claude समझने की कोशिश कर रहा है…' : 'Claude is reading what you said…'}</div> : null}
       {notice ? <div className="sk-interim" role="status">{notice}</div> : null}
       {keypadOpen ? (
         <Keypad

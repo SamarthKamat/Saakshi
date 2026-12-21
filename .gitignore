@@ -26,3 +26,6 @@ docs/build/video/raw/
 docs/build/video/narration/
 docs/build/video/ov/
 docs/build/video/*.wav
+
+# Claude service build
+ai/dist/

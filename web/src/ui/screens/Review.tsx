@@ -6,6 +6,9 @@ import { compile, identifiers } from '../../engine/expr';
 import { fmtValue, roleLabel } from '../../engine/i18n';
 import type { ClaimValue, Escalation, SessionState } from '../../engine/types';
 import { useBackend, type SessionSummary } from '../backend';
+import { flash } from '../ask';
+import { claudeBuilt } from '../claude';
+import { AskClaude } from '../components/AskClaude';
 import { evidenceSrc } from '../components/Panels';
 import { GateStamp, StatusChip } from '../components/parts';
 import { useStoreFor } from '../load';
@@ -81,6 +84,11 @@ export function Review({ query }: { query?: URLSearchParams }) {
   );
 }
 
+/** Claude's citations to a case on this screen scroll to it; the rest are explained by their tooltip. */
+function jumpToCase(_kind: string, id: string) {
+  flash(document.getElementById(`dx-escalation-${id}`));
+}
+
 function Cases({ store, reviewer, onChange }: { store: SessionStore; reviewer: string; onChange(s: SessionSummary): void }) {
   const backend = useBackend();
   const s = useSessionState(store)!;
@@ -117,6 +125,7 @@ function Cases({ store, reviewer, onChange }: { store: SessionStore; reviewer: s
           <ul className="sk-blockers" style={{ margin: 0 }}>{a.gate.blockers.map((b, i) => <li key={i}><X size={16} color="var(--sk-alert)" /><span>{b.text.en}</span></li>)}</ul>
         </div>
       ) : null}
+      {claudeBuilt() ? <div className="sk-case sk-case-ask"><AskClaude key={store.rec.id} store={store} s={s} onCite={jumpToCase} jumpable={['escalation']} /></div> : null}
       {cases.length === 0 ? <div className="sk-empty"><strong>Nothing for a reviewer</strong>Every fact on this visit has its witnesses and no rule asked for a qualified decision.</div> : null}
       {cases.map((e) => <Case key={e.id} store={store} s={s} a={a} e={e} onDecide={decide} />)}
     </section>
@@ -134,7 +143,7 @@ function Case({ store, s, a, e, onDecide }: { store: SessionStore; s: SessionSta
   const photos = s.evidence.filter((ev) => e.refs.includes(ev.id) || (conflict && conflict.values.some((v) => v.ref === ev.id)));
   const field = conflict ? pack.fields.find((f) => f.id === conflict.field) : undefined;
   return (
-    <article className="sk-case" aria-label={e.title.en}>
+    <article className="sk-case" id={`dx-escalation-${e.id}`} aria-label={e.title.en}>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'flex-start' }}>
         <h3>{e.title.en}</h3>
         <span className="sk-chip" data-tone={open ? 'warn' : e.status === 'accepted' ? 'ok' : 'bad'}>{open ? 'to decide' : e.status === 'revisit' ? 'sent back' : e.status}</span>

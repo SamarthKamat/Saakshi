@@ -10,8 +10,8 @@ import { L, UI } from '../ui-text';
 type Manifest = Record<string, { req: string; truth: Record<string, string | number>; note: string }>;
 const MANIFEST = FIXTURES as Manifest;
 
-export function CaptureSheet({ pack, s, initialReq, busy, onClose, onPick }: {
-  pack: TaskPack; s: SessionState; initialReq?: string; busy: boolean;
+export function CaptureSheet({ pack, s, initialReq, busy, busyText, onClose, onPick }: {
+  pack: TaskPack; s: SessionState; initialReq?: string; busy: boolean; busyText?: string;
   onClose(): void; onPick(req: EvidenceReq, src: { blob?: Blob; url?: string; name: string; sample?: string }): void;
 }) {
   const lang = s.lang;
@@ -51,7 +51,7 @@ export function CaptureSheet({ pack, s, initialReq, busy, onClose, onPick }: {
           <button type="button" className="sk-tool" onClick={() => file.current?.click()} disabled={busy}><FolderOpen size={20} />{L(UI.fromGallery, lang)}</button>
           <input ref={cam} type="file" accept="image/*" capture="environment" hidden onChange={(e) => pickFile(e.target.files?.[0])} />
           <input ref={file} type="file" accept="image/*" hidden onChange={(e) => pickFile(e.target.files?.[0])} />
-          {busy ? <span className="sk-chip" data-tone="warn" role="status">{L(UI.checking, lang)}</span> : null}
+          {busy ? <span className="sk-chip" data-tone={busyText ? 'claude' : 'warn'} role="status">{busyText ?? L(UI.checking, lang)}</span> : null}
         </div>
         <h3 style={{ fontSize: 15, margin: '6px 0 10px' }}>{L(UI.samples, lang)}</h3>
         <div className="sk-samples">

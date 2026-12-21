@@ -71,6 +71,7 @@ export function applyEvent(pack: TaskPack, prev: SessionState | null, ev: Sessio
     case 'utterance': c.advance = true; onUtterance(c, ev, before); break;
     case 'evidence': c.advance = true; onEvidence(c, ev.evidence); break;
     case 'vision': c.advance = true; onVision(c, ev.evidenceId, ev.result); break;
+    case 'interpret': c.advance = true; onInterpret(c, ev); break;
     case 'goto': {
       const i = pack.steps.findIndex((x) => x.id === ev.stepId);
       if (i >= 0) { s.stepIndex = i; announceStep(c); }
@@ -281,12 +282,53 @@ function onUtterance(c: Ctx, ev: Extract<SessionEvent, { t: 'utterance' }>, befo
   // the read-back question is still open and this utterance did not answer it: ask again
   if (pendingConfirm && s.pending?.kind === 'confirm' && s.pending.claimId === pendingConfirm.claimId && !c.touched.has(pendingConfirm.field)) {
     const pc = s.claims.find((x) => x.id === pendingConfirm.claimId);
-    if (pc) { say(c, 'confirm', T.readback(fieldDef(pack, pc.field), pc.value), [pc.id], { field: pc.field }); acted = true; }
+    if (pc) { askReadback(c, pc); acted = true; }
   }
 
   if (!acted) {
     if (!(I.has('yes') || I.has('no'))) bumpFailure(c, failKey);
-    say(c, 'error', T.notUnderstood(step), [turn.id]);
+    say(c, 'error', T.notUnderstood(step), [turn.id], { notUnderstood: true });
+  }
+}
+
+/** marks a claim whose value came from Claude's reading of the worker's words */
+const INTERPRETED = 'interpreted by ';
+
+/** Read a value back for a yes or no. One that Claude found in the worker's words says so. */
+function askReadback(c: Ctx, pc: Claim) {
+  const f = fieldDef(c.pack, pc.field);
+  if (pc.note?.startsWith(INTERPRETED)) say(c, 'confirm', T.interpretReadback(f, pc.value), [pc.id], { field: pc.field, by: pc.note.slice(INTERPRETED.length) });
+  else say(c, 'confirm', T.readback(f, pc.value), [pc.id], { field: pc.field });
+}
+
+function onInterpret(c: Ctx, ev: Extract<SessionEvent, { t: 'interpret' }>) {
+  const { pack, s } = c;
+  const turn = s.turns.find((x) => x.id === ev.turn);
+  if (!turn) return;
+  const source: SourceKind = turn.source === 'voice' ? 'voice' : 'keypad';
+  const heard: Claim[] = [];
+  for (const v of ev.values) {
+    const f = pack.fields.find((x) => x.id === v.field);
+    if (!f || heard.some((h) => h.field === f.id)) continue;
+    const value = coerce(f, String(v.value));
+    if (value === undefined) continue;
+    // the worker already said this value in a way the parser understood
+    if (s.claims.some((x) => x.field === f.id && x.status !== 'superseded' && x.status !== 'rejected' && family(x.source) === 'worker' && agree(f, x.value, value))) continue;
+    const claim: Claim = {
+      id: nid(s, 'c'), field: f.id, value, source, ref: turn.id, quote: v.quote || turn.text,
+      // never more certain than a clear rule-based parse, and always read back
+      confidence: Math.min(turn.asrConfidence, 0.7), at: c.at, status: 'pending_confirmation', note: INTERPRETED + ev.by,
+    };
+    s.claims.push(claim);
+    s.failures[f.id] = 0;
+    c.touched.add(f.id);
+    heard.push(claim);
+  }
+  if (!heard.length) { say(c, 'info', T.interpretNothing(), [turn.id], { by: ev.by }); return; }
+  if (!s.pending) {
+    const first = heard[0];
+    s.pending = { kind: 'confirm', claimId: first.id, field: first.field };
+    askReadback(c, first);
   }
 }
 
@@ -615,7 +657,7 @@ function reconcile(c: Ctx) {
     const pc = s.claims.find((x) => x.status === 'pending_confirmation');
     if (pc) {
       s.pending = { kind: 'confirm', claimId: pc.id, field: pc.field };
-      say(c, 'confirm', T.readback(fieldDef(pack, pc.field), pc.value), [pc.id], { field: pc.field });
+      askReadback(c, pc);
     }
   }
 

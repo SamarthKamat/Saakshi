@@ -5,7 +5,9 @@ import { ArrowRight, CheckCircle, WarningCircle, XCircle } from '@phosphor-icons
 import { validatePack } from '../../engine/packs';
 import type { TaskPack } from '../../engine/types';
 import { PACKS } from '../../taskpacks';
+import { DraftWithClaude } from '../components/DraftWithClaude';
 import { PhraseLab } from '../components/PhraseLab';
+import { claudeBuilt } from '../claude';
 import { useNav } from '../nav';
 import { getStudioDraft, setStudioDraft, setStudioPack } from '../studio-pack';
 
@@ -25,11 +27,13 @@ export function Studio() {
   const load = (p: TaskPack) => edit(JSON.stringify(p, null, 2));
   const tryIt = () => { if (ok && parsed.pack) { setStudioPack(parsed.pack); nav.go('/copilot?pack=studio'); } };
   const pack = ok ? parsed.pack! : null;
+  // what Claude is asked to fix when a draft does not pass the checker
+  const problems = parsed.error ? [`The pack is not valid JSON: ${parsed.error}`] : errors.map((i) => `${i.path}: ${i.message}`);
 
   return (
     <div className="sk-page">
       <h1 className="sk-h1">Task pack studio</h1>
-      <p className="sk-lede">A new job type is a JSON file, not a software release: steps, the facts each step needs, which witnesses count, the rules, and the conclusions a worker may not make. Edit it here, fix what the checker flags, then try it in the copilot.</p>
+      <p className="sk-lede">A new job type is a JSON file, not a software release: steps, the facts each step needs, which witnesses count, the rules, and the conclusions a worker may not make. Edit it here{claudeBuilt() ? ' or have Claude draft it from your SOP' : ''}, fix what the checker flags, then try it in the copilot.</p>
       <div className="sk-studio">
         <section className="sk-panel">
           <div className="sk-panel-head">
@@ -44,10 +48,11 @@ export function Studio() {
           </div>
         </section>
         <div style={{ display: 'grid', gap: 16 }}>
+          <DraftWithClaude text={text} problems={problems} onDraft={edit} />
           <section className="sk-panel">
             <div className="sk-panel-head">
               <h2>Checker</h2>
-              <span className="sk-chip" data-tone={ok ? 'ok' : 'bad'}>{parsed.error ? 'not valid JSON' : ok ? `ready · ${issues.length} warnings` : `${errors.length} errors`}</span>
+              <span className="sk-chip" data-tone={ok ? 'ok' : 'bad'}>{parsed.error ? 'not valid JSON' : ok ? `ready · ${issues.length} warnings` : `${errors.length} ${errors.length === 1 ? 'error' : 'errors'}`}</span>
             </div>
             <div className="sk-panel-body">
               {parsed.error ? <div className="sk-issue"><XCircle size={18} color="var(--sk-alert)" weight="fill" /><span>{parsed.error}</span></div> : null}

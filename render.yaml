@@ -1,9 +1,18 @@
-# Render Blueprint for Saakshi.
+# Render Blueprint for Saakshi: two services.
 #
-# The standalone web app in web/ is a static site: visits, evidence and the
-# hash-chained audit trail stay in the browser, so there is no server to run.
-# To deploy your own copy, use the "Deploy to Render" button in README.md, or
-# Render dashboard > New > Blueprint > pick this repository.
+# saakshi     the web app in web/, a static site. Visits, evidence and the hash-chained audit
+#             trail stay in the browser, so it needs no server and is always on.
+# saakshi-ai  the small Node service in ai/ that calls Claude. It holds the Anthropic API key,
+#             which never reaches the browser. Without it, or without a key, the web app works
+#             as before: photos are read on the device and Claude features stay hidden.
+#
+# To deploy your own copy: Render dashboard > New > Blueprint > pick this repository, or the
+# "Deploy to Render" button in README.md. Render asks for the values marked `sync: false`:
+#   ANTHROPIC_API_KEY  your key from console.anthropic.com (set a monthly spend limit there)
+#   ALLOWED_ORIGINS    the web app's address, e.g. https://saakshi.onrender.com
+#   VITE_AI_URL        the Claude service's address, e.g. https://saakshi-ai.onrender.com
+# Leave VITE_AI_URL empty to deploy the web app without Claude. After changing it, redeploy
+# the web app: the address is built into the page.
 services:
   - type: web
     runtime: static
@@ -14,6 +23,8 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "22"
+      - key: VITE_AI_URL
+        sync: false
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -24,3 +35,29 @@ services:
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=31536000, immutable
+
+  - type: web
+    runtime: node
+    name: saakshi-ai
+    plan: free
+    region: singapore
+    # built from the repository root: the service reads the reference task pack in web/src/taskpacks
+    buildCommand: cd ai && npm ci && npm run build
+    startCommand: node ai/dist/src/server.js
+    healthCheckPath: /health
+    buildFilter:
+      paths:
+        - ai/**
+        - web/src/taskpacks/**
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      # Optional limits; the service's defaults are shown.
+      - key: RATE_PER_10_MIN
+        value: "40"
+      - key: DAILY_LIMIT
+        value: "600"

@@ -68,6 +68,14 @@ export const T = {
         ? `मैंने सुना ${f.label.hi}: ${fmtValue(f, v, l)}${spelled}। सही है? हां या नहीं बोलिए।`
         : `I heard ${f.label.en}: ${fmtValue(f, v, l)}${spelled}. Is that correct? Say yes or no.`;
     }),
+  interpretReadback: (f: FieldDef, v: ClaimValue) =>
+    both((l) => {
+      const spelled = f.type === 'number' || f.type === 'id' ? ` (${spokenDigits(String(v), l)})` : '';
+      return l === 'hi'
+        ? `Claude ने समझा ${f.label.hi}: ${fmtValue(f, v, l)}${spelled}। सही है? हां या नहीं बोलिए।`
+        : `Claude understood ${f.label.en}: ${fmtValue(f, v, l)}${spelled}. Is that correct? Say yes or no.`;
+    }),
+  interpretNothing: () => bi('Claude could not find a value in that either. Please say it again, or use the keypad.', 'Claude को भी इसमें कोई वैल्यू नहीं मिली। कृपया दोबारा बोलिए या कीपैड इस्तेमाल कीजिए।'),
   confirmed: (f: FieldDef, v: ClaimValue) => both((l) => (l === 'hi' ? `पक्का किया: ${f.label.hi} ${fmtValue(f, v, l)}।` : `Confirmed: ${f.label.en} ${fmtValue(f, v, l)}.`)),
   sayAgain: (f: FieldDef) => both((l) => (l === 'hi' ? `ठीक है। ${f.label.hi} दोबारा बोलिए।` : `OK. Please say the ${f.label.en} again.`)),
   implausible: (f: FieldDef, quote: string, expected?: string) =>

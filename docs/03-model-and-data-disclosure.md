@@ -9,7 +9,7 @@ doc_kicker: "EY Techathon 7.0 · Problem statement 2, AI for every worker: Field
 <!-- viz:stats set=disclosure -->
 
 - **No model was trained or fine-tuned** for Saakshi, and **no scraped data** was used anywhere.
-- At run time, every decision (what a value is, whether sources agree, whether a rule passes, whether the job can close) is made by our own deterministic code. The only external models in the running prototype are the browser's own speech recognition and voices.
+- At run time, every decision (what a value is, whether sources agree, whether a rule passes, whether the job can close) is made by our own deterministic code. The external models in the running prototype are the browser's own speech recognition and voices and, where the optional Claude service is set up, **Claude through the Anthropic API**. Claude proposes and explains; it never records a fact or makes a decision on its own (see the Models table).
 - Two open models from Hugging Face were used **only in the evaluation**, to make and transcribe test audio. They are not part of the app.
 - All job data, names, work orders and photos are **synthetic**, made by our own script. The prototype collects no personal data.
 - The demo video's narration was spoken by an open text-to-speech model, **Kokoro-82M**, run on our own machine. Its music and sound effects were **synthesised by our own code**: no samples, stock audio or stock footage.
@@ -22,7 +22,8 @@ doc_kicker: "EY Techathon 7.0 · Problem statement 2, AI for every worker: Field
 | Browser speech synthesis | Prototype, worker's phone | Speaks the copilot's prompts | Browser or operating system voices | The prompt text |
 | `facebook/mms-tts-hin` | Evaluation only | Synthesises Hindi speech for the street-noise test and for the audio samples on the results page | CC-BY-NC-4.0 (non-commercial; used here for a non-commercial prototype evaluation) | Our 32 test sentences |
 | `vasista22/whisper-hindi-small` | Evaluation only | Hindi speech recogniser used to transcribe the noisy test audio | Apache-2.0 | The synthetic test audio |
-| Cloud speech-to-text, Claude vision fallback | Not in the prototype; priced in the cost model as optional production components | Speech for harder audio; reading photos the phone could not read | Provider's commercial terms, chosen by the customer | Only audio or photos the customer sends |
+| Claude, through the Anthropic API (the optional service in `ai/`) | The Render deployment of the prototype, when its service has an API key | Finds values in words the parser could not read, which the worker must then confirm; reads photos the phone could not fully read and answers the pack's yes/no photo checks, with the on-device reading kept when there is one; answers a reviewer's questions from a visit's dossier, with citations checked against the record; drafts task packs from an SOP for a person to check | Anthropic's commercial terms | Only what each feature needs: the unread words and the list of fields they might hold; that photo; the visit's dossier without photos; the SOP text. Nothing is sent when the service is not set up |
+| Cloud speech-to-text | Not in the prototype; priced in the cost model as an optional production component | Speech for harder audio | Provider's commercial terms, chosen by the customer | Only audio the customer sends |
 
 # Our own components (no learned weights)
 

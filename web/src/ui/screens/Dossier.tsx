@@ -7,6 +7,9 @@ import { verifyAudit } from '../../engine/audit';
 import { fmtValue } from '../../engine/i18n';
 import type { SessionEvent } from '../../engine/types';
 import { useBackend, type VerifyResult } from '../backend';
+import { flash } from '../ask';
+import { claudeBuilt } from '../claude';
+import { AskClaude } from '../components/AskClaude';
 import { GateStamp } from '../components/parts';
 import { reasonText } from '../components/Panels';
 import { fixtureUrl } from '../config';
@@ -105,6 +108,11 @@ function DossierView({ store }: { store: SessionStore }) {
   };
 
   const ctx = Object.entries(pack.context).filter(([, v]) => typeof v !== 'object');
+  // Claude's citations jump to the row they name; a photo cited by what the pack asks for jumps to the first such photo.
+  const jump = (kind: string, id: string) => {
+    const ev = kind === 'evidence' && !document.getElementById(`dx-evidence-${id}`) ? s.evidence.find((e) => e.reqId === id) : undefined;
+    flash(document.getElementById(`dx-${kind}-${ev ? ev.id : id}`));
+  };
   return (
     <div className="sk-page">
       <div className="sk-doc">
@@ -144,6 +152,8 @@ function DossierView({ store }: { store: SessionStore }) {
             {d.gate.blockers.length ? <ul className="sk-blockers">{d.gate.blockers.map((b, i) => <li key={i}><SealWarning size={18} color="var(--sk-alert)" /><span>{b.text.en}</span></li>)}</ul> : null}
           </section>
 
+          {claudeBuilt() ? <section className="sk-doc-section sk-doc-ask sk-noprint"><AskClaude store={store} s={s} onCite={jump} /></section> : null}
+
           <section className="sk-doc-section">
             <h2>Facts and their witnesses</h2>
             <div style={{ overflowX: 'auto' }}>
@@ -151,7 +161,7 @@ function DossierView({ store }: { store: SessionStore }) {
                 <thead><tr><th>Fact</th><th>Value</th><th>Status</th><th>Witnesses</th></tr></thead>
                 <tbody>
                   {d.fields.map((f) => (
-                    <tr key={f.id}>
+                    <tr key={f.id} id={`dx-field-${f.id}`}>
                       <td><strong style={{ fontWeight: 550 }}>{f.label}</strong><div className="sk-help">{f.why}</div></td>
                       <td className="sk-mono">{f.value ?? '-'}</td>
                       <td><span className="sk-chip" data-tone={FIELD_TONE[f.status] || undefined}>{FIELD_TEXT[f.status] ?? f.status}</span></td>
@@ -186,7 +196,7 @@ function DossierView({ store }: { store: SessionStore }) {
             <table className="sk-table">
               <thead><tr><th>Rule</th><th>Result</th><th>Kind</th></tr></thead>
               <tbody>{d.rules.map((r) => (
-                <tr key={r.id}>
+                <tr key={r.id} id={`dx-rule-${r.id}`}>
                   <td>{r.description}{r.status === 'fail' ? <div className="sk-help">{r.message}</div> : null}</td>
                   <td><span className="sk-chip" data-tone={r.status === 'pass' ? 'ok' : r.status === 'fail' ? (r.severity === 'block' ? 'bad' : 'warn') : 'line'}>{r.status === 'pending' ? 'waiting for facts' : r.status}</span></td>
                   <td className="sk-help">{r.severity === 'block' ? 'blocks exit' : r.severity === 'escalate' ? 'to a qualified person' : 'note'}</td>
@@ -203,7 +213,7 @@ function DossierView({ store }: { store: SessionStore }) {
                 <tbody>{d.conflicts.map((c) => {
                   const f = pack.fields.find((x) => x.id === c.field);
                   return (
-                    <tr key={c.id}>
+                    <tr key={c.id} id={`dx-conflict-${c.id}`}>
                       <td>{f?.label.en ?? c.field}<div className="sk-help">{c.kind === 'cross_modal' ? 'photo vs worker' : 'worker contradicted an earlier note'} · {timeOf(c.detectedAt)}</div></td>
                       <td>{c.values.map((v, i) => <div key={i} style={{ fontSize: 13 }}><span className="sk-mono">{f ? fmtValue(f, v.value, 'en') : String(v.value)}</span> <span className="sk-muted">{L(SOURCE_LABEL[v.source] ?? { en: v.source, hi: v.source }, 'en')}{v.quote ? `: "${v.quote}"` : ''}</span></div>)}</td>
                       <td>{c.resolution ? c.resolution.replace(/_/g, ' ') : 'open'}{c.note ? <div className="sk-help">{c.note}</div> : null}</td>
@@ -218,7 +228,7 @@ function DossierView({ store }: { store: SessionStore }) {
             <section className="sk-doc-section">
               <h2>Decisions for qualified people</h2>
               {d.escalations.map((e) => (
-                <div className="sk-esc" key={e.id}>
+                <div className="sk-esc" key={e.id} id={`dx-escalation-${e.id}`}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}><strong style={{ fontWeight: 550 }}>{e.title.en}</strong><span className="sk-chip" data-tone={e.status === 'open' ? 'warn' : e.status === 'accepted' ? 'ok' : e.status === 'withdrawn' ? 'line' : 'bad'}>{e.status}</span></div>
                   <div className="sk-esc-to">to {e.toLabel} · {timeOf(e.at)}{e.quote ? ` · worker said "${e.quote}"` : ''}{e.reviewerNote ? ` · reviewer: ${e.reviewerNote}` : ''}</div>
                 </div>
@@ -233,7 +243,7 @@ function DossierView({ store }: { store: SessionStore }) {
                 const ev = byId.get(e.id);
                 const src = e.thumb ?? (ev?.fixture ? fixtureUrl(ev.fixture) : '');
                 return (
-                  <figure className="sk-evcard" key={e.id} style={{ margin: 0 }}>
+                  <figure className="sk-evcard" key={e.id} id={`dx-evidence-${e.id}`} style={{ margin: 0 }}>
                     {src ? <img src={src} alt={e.label} loading="lazy" style={e.status === 'rejected' ? { filter: 'grayscale(0.8)', opacity: 0.75 } : undefined} /> : null}
                     <div>
                       <strong style={{ fontWeight: 550 }}>{e.label}</strong>

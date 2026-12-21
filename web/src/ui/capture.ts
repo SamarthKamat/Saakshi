@@ -1,7 +1,9 @@
 // Turning a photo into evidence: hash and quality on the device, a cross-job reuse check against
 // the backend, then the on-device reader if the engine asks for a reading.
-import type { EvidenceReq, TaskPack } from '../engine/types';
+import type { EvidenceReq, FieldDef, TaskPack, VisionResult } from '../engine/types';
+import { mergeVision, needsClaude } from '../vision/merge';
 import type { Backend } from './backend';
+import { readPhotoWithClaude } from './claude';
 import { nextPaint, processPhoto, readPhoto } from './photo';
 import type { SessionStore } from './store';
 
@@ -23,7 +25,13 @@ export function currentGeo(timeoutMs = 6000): Promise<Geo> {
   });
 }
 
-export async function captureEvidence(store: SessionStore, backend: Backend, req: EvidenceReq, src: { blob: Blob; name: string; sample?: string }, now = () => Date.now()) {
+export interface CaptureOptions {
+  /** ask Claude to read what the on-device reader could not, and to answer the photo's yes/no checks */
+  claude?: boolean;
+  onClaude?: (reading: boolean) => void;
+}
+
+export async function captureEvidence(store: SessionStore, backend: Backend, req: EvidenceReq, src: { blob: Blob; name: string; sample?: string }, now = () => Date.now(), opts: CaptureOptions = {}) {
   const pack = store.pack;
   const photo = await processPhoto(src.blob, src.name);
   // sample photos stand in for a visit at the job's address, so they carry the site location
@@ -42,7 +50,18 @@ export async function captureEvidence(store: SessionStore, backend: Backend, req
   const e = store.state.evidence.find((x) => x.id === id);
   if (e?.status === 'awaiting_vision') {
     await nextPaint();
-    const result = readPhoto(photo, req, pack);
+    let result: VisionResult = readPhoto(photo, req, pack);
+    if (opts.claude && needsClaude(result, req)) {
+      opts.onClaude?.(true);
+      try {
+        const fields = (req.reads ?? []).map((fid) => pack.fields.find((f) => f.id === fid)).filter((f): f is FieldDef => !!f);
+        result = mergeVision(result, await readPhotoWithClaude(src.blob, req, fields, store.state.lang), req);
+      } catch (err) {
+        result = { ...result, issues: [...(result.issues ?? []), `Claude could not read this photo: ${err instanceof Error ? err.message : String(err)}`] };
+      } finally {
+        opts.onClaude?.(false);
+      }
+    }
     store.dispatch({ t: 'vision', at: Math.max(now(), at + 1), evidenceId: id, result });
   }
 }

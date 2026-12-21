@@ -1,0 +1,24 @@
+{
+  "name": "saakshi-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Claude service for Saakshi: holds the API key, answers the web app's four Claude calls.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "dev": "tsc -p tsconfig.json && node dist/src/server.js",
+    "test": "tsc -p tsconfig.json && node --test \"dist/test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}

@@ -144,8 +144,9 @@ export interface QualityReport {
   verdict: 'ok' | 'blurred' | 'too_dark' | 'too_bright' | 'glare' | 'low_res';
 }
 
-export interface VisionReading { field: string; value: string | null; confidence: number; seen_text?: string }
-export interface VisionCheck { id: string; result: 'yes' | 'no' | 'unclear'; note?: string }
+/** `by` names the reader when one result merges several (the on-device reader and Claude). */
+export interface VisionReading { field: string; value: string | null; confidence: number; seen_text?: string; by?: string }
+export interface VisionCheck { id: string; result: 'yes' | 'no' | 'unclear'; note?: string; by?: string }
 export interface VisionResult {
   provider: string;
   model?: string;
@@ -291,6 +292,9 @@ export type SessionEvent =
   | { t: 'utterance'; at: number; text: string; source: 'voice' | 'typed' | 'keypad'; asrConfidence?: number; asrProvider?: string; fieldHint?: string }
   | { t: 'evidence'; at: number; evidence: Omit<Evidence, 'status' | 'rejectReasons'> & { status?: Evidence['status']; rejectReasons?: string[] } }
   | { t: 'vision'; at: number; evidenceId: string; result: VisionResult }
+  /** Claude's reading of a turn the rule-based parser could not read. Values become claims only
+   *  after the worker confirms them, so an interpretation is never a witness on its own. */
+  | { t: 'interpret'; at: number; turn: string; by: string; values: { field: string; value: string; quote: string }[] }
   | { t: 'goto'; at: number; stepId: string }
   | { t: 'escalate_conflict'; at: number; field: string; note?: string }
   | { t: 'escalate'; at: number; reason: string }
