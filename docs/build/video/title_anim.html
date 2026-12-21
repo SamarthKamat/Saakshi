@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="anim.css"><style>
+.wrap { position: absolute; left: 150px; top: 150px; right: 150px; }
+.brand { display: flex; align-items: center; gap: 30px; height: 150px; }
+.mark { position: relative; width: 220px; height: 150px; }
+.ring { position: absolute; top: 8px; width: 134px; height: 134px; border-radius: 50%; border: 12px solid #f2f5f1; }
+.r1 { left: 18px; animation: r1 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.r2 { left: 68px; animation: r2 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes r1 { from { transform: translateX(-260px); opacity: 0; } }
+@keyframes r2 { from { transform: translateX(260px); opacity: 0; } }
+.lens { position: absolute; left: 0; top: 0; width: 220px; height: 150px; animation: lens 0.7s 1.15s cubic-bezier(0.2, 0.9, 0.3, 1.35) both; transform-origin: 110px 75px; }
+.lens svg { width: 220px; height: 150px; }
+@keyframes lens { from { transform: scale(0); opacity: 0; } }
+.pulse { position: absolute; left: 110px; top: 75px; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; box-shadow: 0 0 0 0 rgba(127, 224, 189, 0.7); animation: pulse 1.6s 1.5s ease-out both; }
+@keyframes pulse { to { box-shadow: 0 0 0 150px rgba(127, 224, 189, 0); } }
+.word { font-size: 84px; font-weight: 600; letter-spacing: -0.02em; animation: rise 0.9s 1.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.word .hi { font-size: 64px; font-weight: 500; color: #9fb8ab; margin-left: 18px; }
+h1 { margin-top: 80px; font-size: 136px; line-height: 0.98; letter-spacing: -0.04em; font-weight: 650; }
+h1 .w { display: inline-block; animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ul { position: relative; display: inline-block; }
+.ul::after { content: ''; position: absolute; left: 4px; right: 4px; bottom: 2px; height: 11px; border-radius: 99px; background: #2fa37f; transform-origin: 0 50%; animation: draw 0.8s 3.15s cubic-bezier(0.65, 0, 0.25, 1) both; }
+@keyframes draw { from { transform: scaleX(0); } }
+.sub { margin-top: 44px; font-size: 42px; color: #b9cbc1; animation-delay: 3.4s; }
+.chips { display: flex; gap: 16px; margin-top: 46px; }
+.chip { display: inline-flex; align-items: center; gap: 12px; padding: 14px 26px 14px 20px; border-radius: 99px; background: rgba(242, 245, 241, 0.07); border: 1.5px solid rgba(127, 224, 189, 0.35); font-size: 27px; color: #e4ece7; }
+.chip i { width: 12px; height: 12px; border-radius: 50%; background: #2fa37f; box-shadow: 0 0 0 6px rgba(47, 163, 127, 0.22); }
+.chip:nth-child(1) { animation-delay: 4.6s; } .chip:nth-child(2) { animation-delay: 5.0s; } .chip:nth-child(3) { animation-delay: 5.4s; }
+.meta { position: absolute; left: 150px; bottom: 100px; font-family: 'IBM Plex Mono', monospace; font-size: 26px; color: #8fa79a; animation-delay: 3.9s; }
+.meta b { color: #7fe0bd; font-weight: 600; }
+</style></head><body>
+<div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div>
+<div class="wrap">
+  <div class="brand">
+    <div class="mark">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      <div class="lens"><svg viewBox="0 0 220 150"><path d="M110 23 A67 67 0 0 1 110 127 A67 67 0 0 1 110 23 Z" fill="#2fa37f"/></svg></div>
+      <div class="pulse"></div>
+    </div>
+    <div class="word">Saakshi<span class="hi" lang="hi">साक्षी</span></div>
+  </div>
+  <h1><span class="w" style="animation-delay:2.05s">Every</span> <span class="w" style="animation-delay:2.15s">field</span> <span class="w" style="animation-delay:2.25s">fact</span><br><span class="w" style="animation-delay:2.4s">needs</span> <span class="w" style="animation-delay:2.5s">a</span> <span class="w" style="animation-delay:2.6s"><span class="ul">witness</span>.</span></h1>
+  <p class="sub rise">A voice and camera copilot for electricity meter and rooftop solar crews in India.</p>
+  <div class="chips">
+    <span class="chip rise"><i></i>Speech in Hindi, English or both</span>
+    <span class="chip rise"><i></i>Every spoken value checked against a photo</span>
+    <span class="chip rise"><i></i>Safety calls go to the engineer</span>
+  </div>
+</div>
+<p class="meta rise"><b>EY Techathon 7.0</b> · Problem statement 2 · Field Task Reality Check</p>
+</body></html>

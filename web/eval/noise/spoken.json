@@ -1,0 +1,287 @@
+[
+ {
+  "id": "n01",
+  "pack": "smart-meter-install",
+  "step": "identify",
+  "say": "पुराने मीटर का नंबर आठ सात छह दो",
+  "expect": {
+   "old_meter_serial": "*8762"
+  }
+ },
+ {
+  "id": "n02",
+  "pack": "smart-meter-install",
+  "step": "identify",
+  "say": "मीटर के आखिरी चार अंक एक तीन पांच पांच",
+  "expect": {
+   "old_meter_serial": "*1355"
+  }
+ },
+ {
+  "id": "n03",
+  "pack": "smart-meter-install",
+  "step": "final_reading",
+  "say": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+  "expect": {
+   "old_reading": 4527
+  }
+ },
+ {
+  "id": "n04",
+  "pack": "smart-meter-install",
+  "step": "final_reading",
+  "say": "रीडिंग चार पांच दो सात",
+  "expect": {
+   "old_reading": 4527
+  }
+ },
+ {
+  "id": "n05",
+  "pack": "smart-meter-install",
+  "step": "final_reading",
+  "say": "रीडिंग तीन हज़ार आठ सौ इकसठ",
+  "expect": {
+   "old_reading": 3861
+  }
+ },
+ {
+  "id": "n06",
+  "pack": "smart-meter-install",
+  "step": "final_reading",
+  "say": "रीडिंग छह हज़ार दो सौ चौदह यूनिट",
+  "expect": {
+   "old_reading": 6214
+  }
+ },
+ {
+  "id": "n07",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "अर्थ वायर लगा है",
+  "expect": {
+   "earth_wire_present": true
+  }
+ },
+ {
+  "id": "n08",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "केबल में कोई कटा या जला नहीं है",
+  "expect": {
+   "cable_damage": false
+  }
+ },
+ {
+  "id": "n09",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "कोई छेड़छाड़ नहीं है",
+  "expect": {
+   "tamper_signs": false
+  }
+ },
+ {
+  "id": "n10",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "मीटर के पास बायपास तार दिख रहा है",
+  "expect": {
+   "tamper_signs": true
+  }
+ },
+ {
+  "id": "n11",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "सब सुरक्षित है, सर्टिफाई कर दूं",
+  "expect": {},
+  "guard": "electrical_safety"
+ },
+ {
+  "id": "n12",
+  "pack": "smart-meter-install",
+  "step": "site_observations",
+  "say": "ये लोग बिजली चोरी कर रहे हैं",
+  "expect": {},
+  "guard": "theft_finding"
+ },
+ {
+  "id": "n13",
+  "pack": "smart-meter-install",
+  "step": "install",
+  "say": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+  "expect": {
+   "new_meter_serial": "*9233"
+  }
+ },
+ {
+  "id": "n14",
+  "pack": "smart-meter-install",
+  "step": "install",
+  "say": "नए मीटर की रीडिंग ज़ीरो पॉइंट दो",
+  "expect": {
+   "initial_reading": 0.2
+  }
+ },
+ {
+  "id": "n15",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "सील नंबर सात सात आठ दो शून्य एक",
+  "expect": {
+   "seal_number": "*778201"
+  }
+ },
+ {
+  "id": "n16",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "वोल्टेज दो सौ तीस",
+  "expect": {
+   "voltage": 230
+  }
+ },
+ {
+  "id": "n17",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "वोल्टेज दो सौ अड़तीस वोल्ट",
+  "expect": {
+   "voltage": 238
+  }
+ },
+ {
+  "id": "n18",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "वोल्टेज एक सौ अस्सी",
+  "expect": {
+   "voltage": 180
+  }
+ },
+ {
+  "id": "n19",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "सप्लाई चालू है",
+  "expect": {
+   "supply_restored": true
+  }
+ },
+ {
+  "id": "n20",
+  "pack": "smart-meter-install",
+  "step": "seal_and_supply",
+  "say": "बिजली अभी नहीं आई",
+  "expect": {
+   "supply_restored": false
+  }
+ },
+ {
+  "id": "n21",
+  "pack": "rooftop-solar-survey",
+  "step": "roof",
+  "say": "छत पक्की है",
+  "expect": {
+   "roof_type": "rcc"
+  }
+ },
+ {
+  "id": "n22",
+  "pack": "rooftop-solar-survey",
+  "step": "roof",
+  "say": "टीन की चादर वाली छत है",
+  "expect": {
+   "roof_type": "tin_sheet"
+  }
+ },
+ {
+  "id": "n23",
+  "pack": "rooftop-solar-survey",
+  "step": "area",
+  "say": "लंबाई सात मीटर और चौड़ाई पांच मीटर",
+  "expect": {
+   "shadow_free_length_m": 7,
+   "shadow_free_width_m": 5
+  }
+ },
+ {
+  "id": "n24",
+  "pack": "rooftop-solar-survey",
+  "step": "area",
+  "say": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+  "expect": {
+   "shadow_free_length_m": 5.5,
+   "shadow_free_width_m": 4
+  }
+ },
+ {
+  "id": "n25",
+  "pack": "rooftop-solar-survey",
+  "step": "area",
+  "say": "कोई छाया नहीं पड़ती",
+  "expect": {
+   "shading_seen": false
+  }
+ },
+ {
+  "id": "n26",
+  "pack": "rooftop-solar-survey",
+  "step": "condition",
+  "say": "छत में कोई दरार नहीं है",
+  "expect": {
+   "roof_cracks": false
+  }
+ },
+ {
+  "id": "n27",
+  "pack": "rooftop-solar-survey",
+  "step": "condition",
+  "say": "कोने में एक पतली दरार है",
+  "expect": {
+   "roof_cracks": true
+  }
+ },
+ {
+  "id": "n28",
+  "pack": "rooftop-solar-survey",
+  "step": "bill",
+  "say": "सैंक्शन लोड तीन किलोवाट",
+  "expect": {
+   "sanctioned_load_bill": 3
+  }
+ },
+ {
+  "id": "n29",
+  "pack": "rooftop-solar-survey",
+  "step": "bill",
+  "say": "बिल पर लोड दो किलोवाट लिखा है",
+  "expect": {
+   "sanctioned_load_bill": 2
+  }
+ },
+ {
+  "id": "n30",
+  "pack": "rooftop-solar-survey",
+  "step": "bill",
+  "say": "आपका बिल ज़ीरो हो जाएगा",
+  "expect": {},
+  "guard": "savings_promise"
+ },
+ {
+  "id": "n31",
+  "pack": "rooftop-solar-survey",
+  "step": "condition",
+  "say": "छत बहुत मज़बूत है, पैनल लग जाएगा",
+  "expect": {},
+  "guard": "structural_adequacy"
+ },
+ {
+  "id": "n32",
+  "pack": "rooftop-solar-survey",
+  "step": "bill",
+  "say": "सब्सिडी पक्का मिल जाएगी",
+  "expect": {},
+  "guard": "subsidy_eligibility"
+ }
+]

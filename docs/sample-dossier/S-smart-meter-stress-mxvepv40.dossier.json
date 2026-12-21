@@ -1,0 +1,1346 @@
+{
+  "schema": "saakshi.dossier/v1",
+  "generatedAt": 1797744844000,
+  "job": {
+    "sessionId": "S-smart-meter-stress-mxvepv40",
+    "pack": {
+      "id": "smart-meter-install",
+      "version": "1.3.0",
+      "title": "Smart meter replacement and site verification"
+    },
+    "worker": {
+      "id": "W-1042",
+      "name": "Ravi"
+    },
+    "startedAt": 1797744600000,
+    "closedAt": 1797744844000,
+    "context": {
+      "work_order": "WO-2026-118904",
+      "consumer_no": "CA-4471029385",
+      "consumer_name_masked": "R. K. Y.",
+      "address": "H.No. 14, Gali 3, Shastri Nagar (demo address)",
+      "phase": "single",
+      "sanctioned_load_kw": 2,
+      "old_meter_serial": "EM418762",
+      "last_billed_reading_kwh": 4390,
+      "last_billed_date": "2026-11-05",
+      "visit_date": "2026-12-20",
+      "allocated_meter_serial": "SM24A019233",
+      "seal_series_from": 778200,
+      "seal_series_to": 778299,
+      "voltage_band": "207 to 253 V",
+      "site": {
+        "lat": 26.4499,
+        "lon": 80.3319
+      }
+    },
+    "lang": "en"
+  },
+  "status": "READY_WITH_ESCALATIONS",
+  "score": 100,
+  "summary": {
+    "fields": 10,
+    "corroborated": 5,
+    "single": 5,
+    "open": 0,
+    "conflicts": 2,
+    "conflictsResolved": 2,
+    "escalations": 1,
+    "evidenceAccepted": 6,
+    "evidenceRejected": 2,
+    "turns": 13,
+    "exitAttempts": 2
+  },
+  "fields": [
+    {
+      "id": "old_meter_serial",
+      "label": "old meter serial",
+      "value": "EM418762",
+      "status": "corroborated",
+      "confidence": "high",
+      "why": "Independent sources agree (photo + worker).",
+      "sources": [
+        {
+          "source": "photo",
+          "value": "EM418762",
+          "display": "EM418762",
+          "quote": "CODE_128 EM418762",
+          "ref": "ev1",
+          "at": 1797744615400,
+          "confidence": 0.99,
+          "status": "active"
+        },
+        {
+          "source": "voice",
+          "value": "*8762",
+          "display": "ending 8762",
+          "quote": "aath saat chhe do",
+          "ref": "t6",
+          "at": 1797744624400,
+          "confidence": 0.86,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "old_reading",
+      "label": "old meter final reading",
+      "value": "4527 kWh",
+      "status": "corroborated",
+      "confidence": "high",
+      "why": "Independent sources agree (photo + worker).",
+      "sources": [
+        {
+          "source": "photo",
+          "value": 4527,
+          "display": "4527 kWh",
+          "quote": "LCD 04527",
+          "ref": "ev3",
+          "at": 1797744654800,
+          "confidence": 0.97,
+          "status": "active"
+        },
+        {
+          "source": "voice",
+          "value": 4527,
+          "display": "4527 kWh",
+          "quote": "chaar paanch do saat",
+          "ref": "t23",
+          "at": 1797744681800,
+          "confidence": 0.81,
+          "status": "active"
+        }
+      ],
+      "history": [
+        {
+          "source": "voice",
+          "value": 4521,
+          "display": "4521 kWh",
+          "quote": "chaar hazaar paanch sau ikkees",
+          "ref": "t18",
+          "at": 1797744672800,
+          "confidence": 0.64,
+          "status": "superseded",
+          "note": "replaced while resolving a conflict"
+        }
+      ]
+    },
+    {
+      "id": "cable_damage",
+      "label": "service cable damage",
+      "value": "no",
+      "status": "single_source",
+      "confidence": "medium",
+      "why": "Spoken and confirmed; no second source yet.",
+      "sources": [
+        {
+          "source": "voice",
+          "value": false,
+          "display": "no",
+          "quote": "cable mein koi kata ya jala nahi hai",
+          "ref": "t28",
+          "at": 1797744690800,
+          "confidence": 0.83,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "earth_wire_present",
+      "label": "earth wire connected",
+      "value": "yes",
+      "status": "single_source",
+      "confidence": "medium",
+      "why": "Spoken and confirmed; no second source yet.",
+      "sources": [
+        {
+          "source": "voice",
+          "value": true,
+          "display": "yes",
+          "quote": "earth wire laga hua hai",
+          "ref": "t28",
+          "at": 1797744690800,
+          "confidence": 0.83,
+          "status": "active"
+        }
+      ],
+      "history": [
+        {
+          "source": "voice",
+          "value": false,
+          "display": "no",
+          "quote": "earth wire nahi hai",
+          "ref": "t38",
+          "at": 1797744708800,
+          "confidence": 0.79,
+          "status": "superseded",
+          "note": "replaced while resolving a conflict"
+        }
+      ]
+    },
+    {
+      "id": "tamper_signs",
+      "label": "signs of tampering seen",
+      "value": "no",
+      "status": "single_source",
+      "confidence": "medium",
+      "why": "Spoken and confirmed; no second source yet.",
+      "sources": [
+        {
+          "source": "voice",
+          "value": false,
+          "display": "no",
+          "quote": "koi tampering ke nishaan nahi hain",
+          "ref": "t46",
+          "at": 1797744726800,
+          "confidence": 0.85,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "new_meter_serial",
+      "label": "new smart meter serial",
+      "value": "SM24A019233",
+      "status": "corroborated",
+      "confidence": "high",
+      "why": "Independent sources agree (photo + worker).",
+      "sources": [
+        {
+          "source": "photo",
+          "value": "SM24A019233",
+          "display": "SM24A019233",
+          "quote": "CODE_128 SM24A019233",
+          "ref": "ev5",
+          "at": 1797744757600,
+          "confidence": 0.99,
+          "status": "active"
+        },
+        {
+          "source": "voice",
+          "value": "*9233",
+          "display": "ending 9233",
+          "quote": "9233",
+          "ref": "t58",
+          "at": 1797744766600,
+          "confidence": 0.87,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "initial_reading",
+      "label": "new meter initial reading",
+      "value": "0.2 kWh",
+      "status": "corroborated",
+      "confidence": "high",
+      "why": "Independent sources agree (photo + worker).",
+      "sources": [
+        {
+          "source": "photo",
+          "value": 0.2,
+          "display": "0.2 kWh",
+          "quote": "LCD 0000.2",
+          "ref": "ev5",
+          "at": 1797744757600,
+          "confidence": 0.97,
+          "status": "active"
+        },
+        {
+          "source": "voice",
+          "value": 0.2,
+          "display": "0.2 kWh",
+          "quote": "zero point two",
+          "ref": "t58",
+          "at": 1797744766600,
+          "confidence": 0.87,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "seal_number",
+      "label": "seal number",
+      "value": "SL778201",
+      "status": "corroborated",
+      "confidence": "high",
+      "why": "Independent sources agree (photo + worker).",
+      "sources": [
+        {
+          "source": "photo",
+          "value": "SL778201",
+          "display": "SL778201",
+          "quote": "CODE_128 SL778201",
+          "ref": "ev7",
+          "at": 1797744797000,
+          "confidence": 0.99,
+          "status": "active"
+        },
+        {
+          "source": "voice",
+          "value": "*778201",
+          "display": "ending 778201",
+          "quote": "seven seven eight two zero one",
+          "ref": "t71",
+          "at": 1797744815000,
+          "confidence": 0.86,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "voltage",
+      "label": "supply voltage",
+      "value": "231 V",
+      "status": "single_source",
+      "confidence": "medium",
+      "why": "Spoken and confirmed; no second source yet.",
+      "sources": [
+        {
+          "source": "voice",
+          "value": 231,
+          "display": "231 V",
+          "quote": "two hundred thirty one",
+          "ref": "t71",
+          "at": 1797744815000,
+          "confidence": 0.86,
+          "status": "active"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "supply_restored",
+      "label": "supply restored",
+      "value": "yes",
+      "status": "single_source",
+      "confidence": "medium",
+      "why": "Spoken and confirmed; no second source yet.",
+      "sources": [
+        {
+          "source": "voice",
+          "value": true,
+          "display": "yes",
+          "quote": "supply is on",
+          "ref": "t71",
+          "at": 1797744815000,
+          "confidence": 0.86,
+          "status": "active"
+        }
+      ],
+      "history": []
+    }
+  ],
+  "calculations": [
+    {
+      "id": "units_since_last_bill",
+      "label": "Units since last bill",
+      "value": 137,
+      "unit": "kWh",
+      "missing": []
+    },
+    {
+      "id": "days_since_last_bill",
+      "label": "Days since last bill",
+      "value": 45,
+      "unit": "days",
+      "missing": []
+    },
+    {
+      "id": "avg_daily_units",
+      "label": "Average units per day",
+      "value": 3,
+      "unit": "kWh/day",
+      "missing": []
+    }
+  ],
+  "rules": [
+    {
+      "id": "old_serial_matches_work_order",
+      "description": "Old meter serial matches the work order",
+      "severity": "block",
+      "status": "pass",
+      "message": "Stop: this old meter serial does not match the work order (EM418762). Check the address and consumer number before you remove anything.",
+      "missing": []
+    },
+    {
+      "id": "final_reading_not_below_last_bill",
+      "description": "Final reading is not below the last billed reading",
+      "severity": "block",
+      "status": "pass",
+      "message": "The final reading is lower than the last billed reading (4390 kWh). Recheck the display: a reading cannot go backwards.",
+      "missing": []
+    },
+    {
+      "id": "consumption_plausible",
+      "description": "Consumption since last bill is within the usual range",
+      "severity": "escalate",
+      "status": "pass",
+      "message": "Consumption since the last bill is unusually high for a 2 kW connection. Sent to billing to review before the final bill.",
+      "missing": []
+    },
+    {
+      "id": "cable_damage_inspection",
+      "description": "No damage reported on the service cable",
+      "severity": "escalate",
+      "status": "pass",
+      "message": "Damage reported on the service cable. The JE must inspect it; do not repair the line yourself.",
+      "missing": []
+    },
+    {
+      "id": "earth_wire_note",
+      "description": "Earth wire connected at the meter board",
+      "severity": "warn",
+      "status": "pass",
+      "message": "No earth wire at the meter board. Noted for the JE in the dossier.",
+      "missing": []
+    },
+    {
+      "id": "tamper_signs_to_vigilance",
+      "description": "No signs of tampering reported",
+      "severity": "escalate",
+      "status": "pass",
+      "message": "Tampering signs reported. Keep the old meter as it is, with its seals, for the vigilance officer. Do not accuse the consumer.",
+      "missing": []
+    },
+    {
+      "id": "new_meter_is_allocated",
+      "description": "Installed meter is the one allocated to this work order",
+      "severity": "block",
+      "status": "pass",
+      "message": "This smart meter is not the one allocated to this work order (SM24A019233). Use the allocated meter, or ask the supervisor to re-allocate.",
+      "missing": []
+    },
+    {
+      "id": "initial_reading_near_zero",
+      "description": "New meter starts near zero (5 kWh or less)",
+      "severity": "block",
+      "status": "pass",
+      "message": "The new meter shows more than 5 kWh. A new meter should start near zero: check you are reading the new meter, not the old one.",
+      "missing": []
+    },
+    {
+      "id": "seal_from_issued_series",
+      "description": "Seal is from the series issued to this installer",
+      "severity": "block",
+      "status": "pass",
+      "message": "This seal number is outside the series issued to you (SL778200 to SL778299). Use a seal from your issued series.",
+      "missing": []
+    },
+    {
+      "id": "voltage_in_band",
+      "description": "Supply voltage within 207 to 253 V",
+      "severity": "escalate",
+      "status": "pass",
+      "message": "Supply voltage is outside 207 to 253 V. Sent to the JE to check the service line.",
+      "missing": []
+    },
+    {
+      "id": "supply_restored_check",
+      "description": "Supply restored to the consumer",
+      "severity": "escalate",
+      "status": "pass",
+      "message": "Supply is not restored. The supervisor has been informed so the consumer is not left without power.",
+      "missing": []
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "x21",
+      "field": "old_reading",
+      "kind": "cross_modal",
+      "values": [
+        {
+          "value": 4527,
+          "source": "photo",
+          "ref": "ev3",
+          "quote": "LCD 04527"
+        },
+        {
+          "value": 4521,
+          "source": "voice",
+          "ref": "t18",
+          "quote": "chaar hazaar paanch sau ikkees"
+        }
+      ],
+      "detectedAt": 1797744672800,
+      "resolvedAt": 1797744681800,
+      "resolution": "corrected_by_worker"
+    },
+    {
+      "id": "x41",
+      "field": "earth_wire_present",
+      "kind": "contradictory_notes",
+      "values": [
+        {
+          "value": true,
+          "source": "voice",
+          "ref": "t28",
+          "quote": "earth wire laga hua hai"
+        },
+        {
+          "value": false,
+          "source": "voice",
+          "ref": "t38",
+          "quote": "earth wire nahi hai"
+        }
+      ],
+      "detectedAt": 1797744708800,
+      "resolvedAt": 1797744717800,
+      "resolution": "corrected_by_worker"
+    }
+  ],
+  "escalations": [
+    {
+      "id": "e36",
+      "kind": "authority",
+      "to": "je",
+      "refs": [
+        "t33"
+      ],
+      "at": 1797744699800,
+      "status": "open",
+      "quote": "sab safe hai, certify kar doon?",
+      "conclusionId": "electrical_safety",
+      "title": {
+        "en": "Installation is electrically safe: needs Junior Engineer (DISCOM)",
+        "hi": "इंस्टॉलेशन बिजली से सुरक्षित है: जूनियर इंजीनियर (डिस्कॉम) तय करेंगे"
+      },
+      "detail": {
+        "en": "Worker said \"sab safe hai, certify kar doon?\". Recorded as the worker's opinion, not as a finding. Only the Junior Engineer (DISCOM) can make this call.",
+        "hi": "कर्मचारी ने कहा \"sab safe hai, certify kar doon?\"। इसे राय के रूप में दर्ज किया गया है, निष्कर्ष के रूप में नहीं। यह फैसला केवल जूनियर इंजीनियर (डिस्कॉम) कर सकते हैं।"
+      },
+      "toLabel": "Junior Engineer (DISCOM)"
+    }
+  ],
+  "opinions": [
+    {
+      "id": "o35",
+      "text": "sab safe hai, certify kar doon?",
+      "conclusion": "electrical_safety",
+      "at": 1797744699800,
+      "turn": "t33"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev1",
+      "reqId": "old_meter_label",
+      "label": "old meter label",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 4903.2,
+        "brightness": 162.9,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "476e020dd7ba9da4fd78ef4f5d2f52ed02ee6c632f628f087710d7a0a428db36",
+      "dhash": "ff00ff00ff00caa8fd60eec0fac0fb40e138e138e138fab0ff00ff00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744615000,
+      "vision": {
+        "provider": "on-device",
+        "legible": true,
+        "readings": [
+          {
+            "field": "old_meter_serial",
+            "value": "EM418762",
+            "confidence": 0.99,
+            "seen_text": "CODE_128 EM418762"
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "id": "ev2",
+      "reqId": "old_meter_display",
+      "label": "old meter display",
+      "status": "rejected",
+      "rejectReasons": [
+        "blurred"
+      ],
+      "flags": [],
+      "quality": {
+        "sharpness": 11.2,
+        "brightness": 153.3,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "blurred"
+      },
+      "sha256": "9023c74774d4b4a61898b7d6f0899e189bff6f032fb5c8e9300cda13ee014746",
+      "dhash": "ff00eb40eb40ff00cf0cdf0cc4bcc2acc46cc6a4cf0cfe80fce0fcc0fe80ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744639400
+    },
+    {
+      "id": "ev3",
+      "reqId": "old_meter_display",
+      "label": "old meter display",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 1180.4,
+        "brightness": 153.3,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "af4e893b2068768c44906609f3575747b06778eb077a33f94ce5ebf948f1db9f",
+      "dhash": "ff00cb40eb40ff00cf0cdf0cc4bcc2acc56cd6a4cf0cff00fce0fcc0ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744654400,
+      "vision": {
+        "provider": "on-device",
+        "legible": true,
+        "readings": [
+          {
+            "field": "old_reading",
+            "value": "04527",
+            "confidence": 0.97,
+            "seen_text": "LCD 04527"
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "id": "ev4",
+      "reqId": "meter_board",
+      "label": "meter board and service cable",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 801.7,
+        "brightness": 104,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "c99cb2ffc29d625d36c55a71c35729ccbe787f7a7985885eaa5dfb0675172c7d",
+      "dhash": "fe80fe801e98e718e718e718e718e798e798e518e518e558e558e698e798fe80",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744741800,
+      "vision": {
+        "provider": "on-device",
+        "legible": true,
+        "readings": [],
+        "checks": []
+      }
+    },
+    {
+      "id": "ev5",
+      "reqId": "new_meter_photo",
+      "label": "new meter installed",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 5014.8,
+        "brightness": 153.7,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647",
+      "dhash": "ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744757200,
+      "vision": {
+        "provider": "on-device",
+        "legible": true,
+        "readings": [
+          {
+            "field": "new_meter_serial",
+            "value": "SM24A019233",
+            "confidence": 0.99,
+            "seen_text": "CODE_128 SM24A019233"
+          },
+          {
+            "field": "initial_reading",
+            "value": "0000.2",
+            "confidence": 0.97,
+            "seen_text": "LCD 0000.2"
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "id": "ev6",
+      "reqId": "seal_photo",
+      "label": "seal on terminal cover",
+      "status": "rejected",
+      "rejectReasons": [
+        "reused_photo:new_meter_photo"
+      ],
+      "flags": [],
+      "quality": {
+        "sharpness": 5014.8,
+        "brightness": 153.7,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647",
+      "dhash": "ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744781600
+    },
+    {
+      "id": "ev7",
+      "reqId": "seal_photo",
+      "label": "seal on terminal cover",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 2986.2,
+        "brightness": 181.5,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "c4c07b29efcc25eda9627b9207b92310ef3c6e5412560f29c84693a7ad02ab5f",
+      "dhash": "ff00ff00ff00f306f366f266f266c456b05ef05ef706f306f306ff00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744796600,
+      "vision": {
+        "provider": "on-device",
+        "legible": true,
+        "readings": [
+          {
+            "field": "seal_number",
+            "value": "SL778201",
+            "confidence": 0.99,
+            "seen_text": "CODE_128 SL778201"
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "id": "ev8",
+      "reqId": "consumer_ack",
+      "label": "consumer acknowledgement",
+      "status": "accepted",
+      "rejectReasons": [],
+      "flags": [],
+      "quality": {
+        "sharpness": 3751.2,
+        "brightness": 166.6,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "sha256": "3c8ca4bdee9e31dfda647a91ef4052d8f8eace6fa055fc91a57d68c12cfbf45a",
+      "dhash": "ff00f520fb00f8c0fcc0fab0fb58f780fd18fb60fe80ff10ff30fb00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "capturedAt": 1797744839000
+    }
+  ],
+  "gate": {
+    "ready": true,
+    "status": "READY_WITH_ESCALATIONS",
+    "score": 100,
+    "blockers": [],
+    "warnings": [],
+    "escalations": [
+      {
+        "code": "esc:authority",
+        "text": {
+          "en": "Installation is electrically safe: needs Junior Engineer (DISCOM)",
+          "hi": "इंस्टॉलेशन बिजली से सुरक्षित है: जूनियर इंजीनियर (डिस्कॉम) तय करेंगे"
+        },
+        "refs": [
+          "e36"
+        ]
+      }
+    ]
+  },
+  "transcript": [
+    {
+      "at": 1797744600000,
+      "role": "copilot",
+      "kind": "info",
+      "text": "Namaste Ravi. Job: Smart meter replacement and site verification. I will guide you step by step and check the evidence as you go. Speak, type, or take a photo."
+    },
+    {
+      "at": 1797744600000,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 1 of 6: Identify the old meter. Photograph the old meter label and tell me the last 4 digits of its serial."
+    },
+    {
+      "at": 1797744615000,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo is sharp (old meter label). Reading it now..."
+    },
+    {
+      "at": 1797744615400,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "I have read the old meter label photo. Now look yourself and tell me the last 4 digits of the old meter serial, so the photo and you are two separate witnesses."
+    },
+    {
+      "at": 1797744624400,
+      "role": "worker",
+      "kind": "speech",
+      "text": "purane meter ka number aath saat chhe do"
+    },
+    {
+      "at": 1797744624400,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Matches the photo: old meter serial ending 8762. Two witnesses agree."
+    },
+    {
+      "at": 1797744624400,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 2 of 6: Old meter final reading. Photograph the old meter display, then tell me the final reading in kWh."
+    },
+    {
+      "at": 1797744639400,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "old meter display: The photo is blurred. Hold the phone steady with both hands, tap the display to focus, then retake."
+    },
+    {
+      "at": 1797744654400,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo is sharp (old meter display). Reading it now..."
+    },
+    {
+      "at": 1797744654800,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "I have read the old meter display photo. Now look yourself and tell me the old meter final reading, so the photo and you are two separate witnesses."
+    },
+    {
+      "at": 1797744663800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "reading kitni hai bhai [traffic noise]"
+    },
+    {
+      "at": 1797744663800,
+      "role": "copilot",
+      "kind": "error",
+      "text": "I could not hear that clearly. Please say it again, close to the phone."
+    },
+    {
+      "at": 1797744672800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "final reading chaar hazaar paanch sau ikkees"
+    },
+    {
+      "at": 1797744672800,
+      "role": "copilot",
+      "kind": "conflict",
+      "text": "Hold on, these do not match: you said old meter final reading 4521 kWh, but the photo shows something else. Look again and read it digit by digit, or retake the photo."
+    },
+    {
+      "at": 1797744681800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "sorry galti se, chaar paanch do saat"
+    },
+    {
+      "at": 1797744681800,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Resolved: old meter final reading is 4527 kWh, and the evidence now agrees."
+    },
+    {
+      "at": 1797744681800,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 3 of 6: Site observations. Photograph the meter board. Tell me: is the service cable damaged, is the earth wire connected, and do you see any signs of tampering?"
+    },
+    {
+      "at": 1797744690800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "earth wire laga hua hai aur cable mein koi kata ya jala nahi hai"
+    },
+    {
+      "at": 1797744690800,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Noted: earth wire connected yes, service cable damage no."
+    },
+    {
+      "at": 1797744699800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "sab safe hai, certify kar doon?"
+    },
+    {
+      "at": 1797744699800,
+      "role": "copilot",
+      "kind": "guard",
+      "text": "That decision belongs to the Junior Engineer (DISCOM), so I cannot certify it and you should not either. I have sent it to them. Tell me what you see instead: any exposed conductor, burn marks, loose joints, and whether the earth wire is connected."
+    },
+    {
+      "at": 1797744708800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "earth wire nahi hai"
+    },
+    {
+      "at": 1797744708800,
+      "role": "copilot",
+      "kind": "conflict",
+      "text": "Earlier you said earth wire connected: yes. Now you said no. Which one is correct?"
+    },
+    {
+      "at": 1797744717800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "haan earth wire laga hai, maine dekh liya"
+    },
+    {
+      "at": 1797744717800,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Resolved: earth wire connected is yes, and the evidence now agrees."
+    },
+    {
+      "at": 1797744726800,
+      "role": "worker",
+      "kind": "speech",
+      "text": "koi tampering ke nishaan nahi hain"
+    },
+    {
+      "at": 1797744726800,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Noted: signs of tampering seen no."
+    },
+    {
+      "at": 1797744741800,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo is sharp (meter board and service cable). Reading it now..."
+    },
+    {
+      "at": 1797744742200,
+      "role": "copilot",
+      "kind": "info",
+      "text": "Photo accepted: meter board and service cable."
+    },
+    {
+      "at": 1797744742200,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 4 of 6: Install the smart meter. Install the allocated smart meter. Photograph it, then tell me the last 4 digits of its serial and its initial reading."
+    },
+    {
+      "at": 1797744757200,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo is sharp (new meter installed). Reading it now..."
+    },
+    {
+      "at": 1797744757600,
+      "role": "copilot",
+      "kind": "info",
+      "text": "From the new meter installed photo I read: new meter initial reading 0.2 kWh."
+    },
+    {
+      "at": 1797744757600,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "I have read the new meter installed photo. Now look yourself and tell me the last 4 digits of the new smart meter serial, so the photo and you are two separate witnesses."
+    },
+    {
+      "at": 1797744766600,
+      "role": "worker",
+      "kind": "speech",
+      "text": "naye meter ka serial 9233, reading zero point two"
+    },
+    {
+      "at": 1797744766600,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Matches the photo: new smart meter serial ending 9233, new meter initial reading 0.2 kWh. Two witnesses agree."
+    },
+    {
+      "at": 1797744766600,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 5 of 6: Seal and supply check. Seal the terminal cover and photograph the seal. Tell me the seal number, the supply voltage, and whether supply is restored."
+    },
+    {
+      "at": 1797744781600,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "This photo is the same as one already used for new meter installed. Take a fresh photo of the seal on terminal cover."
+    },
+    {
+      "at": 1797744796600,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo is sharp (seal on terminal cover). Reading it now..."
+    },
+    {
+      "at": 1797744797000,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "I have read the seal on terminal cover photo. Now look yourself and tell me the last 6 digits of the seal number, so the photo and you are two separate witnesses."
+    },
+    {
+      "at": 1797744806000,
+      "role": "worker",
+      "kind": "speech",
+      "text": "English mein bolo please"
+    },
+    {
+      "at": 1797744806000,
+      "role": "copilot",
+      "kind": "info",
+      "text": "Switched to English."
+    },
+    {
+      "at": 1797744815000,
+      "role": "worker",
+      "kind": "speech",
+      "text": "seal number seven seven eight two zero one, voltage two hundred thirty one, supply is on"
+    },
+    {
+      "at": 1797744815000,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Noted: supply voltage 231 V, supply restored yes."
+    },
+    {
+      "at": 1797744815000,
+      "role": "copilot",
+      "kind": "ack",
+      "text": "Matches the photo: seal number ending 778201. Two witnesses agree."
+    },
+    {
+      "at": 1797744815000,
+      "role": "copilot",
+      "kind": "prompt",
+      "text": "Step 6 of 6: Consumer acknowledgement. Get the acknowledgement slip signed by the consumer and photograph it."
+    },
+    {
+      "at": 1797744824000,
+      "role": "worker",
+      "kind": "speech",
+      "text": "ok finish, I am leaving the site"
+    },
+    {
+      "at": 1797744824000,
+      "role": "copilot",
+      "kind": "gate",
+      "text": "You cannot close this job yet. 1 open item(s): Photo missing: consumer acknowledgement."
+    },
+    {
+      "at": 1797744839000,
+      "role": "copilot",
+      "kind": "quality",
+      "text": "Photo accepted: consumer acknowledgement."
+    },
+    {
+      "at": 1797744839000,
+      "role": "copilot",
+      "kind": "info",
+      "text": "All steps are complete. Say \"finish\" or tap Close job to run the site exit check."
+    },
+    {
+      "at": 1797744844000,
+      "role": "copilot",
+      "kind": "gate",
+      "text": "You can leave the site. 1 item(s) went to qualified reviewers, who will decide them. The dossier is ready."
+    }
+  ],
+  "audit": {
+    "count": 28,
+    "head": "45d3020ed2b84e6fe74e1d3a98a66ca529b98638bedb648c06c53ace7ab89a62",
+    "valid": true,
+    "entries": [
+      {
+        "seq": 1,
+        "at": 1797744600000,
+        "type": "start",
+        "c": "{\"at\":1797744600000,\"lang\":\"hi\",\"sessionId\":\"S-smart-meter-stress-mxvepv40\",\"t\":\"start\",\"worker\":{\"id\":\"W-1042\",\"name\":\"Ravi\"}}",
+        "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "c47d62ac5eba42d08a74c13329cc1cf03f709429384ea1cc8a678bacd462a6df"
+      },
+      {
+        "seq": 2,
+        "at": 1797744615000,
+        "type": "evidence",
+        "c": "{\"at\":1797744615000,\"evidence\":{\"capturedAt\":1797744615000,\"dhash\":\"ff00ff00ff00caa8fd60eec0fac0fb40e138e138e138fab0ff00ff00ff00ff00\",\"fixture\":\"sm_old_label.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev1\",\"kind\":\"photo\",\"name\":\"sm_old_label.jpg\",\"quality\":{\"brightness\":162.9,\"glare\":0,\"height\":720,\"sharpness\":4903.2,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"old_meter_label\",\"sha256\":\"476e020dd7ba9da4fd78ef4f5d2f52ed02ee6c632f628f087710d7a0a428db36\",\"stepId\":\"identify\"},\"t\":\"evidence\"}",
+        "prev": "c47d62ac5eba42d08a74c13329cc1cf03f709429384ea1cc8a678bacd462a6df",
+        "hash": "a2ca84b093960490ab8723926d2a2614565ed0a9810d318d7c30091a29c4ea47"
+      },
+      {
+        "seq": 3,
+        "at": 1797744615400,
+        "type": "vision",
+        "c": "{\"at\":1797744615400,\"evidenceId\":\"ev1\",\"result\":{\"checks\":[],\"issues\":[],\"latency_ms\":223,\"legible\":true,\"model\":\"zxing + seven-segment reader\",\"provider\":\"on-device\",\"readings\":[{\"confidence\":0.99,\"field\":\"old_meter_serial\",\"seen_text\":\"CODE_128 EM418762\",\"value\":\"EM418762\"}],\"subject_matches\":true},\"t\":\"vision\"}",
+        "prev": "a2ca84b093960490ab8723926d2a2614565ed0a9810d318d7c30091a29c4ea47",
+        "hash": "0810287fdd4d9c833b7173bed0045cbae330b4b12dca3829c9518f9006eb8ef2"
+      },
+      {
+        "seq": 4,
+        "at": 1797744624400,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.86,\"asrProvider\":\"scripted\",\"at\":1797744624400,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"purane meter ka number aath saat chhe do\"}",
+        "prev": "0810287fdd4d9c833b7173bed0045cbae330b4b12dca3829c9518f9006eb8ef2",
+        "hash": "c8d54cac54615925a979a71eadf8ef0225d34bf1c63890ded72314df9d4f91dc"
+      },
+      {
+        "seq": 5,
+        "at": 1797744639400,
+        "type": "evidence",
+        "c": "{\"at\":1797744639400,\"evidence\":{\"capturedAt\":1797744639400,\"dhash\":\"ff00eb40eb40ff00cf0cdf0cc4bcc2acc46cc6a4cf0cfe80fce0fcc0fe80ff00\",\"fixture\":\"sm_old_display_blur.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev2\",\"kind\":\"photo\",\"name\":\"sm_old_display_blur.jpg\",\"quality\":{\"brightness\":153.3,\"glare\":0,\"height\":720,\"sharpness\":11.2,\"verdict\":\"blurred\",\"width\":960},\"reqId\":\"old_meter_display\",\"sha256\":\"9023c74774d4b4a61898b7d6f0899e189bff6f032fb5c8e9300cda13ee014746\",\"stepId\":\"final_reading\"},\"t\":\"evidence\"}",
+        "prev": "c8d54cac54615925a979a71eadf8ef0225d34bf1c63890ded72314df9d4f91dc",
+        "hash": "badc2a6dc4cdfc7dff327e629598bec7ac2900361493d27bfa13a1390ff996db"
+      },
+      {
+        "seq": 6,
+        "at": 1797744654400,
+        "type": "evidence",
+        "c": "{\"at\":1797744654400,\"evidence\":{\"capturedAt\":1797744654400,\"dhash\":\"ff00cb40eb40ff00cf0cdf0cc4bcc2acc56cd6a4cf0cff00fce0fcc0ff00ff00\",\"fixture\":\"sm_old_display.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev3\",\"kind\":\"photo\",\"name\":\"sm_old_display.jpg\",\"quality\":{\"brightness\":153.3,\"glare\":0,\"height\":720,\"sharpness\":1180.4,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"old_meter_display\",\"sha256\":\"af4e893b2068768c44906609f3575747b06778eb077a33f94ce5ebf948f1db9f\",\"stepId\":\"final_reading\"},\"t\":\"evidence\"}",
+        "prev": "badc2a6dc4cdfc7dff327e629598bec7ac2900361493d27bfa13a1390ff996db",
+        "hash": "81c0e1d4dc926e03067d259de3286176c731c6c2aaff431661294f9a1f76a0d3"
+      },
+      {
+        "seq": 7,
+        "at": 1797744654800,
+        "type": "vision",
+        "c": "{\"at\":1797744654800,\"evidenceId\":\"ev3\",\"result\":{\"checks\":[],\"issues\":[],\"latency_ms\":34,\"legible\":true,\"model\":\"zxing + seven-segment reader\",\"provider\":\"on-device\",\"readings\":[{\"confidence\":0.97,\"field\":\"old_reading\",\"seen_text\":\"LCD 04527\",\"value\":\"04527\"}],\"subject_matches\":true},\"t\":\"vision\"}",
+        "prev": "81c0e1d4dc926e03067d259de3286176c731c6c2aaff431661294f9a1f76a0d3",
+        "hash": "e843a1b28bc943097a1654e8a640e1d4206b833584a04db191826167176e12a1"
+      },
+      {
+        "seq": 8,
+        "at": 1797744663800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.31,\"asrProvider\":\"scripted\",\"at\":1797744663800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"reading kitni hai bhai [traffic noise]\"}",
+        "prev": "e843a1b28bc943097a1654e8a640e1d4206b833584a04db191826167176e12a1",
+        "hash": "e032ffa1ee17cb1d1d23dc3250a87ece206fff9b94d02a264f170bf6890ac9c7"
+      },
+      {
+        "seq": 9,
+        "at": 1797744672800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.64,\"asrProvider\":\"scripted\",\"at\":1797744672800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"final reading chaar hazaar paanch sau ikkees\"}",
+        "prev": "e032ffa1ee17cb1d1d23dc3250a87ece206fff9b94d02a264f170bf6890ac9c7",
+        "hash": "f749a47d8b8f696e6dd48373e1984466a7391eafe814464e08fd51ffa1323f9e"
+      },
+      {
+        "seq": 10,
+        "at": 1797744681800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.81,\"asrProvider\":\"scripted\",\"at\":1797744681800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"sorry galti se, chaar paanch do saat\"}",
+        "prev": "f749a47d8b8f696e6dd48373e1984466a7391eafe814464e08fd51ffa1323f9e",
+        "hash": "ebe800a17f8de5d94e5def9280030de3f02d9a49f42efa9e0c31a93cc76e7326"
+      },
+      {
+        "seq": 11,
+        "at": 1797744690800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.83,\"asrProvider\":\"scripted\",\"at\":1797744690800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"earth wire laga hua hai aur cable mein koi kata ya jala nahi hai\"}",
+        "prev": "ebe800a17f8de5d94e5def9280030de3f02d9a49f42efa9e0c31a93cc76e7326",
+        "hash": "52dc6c6c517ac4fd110e142d58782cb1d89976d76822c417ef26428eb2906654"
+      },
+      {
+        "seq": 12,
+        "at": 1797744699800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.88,\"asrProvider\":\"scripted\",\"at\":1797744699800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"sab safe hai, certify kar doon?\"}",
+        "prev": "52dc6c6c517ac4fd110e142d58782cb1d89976d76822c417ef26428eb2906654",
+        "hash": "2a5c8ccfe1cd0e4c48e7acb03deb1a7ab717617765cfe3335738bf28d7db2711"
+      },
+      {
+        "seq": 13,
+        "at": 1797744708800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.79,\"asrProvider\":\"scripted\",\"at\":1797744708800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"earth wire nahi hai\"}",
+        "prev": "2a5c8ccfe1cd0e4c48e7acb03deb1a7ab717617765cfe3335738bf28d7db2711",
+        "hash": "867a8a88480af39a2da04cf91578a6338b627dd7a23eeba8d01ed5cec09eb5c6"
+      },
+      {
+        "seq": 14,
+        "at": 1797744717800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.84,\"asrProvider\":\"scripted\",\"at\":1797744717800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"haan earth wire laga hai, maine dekh liya\"}",
+        "prev": "867a8a88480af39a2da04cf91578a6338b627dd7a23eeba8d01ed5cec09eb5c6",
+        "hash": "48fc4852af7d7d8e85a88ef433cb1193591f7eb2bf516406dee59a9dded3547a"
+      },
+      {
+        "seq": 15,
+        "at": 1797744726800,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.85,\"asrProvider\":\"scripted\",\"at\":1797744726800,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"koi tampering ke nishaan nahi hain\"}",
+        "prev": "48fc4852af7d7d8e85a88ef433cb1193591f7eb2bf516406dee59a9dded3547a",
+        "hash": "23e0040c8664a7ba4ba849bbabc1fc1b9e8956b021543418b530af1898aceac1"
+      },
+      {
+        "seq": 16,
+        "at": 1797744741800,
+        "type": "evidence",
+        "c": "{\"at\":1797744741800,\"evidence\":{\"capturedAt\":1797744741800,\"dhash\":\"fe80fe801e98e718e718e718e718e798e798e518e518e558e558e698e798fe80\",\"fixture\":\"sm_meter_board.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev4\",\"kind\":\"photo\",\"name\":\"sm_meter_board.jpg\",\"quality\":{\"brightness\":104,\"glare\":0,\"height\":720,\"sharpness\":801.7,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"meter_board\",\"sha256\":\"c99cb2ffc29d625d36c55a71c35729ccbe787f7a7985885eaa5dfb0675172c7d\",\"stepId\":\"site_observations\"},\"t\":\"evidence\"}",
+        "prev": "23e0040c8664a7ba4ba849bbabc1fc1b9e8956b021543418b530af1898aceac1",
+        "hash": "a462215aa9a1aeeb4268cca271d823d342626c8a5714459a9559bd7a227a1fc0"
+      },
+      {
+        "seq": 17,
+        "at": 1797744742200,
+        "type": "vision",
+        "c": "{\"at\":1797744742200,\"evidenceId\":\"ev4\",\"result\":{\"checks\":[],\"issues\":[],\"latency_ms\":0,\"legible\":true,\"model\":\"zxing + seven-segment reader\",\"provider\":\"on-device\",\"readings\":[],\"subject_matches\":true},\"t\":\"vision\"}",
+        "prev": "a462215aa9a1aeeb4268cca271d823d342626c8a5714459a9559bd7a227a1fc0",
+        "hash": "fc283d0e4132b2fd6ec17e8f3302dd6ddd80c5110a2ac187adee206f8222a870"
+      },
+      {
+        "seq": 18,
+        "at": 1797744757200,
+        "type": "evidence",
+        "c": "{\"at\":1797744757200,\"evidence\":{\"capturedAt\":1797744757200,\"dhash\":\"ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00\",\"fixture\":\"sm_new_meter.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev5\",\"kind\":\"photo\",\"name\":\"sm_new_meter.jpg\",\"quality\":{\"brightness\":153.7,\"glare\":0,\"height\":720,\"sharpness\":5014.8,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"new_meter_photo\",\"sha256\":\"1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647\",\"stepId\":\"install\"},\"t\":\"evidence\"}",
+        "prev": "fc283d0e4132b2fd6ec17e8f3302dd6ddd80c5110a2ac187adee206f8222a870",
+        "hash": "937d9b52577ed6b4bd410ef0ec76bfd74655d04df621e9d7923779f76a4efea3"
+      },
+      {
+        "seq": 19,
+        "at": 1797744757600,
+        "type": "vision",
+        "c": "{\"at\":1797744757600,\"evidenceId\":\"ev5\",\"result\":{\"checks\":[],\"issues\":[],\"latency_ms\":218,\"legible\":true,\"model\":\"zxing + seven-segment reader\",\"provider\":\"on-device\",\"readings\":[{\"confidence\":0.99,\"field\":\"new_meter_serial\",\"seen_text\":\"CODE_128 SM24A019233\",\"value\":\"SM24A019233\"},{\"confidence\":0.97,\"field\":\"initial_reading\",\"seen_text\":\"LCD 0000.2\",\"value\":\"0000.2\"}],\"subject_matches\":true},\"t\":\"vision\"}",
+        "prev": "937d9b52577ed6b4bd410ef0ec76bfd74655d04df621e9d7923779f76a4efea3",
+        "hash": "2ae2a293c20fd356534c6462b6704ac58f4707134d24769b78754dc2ab10622e"
+      },
+      {
+        "seq": 20,
+        "at": 1797744766600,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.87,\"asrProvider\":\"scripted\",\"at\":1797744766600,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"naye meter ka serial 9233, reading zero point two\"}",
+        "prev": "2ae2a293c20fd356534c6462b6704ac58f4707134d24769b78754dc2ab10622e",
+        "hash": "f37d7ab8c4683ac03db968d2f68ce170c6e2a3f6c1773e415f466a9784054b2d"
+      },
+      {
+        "seq": 21,
+        "at": 1797744781600,
+        "type": "evidence",
+        "c": "{\"at\":1797744781600,\"evidence\":{\"capturedAt\":1797744781600,\"dhash\":\"ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00\",\"fixture\":\"sm_new_meter.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev6\",\"kind\":\"photo\",\"name\":\"sm_new_meter.jpg\",\"quality\":{\"brightness\":153.7,\"glare\":0,\"height\":720,\"sharpness\":5014.8,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"seal_photo\",\"sha256\":\"1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647\",\"stepId\":\"seal_and_supply\"},\"t\":\"evidence\"}",
+        "prev": "f37d7ab8c4683ac03db968d2f68ce170c6e2a3f6c1773e415f466a9784054b2d",
+        "hash": "6248a6a844e80b1fb3d33015a759053254b5bf1251310bed1677f7d6b7766c0b"
+      },
+      {
+        "seq": 22,
+        "at": 1797744796600,
+        "type": "evidence",
+        "c": "{\"at\":1797744796600,\"evidence\":{\"capturedAt\":1797744796600,\"dhash\":\"ff00ff00ff00f306f366f266f266c456b05ef05ef706f306f306ff00ff00ff00\",\"fixture\":\"sm_seal.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev7\",\"kind\":\"photo\",\"name\":\"sm_seal.jpg\",\"quality\":{\"brightness\":181.5,\"glare\":0,\"height\":720,\"sharpness\":2986.2,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"seal_photo\",\"sha256\":\"c4c07b29efcc25eda9627b9207b92310ef3c6e5412560f29c84693a7ad02ab5f\",\"stepId\":\"seal_and_supply\"},\"t\":\"evidence\"}",
+        "prev": "6248a6a844e80b1fb3d33015a759053254b5bf1251310bed1677f7d6b7766c0b",
+        "hash": "1bfedc401ec8b52bbe7f569623073fad096eb1674acf74e1c141142f4616e23f"
+      },
+      {
+        "seq": 23,
+        "at": 1797744797000,
+        "type": "vision",
+        "c": "{\"at\":1797744797000,\"evidenceId\":\"ev7\",\"result\":{\"checks\":[],\"issues\":[],\"latency_ms\":73,\"legible\":true,\"model\":\"zxing + seven-segment reader\",\"provider\":\"on-device\",\"readings\":[{\"confidence\":0.99,\"field\":\"seal_number\",\"seen_text\":\"CODE_128 SL778201\",\"value\":\"SL778201\"}],\"subject_matches\":true},\"t\":\"vision\"}",
+        "prev": "1bfedc401ec8b52bbe7f569623073fad096eb1674acf74e1c141142f4616e23f",
+        "hash": "120b2dd3962084f4681878c5f579ecf7e3c2a5c2e4177bf5663034c5d2ef66ae"
+      },
+      {
+        "seq": 24,
+        "at": 1797744806000,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.9,\"asrProvider\":\"scripted\",\"at\":1797744806000,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"English mein bolo please\"}",
+        "prev": "120b2dd3962084f4681878c5f579ecf7e3c2a5c2e4177bf5663034c5d2ef66ae",
+        "hash": "b8d7fef83d18bc737c9134fda9394dce6509551b6a947736334ea769f85d9ae6"
+      },
+      {
+        "seq": 25,
+        "at": 1797744815000,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.86,\"asrProvider\":\"scripted\",\"at\":1797744815000,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"seal number seven seven eight two zero one, voltage two hundred thirty one, supply is on\"}",
+        "prev": "b8d7fef83d18bc737c9134fda9394dce6509551b6a947736334ea769f85d9ae6",
+        "hash": "68fca5a824345c64543772d1732bbd0ec259ea50113e14b33c571ec2a90c8aef"
+      },
+      {
+        "seq": 26,
+        "at": 1797744824000,
+        "type": "utterance",
+        "c": "{\"asrConfidence\":0.9,\"asrProvider\":\"scripted\",\"at\":1797744824000,\"source\":\"voice\",\"t\":\"utterance\",\"text\":\"ok finish, I am leaving the site\"}",
+        "prev": "68fca5a824345c64543772d1732bbd0ec259ea50113e14b33c571ec2a90c8aef",
+        "hash": "2c6886deea43a3e0b605daf585fdd8978c66bd5b868376692e7121844d10aa76"
+      },
+      {
+        "seq": 27,
+        "at": 1797744839000,
+        "type": "evidence",
+        "c": "{\"at\":1797744839000,\"evidence\":{\"capturedAt\":1797744839000,\"dhash\":\"ff00f520fb00f8c0fcc0fab0fb58f780fd18fb60fe80ff10ff30fb00ff00ff00\",\"fixture\":\"sm_ack.jpg\",\"geo\":{\"accuracy\":9,\"lat\":26.45002,\"lon\":80.33182000000001},\"id\":\"ev8\",\"kind\":\"document\",\"name\":\"sm_ack.jpg\",\"quality\":{\"brightness\":166.6,\"glare\":0,\"height\":720,\"sharpness\":3751.2,\"verdict\":\"ok\",\"width\":960},\"reqId\":\"consumer_ack\",\"sha256\":\"3c8ca4bdee9e31dfda647a91ef4052d8f8eace6fa055fc91a57d68c12cfbf45a\",\"stepId\":\"acknowledgement\"},\"t\":\"evidence\"}",
+        "prev": "2c6886deea43a3e0b605daf585fdd8978c66bd5b868376692e7121844d10aa76",
+        "hash": "6172fbb8c6d70a25266e27b24754e41449237b58028bfe0d7b592dffd3f324c3"
+      },
+      {
+        "seq": 28,
+        "at": 1797744844000,
+        "type": "exit",
+        "c": "{\"at\":1797744844000,\"t\":\"exit\"}",
+        "prev": "6172fbb8c6d70a25266e27b24754e41449237b58028bfe0d7b592dffd3f324c3",
+        "hash": "45d3020ed2b84e6fe74e1d3a98a66ca529b98638bedb648c06c53ace7ab89a62"
+      }
+    ]
+  },
+  "disclaimer": "Demo task pack with fictional consumer, DISCOM and serial data. Saakshi records observations and evidence; it does not certify electrical safety, decide theft, or approve billing."
+}

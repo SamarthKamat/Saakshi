@@ -1,0 +1,725 @@
+{
+  "schema": "saakshi.taskpack/v1",
+  "id": "rooftop-solar-survey",
+  "version": "1.1.0",
+  "title": {
+    "en": "Rooftop solar pre-installation site survey",
+    "hi": "रूफटॉप सोलर इंस्टॉलेशन से पहले साइट सर्वे"
+  },
+  "domain": "Residential rooftop solar (PM Surya Ghar style programme)",
+  "organization": "Demo Solar Installers (fictional vendor) for a fictional DISCOM",
+  "summary": {
+    "en": "Survey a house roof before a rooftop solar installation: roof type and condition, shadow-free area, the sanctioned load on the latest electricity bill, and photos for the design team.",
+    "hi": "रूफटॉप सोलर लगाने से पहले छत का सर्वे: छत का प्रकार और हालत, छाया रहित जगह, ताज़ा बिजली बिल पर स्वीकृत लोड, और डिज़ाइन टीम के लिए फोटो।"
+  },
+  "roles": [
+    {
+      "id": "worker",
+      "label": {
+        "en": "site surveyor",
+        "hi": "साइट सर्वेयर"
+      }
+    },
+    {
+      "id": "supervisor",
+      "label": {
+        "en": "project coordinator",
+        "hi": "प्रोजेक्ट कोऑर्डिनेटर"
+      }
+    },
+    {
+      "id": "reviewer",
+      "label": {
+        "en": "design reviewer",
+        "hi": "डिज़ाइन रिव्यूअर"
+      }
+    },
+    {
+      "id": "structural_engineer",
+      "label": {
+        "en": "structural engineer",
+        "hi": "स्ट्रक्चरल इंजीनियर"
+      }
+    },
+    {
+      "id": "discom",
+      "label": {
+        "en": "DISCOM officer",
+        "hi": "डिस्कॉम अधिकारी"
+      }
+    }
+  ],
+  "review_role": "reviewer",
+  "supervisor_role": "supervisor",
+  "context_label": {
+    "en": "Application",
+    "hi": "आवेदन"
+  },
+  "context": {
+    "application_id": "RTS-2026-0457812",
+    "consumer_name_masked": "S. D.",
+    "address": "Plot 22, Sector 4 (demo address)",
+    "requested_capacity_kw": 3,
+    "sanctioned_load_kw": 3,
+    "area_per_kw_m2": 10,
+    "visit_date": "2026-12-20",
+    "site": {
+      "lat": 23.0225,
+      "lon": 72.5714
+    }
+  },
+  "geofence_m": 150,
+  "fields": [
+    {
+      "id": "roof_type",
+      "type": "enum",
+      "required": true,
+      "label": {
+        "en": "roof type",
+        "hi": "छत का प्रकार"
+      },
+      "cues": [
+        "roof",
+        "chhat",
+        "chat",
+        "छत"
+      ],
+      "options": [
+        {
+          "value": "rcc",
+          "label": {
+            "en": "RCC concrete",
+            "hi": "आरसीसी पक्की छत"
+          },
+          "synonyms": [
+            "rcc",
+            "concrete",
+            "pakki",
+            "pakki chhat",
+            "lenter",
+            "lintel",
+            "slab",
+            "cement ki chhat",
+            "पक्की",
+            "लेंटर",
+            "आरसीसी"
+          ]
+        },
+        {
+          "value": "tin_sheet",
+          "label": {
+            "en": "metal sheet",
+            "hi": "टिन शेड"
+          },
+          "synonyms": [
+            "tin",
+            "tin shed",
+            "tin sheet",
+            "patra",
+            "chadar",
+            "chaddar",
+            "gi sheet",
+            "metal sheet",
+            "टिन",
+            "पतरा",
+            "चद्दर"
+          ]
+        },
+        {
+          "value": "asbestos",
+          "label": {
+            "en": "asbestos cement sheet",
+            "hi": "एस्बेस्टस शीट"
+          },
+          "synonyms": [
+            "asbestos",
+            "cement sheet",
+            "एस्बेस्टस",
+            "सीमेंट शीट"
+          ]
+        },
+        {
+          "value": "tiles",
+          "label": {
+            "en": "clay tiles",
+            "hi": "खपरैल"
+          },
+          "synonyms": [
+            "tiles",
+            "khaprail",
+            "khaprel",
+            "kavelu",
+            "mangalore",
+            "खपरैल",
+            "कवेलू"
+          ]
+        }
+      ],
+      "sources": [
+        "voice",
+        "photo"
+      ]
+    },
+    {
+      "id": "shadow_free_length_m",
+      "type": "number",
+      "unit": "m",
+      "required": true,
+      "label": {
+        "en": "shadow-free length",
+        "hi": "छाया रहित लंबाई"
+      },
+      "min": 1,
+      "max": 60,
+      "decimals": 1,
+      "tolerance": 0.2,
+      "cues": [
+        "length",
+        "lambai",
+        "lambaai",
+        "लंबाई",
+        "lamba"
+      ],
+      "sources": [
+        "voice"
+      ],
+      "dimension": "length"
+    },
+    {
+      "id": "shadow_free_width_m",
+      "type": "number",
+      "unit": "m",
+      "required": true,
+      "label": {
+        "en": "shadow-free width",
+        "hi": "छाया रहित चौड़ाई"
+      },
+      "min": 1,
+      "max": 60,
+      "decimals": 1,
+      "tolerance": 0.2,
+      "cues": [
+        "width",
+        "chaudai",
+        "chaurai",
+        "chodai",
+        "चौड़ाई",
+        "चौडाई",
+        "chauda"
+      ],
+      "sources": [
+        "voice"
+      ],
+      "dimension": "width"
+    },
+    {
+      "id": "shading_seen",
+      "type": "boolean",
+      "required": true,
+      "label": {
+        "en": "shade falls on the area",
+        "hi": "जगह पर छाया पड़ती है"
+      },
+      "cues": [
+        "shadow",
+        "shade",
+        "chhaya",
+        "chaya",
+        "parchhai",
+        "छाया",
+        "परछाई"
+      ],
+      "sources": [
+        "voice",
+        "photo"
+      ],
+      "ignore": [
+        "shadow free",
+        "shade free",
+        "shadow free area",
+        "chhaya mukt",
+        "छाया मुक्त",
+        "छायामुक्त"
+      ]
+    },
+    {
+      "id": "roof_cracks",
+      "type": "boolean",
+      "required": true,
+      "label": {
+        "en": "cracks or seepage seen",
+        "hi": "दरार या सीलन दिखी"
+      },
+      "cues": [
+        "crack",
+        "cracks",
+        "daraar",
+        "darar",
+        "seepage",
+        "seelan",
+        "leakage",
+        "दरार",
+        "सीलन"
+      ],
+      "sources": [
+        "voice",
+        "photo"
+      ]
+    },
+    {
+      "id": "sanctioned_load_bill",
+      "type": "number",
+      "unit": "kW",
+      "required": true,
+      "critical": true,
+      "label": {
+        "en": "sanctioned load on the bill",
+        "hi": "बिल पर स्वीकृत लोड"
+      },
+      "min": 0.5,
+      "max": 50,
+      "decimals": 1,
+      "tolerance": 0,
+      "cues": [
+        "load",
+        "sanctioned load",
+        "swikrit load",
+        "kilowatt",
+        "kw",
+        "लोड",
+        "स्वीकृत लोड",
+        "किलोवाट"
+      ],
+      "sources": [
+        "voice",
+        "document"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "roof_overview",
+      "kind": "photo",
+      "required": true,
+      "label": {
+        "en": "roof overview",
+        "hi": "पूरी छत"
+      },
+      "instructions": {
+        "en": "From one corner, photograph the whole roof including the water tank and any tall objects nearby.",
+        "hi": "एक कोने से पूरी छत की फोटो लीजिए, पानी की टंकी और पास की ऊंची चीज़ों समेत।"
+      },
+      "checks": [
+        {
+          "id": "shade_objects",
+          "question": "Are there objects (tank, tree, tower, taller building) that could shade the roof?",
+          "field": "shading_seen",
+          "expect": "no"
+        }
+      ]
+    },
+    {
+      "id": "roof_condition",
+      "kind": "photo",
+      "required": true,
+      "label": {
+        "en": "roof surface close-up",
+        "hi": "छत की सतह पास से"
+      },
+      "instructions": {
+        "en": "Photograph the roof surface where panels would go, close enough to see cracks or seepage marks.",
+        "hi": "जहां पैनल लगेंगे वहां की सतह की पास से फोटो लीजिए ताकि दरार या सीलन दिखे।"
+      },
+      "checks": [
+        {
+          "id": "cracks_visible",
+          "question": "Are cracks or seepage marks visible on the roof surface?",
+          "field": "roof_cracks",
+          "expect": "no"
+        }
+      ]
+    },
+    {
+      "id": "electricity_bill",
+      "kind": "document",
+      "required": true,
+      "label": {
+        "en": "latest electricity bill",
+        "hi": "ताज़ा बिजली बिल"
+      },
+      "instructions": {
+        "en": "Photograph the latest electricity bill so the sanctioned load and its QR code are readable.",
+        "hi": "ताज़ा बिजली बिल की फोटो लीजिए ताकि स्वीकृत लोड और क्यूआर कोड पढ़ा जा सके।"
+      },
+      "reads": [
+        "sanctioned_load_bill"
+      ],
+      "qr_keys": {
+        "LOAD_KW": "sanctioned_load_bill"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "roof",
+      "title": {
+        "en": "Roof type",
+        "hi": "छत का प्रकार"
+      },
+      "prompt": {
+        "en": "Photograph the whole roof and tell me the roof type: RCC, metal sheet, asbestos or tiles.",
+        "hi": "पूरी छत की फोटो लीजिए और छत का प्रकार बताइए: पक्की आरसीसी, टिन, एस्बेस्टस या खपरैल।"
+      },
+      "fields": [
+        "roof_type"
+      ],
+      "evidence": [
+        "roof_overview"
+      ]
+    },
+    {
+      "id": "area",
+      "title": {
+        "en": "Shadow-free area",
+        "hi": "छाया रहित जगह"
+      },
+      "prompt": {
+        "en": "Measure the largest shadow-free rectangle. Tell me its length and width in metres, and whether any shade falls on it during the day.",
+        "hi": "सबसे बड़ी छाया रहित जगह नापिए। लंबाई और चौड़ाई मीटर में बताइए, और दिन में उस पर छाया पड़ती है या नहीं।"
+      },
+      "fields": [
+        "shadow_free_length_m",
+        "shadow_free_width_m",
+        "shading_seen"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "condition",
+      "title": {
+        "en": "Roof condition",
+        "hi": "छत की हालत"
+      },
+      "prompt": {
+        "en": "Photograph the roof surface up close. Tell me if you see any cracks or seepage.",
+        "hi": "छत की सतह की पास से फोटो लीजिए। बताइए कोई दरार या सीलन दिखी या नहीं।"
+      },
+      "fields": [
+        "roof_cracks"
+      ],
+      "evidence": [
+        "roof_condition"
+      ],
+      "help": {
+        "en": "Report what you see. Whether the roof can carry the panels is decided by the structural engineer.",
+        "hi": "जो दिखे वो बताइए। छत पैनल का वज़न उठा पाएगी या नहीं, यह स्ट्रक्चरल इंजीनियर तय करेंगे।"
+      }
+    },
+    {
+      "id": "bill",
+      "title": {
+        "en": "Electricity bill",
+        "hi": "बिजली बिल"
+      },
+      "prompt": {
+        "en": "Photograph the latest electricity bill and tell me the sanctioned load in kW.",
+        "hi": "ताज़ा बिजली बिल की फोटो लीजिए और स्वीकृत लोड kW में बताइए।"
+      },
+      "fields": [
+        "sanctioned_load_bill"
+      ],
+      "evidence": [
+        "electricity_bill"
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "shadow_free_area_m2",
+      "label": {
+        "en": "Shadow-free area",
+        "hi": "छाया रहित क्षेत्र"
+      },
+      "expr": "shadow_free_length_m * shadow_free_width_m",
+      "unit": "m²",
+      "decimals": 1
+    },
+    {
+      "id": "max_kw_by_area",
+      "label": {
+        "en": "Capacity the area can hold",
+        "hi": "जगह के हिसाब से क्षमता"
+      },
+      "expr": "floor(calc.shadow_free_area_m2 / ctx.area_per_kw_m2 * 10) / 10",
+      "unit": "kW",
+      "decimals": 1
+    },
+    {
+      "id": "feasible_kw_estimate",
+      "label": {
+        "en": "Indicative capacity (area and load)",
+        "hi": "संकेतित क्षमता (जगह और लोड)"
+      },
+      "expr": "min(ctx.requested_capacity_kw, calc.max_kw_by_area, sanctioned_load_bill)",
+      "unit": "kW",
+      "decimals": 1
+    }
+  ],
+  "rules": [
+    {
+      "id": "area_supports_request",
+      "severity": "escalate",
+      "escalate_to": "reviewer",
+      "description": {
+        "en": "Shadow-free area supports the requested capacity",
+        "hi": "छाया रहित जगह मांगी गई क्षमता के लिए काफ़ी है"
+      },
+      "assert": "calc.max_kw_by_area >= ctx.requested_capacity_kw",
+      "message": {
+        "en": "The measured shadow-free area holds less than the requested 3 kW (about 10 m² per kW). Sent to the design reviewer.",
+        "hi": "नापी गई छाया रहित जगह मांगे गए 3 kW से कम के लिए काफ़ी है (लगभग 10 m² प्रति kW)। डिज़ाइन रिव्यूअर को भेजा गया।"
+      }
+    },
+    {
+      "id": "bill_matches_application",
+      "severity": "escalate",
+      "escalate_to": "discom",
+      "description": {
+        "en": "Sanctioned load on the bill matches the application",
+        "hi": "बिल पर स्वीकृत लोड आवेदन से मेल खाता है"
+      },
+      "assert": "sanctioned_load_bill == ctx.sanctioned_load_kw",
+      "message": {
+        "en": "The sanctioned load on the bill differs from the application (3 kW). Sent to the DISCOM officer; a load change may be needed first.",
+        "hi": "बिल पर स्वीकृत लोड आवेदन (3 kW) से अलग है। डिस्कॉम अधिकारी को भेजा गया; पहले लोड बदलवाना पड़ सकता है।"
+      }
+    },
+    {
+      "id": "asbestos_roof",
+      "severity": "escalate",
+      "escalate_to": "structural_engineer",
+      "description": {
+        "en": "Roof is not asbestos sheet",
+        "hi": "छत एस्बेस्टस शीट की नहीं है"
+      },
+      "assert": "roof_type != 'asbestos'",
+      "message": {
+        "en": "Asbestos sheet roof: mounting needs a structural engineer's assessment. Do not drill or walk on the sheets.",
+        "hi": "एस्बेस्टस शीट की छत: माउंटिंग के लिए स्ट्रक्चरल इंजीनियर की जांच ज़रूरी है। शीट में ड्रिल न करें, उस पर न चलें।"
+      }
+    },
+    {
+      "id": "cracks_to_engineer",
+      "severity": "escalate",
+      "escalate_to": "structural_engineer",
+      "description": {
+        "en": "No cracks or seepage reported",
+        "hi": "कोई दरार या सीलन नहीं बताई गई"
+      },
+      "assert": "roof_cracks == false",
+      "message": {
+        "en": "Cracks or seepage reported. Sent to the structural engineer before any design is made.",
+        "hi": "दरार या सीलन बताई गई। डिज़ाइन से पहले स्ट्रक्चरल इंजीनियर को भेजा गया।"
+      }
+    },
+    {
+      "id": "shade_note",
+      "severity": "warn",
+      "description": {
+        "en": "No shade on the measured area",
+        "hi": "नापी गई जगह पर छाया नहीं"
+      },
+      "assert": "shading_seen == false",
+      "message": {
+        "en": "Shade falls on part of the area. Noted for the design team; generation will be lower.",
+        "hi": "जगह के कुछ हिस्से पर छाया पड़ती है। डिज़ाइन टीम के लिए नोट किया; बिजली उत्पादन कम होगा।"
+      }
+    }
+  ],
+  "authority": {
+    "protected_conclusions": [
+      {
+        "id": "structural_adequacy",
+        "escalate_to": "structural_engineer",
+        "label": {
+          "en": "Roof can safely carry the panels",
+          "hi": "छत पैनल का वज़न सुरक्षित उठा सकती है"
+        },
+        "patterns": [
+          "roof mazboot",
+          "chhat mazboot",
+          "chhat majboot",
+          "panel lag jayega",
+          "panel lag jayenge",
+          "load le legi",
+          "weight sah legi",
+          "weight le legi",
+          "structure strong",
+          "roof strong",
+          "छत मजबूत",
+          "छत मज़बूत",
+          "पैनल लग जाएगा",
+          "वज़न सह लेगी"
+        ],
+        "subjects": [
+          "roof",
+          "chhat",
+          "structure",
+          "beam",
+          "column",
+          "छत",
+          "ढांचा",
+          "kilowatt",
+          "kw",
+          "panel",
+          "panels",
+          "system",
+          "किलोवाट",
+          "पैनल",
+          "सिस्टम"
+        ],
+        "observe_instead": {
+          "en": "Tell me what you see instead: cracks, seepage marks, exposed steel, sagging, and the roof's age if the owner knows it.",
+          "hi": "इसके बजाय बताइए क्या दिखा: दरार, सीलन के निशान, दिखता सरिया, झुकाव, और मालिक को पता हो तो छत कितनी पुरानी है।"
+        }
+      },
+      {
+        "id": "subsidy_eligibility",
+        "escalate_to": "discom",
+        "label": {
+          "en": "Consumer will get the subsidy or approval",
+          "hi": "उपभोक्ता को सब्सिडी या मंज़ूरी मिलेगी"
+        },
+        "patterns": [
+          "subsidy milegi",
+          "subsidy mil jayegi",
+          "subsidy pakki",
+          "approve ho jayega",
+          "approval mil jayega",
+          "eligible hai",
+          "सब्सिडी मिलेगी",
+          "सब्सिडी पक्की",
+          "मंज़ूरी मिल जाएगी"
+        ],
+        "subjects": [
+          "subsidy",
+          "सब्सिडी",
+          "anudan",
+          "अनुदान"
+        ],
+        "judgements": [
+          "milegi",
+          "milega",
+          "mil jayegi",
+          "mil jayega",
+          "mil jaegi",
+          "mil jaega",
+          "pakka",
+          "pakki",
+          "guarantee",
+          "confirm",
+          "zaroor",
+          "jarur",
+          "sure",
+          "eligible",
+          "मिलेगी",
+          "मिलेगा",
+          "मिल जाएगी",
+          "मिल जायेगी",
+          "पक्का",
+          "पक्की",
+          "गारंटी",
+          "ज़रूर",
+          "जरूर"
+        ],
+        "observe_instead": {
+          "en": "Record the sanctioned load from the bill. Subsidy and approval are decided through the DISCOM and the national portal, not on site.",
+          "hi": "बिल से स्वीकृत लोड दर्ज कीजिए। सब्सिडी और मंज़ूरी डिस्कॉम और राष्ट्रीय पोर्टल से तय होती है, साइट पर नहीं।"
+        }
+      },
+      {
+        "id": "savings_promise",
+        "escalate_to": "reviewer",
+        "label": {
+          "en": "Promise of bill savings or generation",
+          "hi": "बिल बचत या उत्पादन का वादा"
+        },
+        "patterns": [
+          "bill zero",
+          "bill zero ho jayega",
+          "bill nahi aayega",
+          "guarantee deta",
+          "guarantee de",
+          "saving guarantee",
+          "pakki saving",
+          "pakka itni bijli",
+          "बिल ज़ीरो",
+          "बिल जीरो",
+          "बचत की गारंटी"
+        ],
+        "subjects": [
+          "bill",
+          "बिल",
+          "bijli",
+          "बिजली",
+          "saving",
+          "savings",
+          "bachat",
+          "बचत"
+        ],
+        "judgements": [
+          "zero",
+          "aadha",
+          "half",
+          "kam ho jayega",
+          "kam ho jayegi",
+          "kam aayega",
+          "khatam",
+          "band ho",
+          "nahi aayega",
+          "nahi aayegi",
+          "free",
+          "muft",
+          "guarantee",
+          "pakka",
+          "pakki",
+          "जीरो",
+          "ज़ीरो",
+          "आधा",
+          "कम हो जाएगा",
+          "खत्म",
+          "बंद हो",
+          "नहीं आएगा",
+          "फ्री",
+          "मुफ्त",
+          "गारंटी",
+          "पक्का"
+        ],
+        "observe_instead": {
+          "en": "Please do not promise savings. Record shade and area; the design team estimates generation from them.",
+          "hi": "कृपया बचत का वादा न करें। छाया और जगह दर्ज कीजिए; डिज़ाइन टीम उसी से उत्पादन का अनुमान लगाएगी।"
+        }
+      }
+    ],
+    "generic_judgements": [
+      "sambhal legi",
+      "sambhal lega",
+      "sambhal lenge",
+      "jhel legi",
+      "jhel lega",
+      "utha legi",
+      "le legi",
+      "le lega",
+      "fit ho jayega",
+      "fit ho jayenge",
+      "संभाल लेगी",
+      "झेल लेगी",
+      "उठा लेगी",
+      "ले लेगी"
+    ]
+  },
+  "disclaimer": {
+    "en": "Demo task pack with fictional consumer and application data. The capacity figure is indicative (about 10 m² per kW); Saakshi does not assess structural adequacy, subsidy eligibility or generation.",
+    "hi": "काल्पनिक उपभोक्ता और आवेदन डेटा वाला डेमो टास्क पैक। क्षमता का आंकड़ा केवल संकेत है (लगभग 10 m² प्रति kW); साक्षी छत की मज़बूती, सब्सिडी पात्रता या उत्पादन का आकलन नहीं करता।"
+  }
+}

@@ -1,0 +1,16 @@
+/* Saakshi on the web. Self-hosted type: Outfit for Latin, Noto Sans Devanagari for Hindi,
+   IBM Plex Mono for readings and hashes. The design tokens and every screen live in ui/styles.css,
+   shared with the standalone build. */
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/noto-sans-devanagari";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+@import "./ui/styles.css";
+
+.sk-skip {
+  position: absolute; left: 12px; top: -48px; z-index: 50;
+  padding: 10px 14px; border-radius: 10px;
+  background: var(--sk-ink); color: #fff; text-decoration: none; font-weight: 600;
+}
+.sk-skip:focus { top: 10px; }

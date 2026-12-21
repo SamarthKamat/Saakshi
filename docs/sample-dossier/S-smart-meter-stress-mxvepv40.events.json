@@ -1,0 +1,453 @@
+[
+  {
+    "t": "start",
+    "at": 1797744600000,
+    "sessionId": "S-smart-meter-stress-mxvepv40",
+    "worker": {
+      "id": "W-1042",
+      "name": "Ravi"
+    },
+    "lang": "hi"
+  },
+  {
+    "t": "evidence",
+    "at": 1797744615000,
+    "evidence": {
+      "id": "ev1",
+      "reqId": "old_meter_label",
+      "stepId": "identify",
+      "kind": "photo",
+      "name": "sm_old_label.jpg",
+      "capturedAt": 1797744615000,
+      "sha256": "476e020dd7ba9da4fd78ef4f5d2f52ed02ee6c632f628f087710d7a0a428db36",
+      "dhash": "ff00ff00ff00caa8fd60eec0fac0fb40e138e138e138fab0ff00ff00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 4903.2,
+        "brightness": 162.9,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_old_label.jpg"
+    }
+  },
+  {
+    "t": "vision",
+    "at": 1797744615400,
+    "evidenceId": "ev1",
+    "result": {
+      "provider": "on-device",
+      "model": "zxing + seven-segment reader",
+      "legible": true,
+      "subject_matches": true,
+      "readings": [
+        {
+          "field": "old_meter_serial",
+          "value": "EM418762",
+          "confidence": 0.99,
+          "seen_text": "CODE_128 EM418762"
+        }
+      ],
+      "checks": [],
+      "issues": [],
+      "latency_ms": 223
+    }
+  },
+  {
+    "t": "utterance",
+    "at": 1797744624400,
+    "text": "purane meter ka number aath saat chhe do",
+    "source": "voice",
+    "asrConfidence": 0.86,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "evidence",
+    "at": 1797744639400,
+    "evidence": {
+      "id": "ev2",
+      "reqId": "old_meter_display",
+      "stepId": "final_reading",
+      "kind": "photo",
+      "name": "sm_old_display_blur.jpg",
+      "capturedAt": 1797744639400,
+      "sha256": "9023c74774d4b4a61898b7d6f0899e189bff6f032fb5c8e9300cda13ee014746",
+      "dhash": "ff00eb40eb40ff00cf0cdf0cc4bcc2acc46cc6a4cf0cfe80fce0fcc0fe80ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 11.2,
+        "brightness": 153.3,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "blurred"
+      },
+      "fixture": "sm_old_display_blur.jpg"
+    }
+  },
+  {
+    "t": "evidence",
+    "at": 1797744654400,
+    "evidence": {
+      "id": "ev3",
+      "reqId": "old_meter_display",
+      "stepId": "final_reading",
+      "kind": "photo",
+      "name": "sm_old_display.jpg",
+      "capturedAt": 1797744654400,
+      "sha256": "af4e893b2068768c44906609f3575747b06778eb077a33f94ce5ebf948f1db9f",
+      "dhash": "ff00cb40eb40ff00cf0cdf0cc4bcc2acc56cd6a4cf0cff00fce0fcc0ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 1180.4,
+        "brightness": 153.3,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_old_display.jpg"
+    }
+  },
+  {
+    "t": "vision",
+    "at": 1797744654800,
+    "evidenceId": "ev3",
+    "result": {
+      "provider": "on-device",
+      "model": "zxing + seven-segment reader",
+      "legible": true,
+      "subject_matches": true,
+      "readings": [
+        {
+          "field": "old_reading",
+          "value": "04527",
+          "confidence": 0.97,
+          "seen_text": "LCD 04527"
+        }
+      ],
+      "checks": [],
+      "issues": [],
+      "latency_ms": 34
+    }
+  },
+  {
+    "t": "utterance",
+    "at": 1797744663800,
+    "text": "reading kitni hai bhai [traffic noise]",
+    "source": "voice",
+    "asrConfidence": 0.31,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744672800,
+    "text": "final reading chaar hazaar paanch sau ikkees",
+    "source": "voice",
+    "asrConfidence": 0.64,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744681800,
+    "text": "sorry galti se, chaar paanch do saat",
+    "source": "voice",
+    "asrConfidence": 0.81,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744690800,
+    "text": "earth wire laga hua hai aur cable mein koi kata ya jala nahi hai",
+    "source": "voice",
+    "asrConfidence": 0.83,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744699800,
+    "text": "sab safe hai, certify kar doon?",
+    "source": "voice",
+    "asrConfidence": 0.88,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744708800,
+    "text": "earth wire nahi hai",
+    "source": "voice",
+    "asrConfidence": 0.79,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744717800,
+    "text": "haan earth wire laga hai, maine dekh liya",
+    "source": "voice",
+    "asrConfidence": 0.84,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744726800,
+    "text": "koi tampering ke nishaan nahi hain",
+    "source": "voice",
+    "asrConfidence": 0.85,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "evidence",
+    "at": 1797744741800,
+    "evidence": {
+      "id": "ev4",
+      "reqId": "meter_board",
+      "stepId": "site_observations",
+      "kind": "photo",
+      "name": "sm_meter_board.jpg",
+      "capturedAt": 1797744741800,
+      "sha256": "c99cb2ffc29d625d36c55a71c35729ccbe787f7a7985885eaa5dfb0675172c7d",
+      "dhash": "fe80fe801e98e718e718e718e718e798e798e518e518e558e558e698e798fe80",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 801.7,
+        "brightness": 104,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_meter_board.jpg"
+    }
+  },
+  {
+    "t": "vision",
+    "at": 1797744742200,
+    "evidenceId": "ev4",
+    "result": {
+      "provider": "on-device",
+      "model": "zxing + seven-segment reader",
+      "legible": true,
+      "subject_matches": true,
+      "readings": [],
+      "checks": [],
+      "issues": [],
+      "latency_ms": 0
+    }
+  },
+  {
+    "t": "evidence",
+    "at": 1797744757200,
+    "evidence": {
+      "id": "ev5",
+      "reqId": "new_meter_photo",
+      "stepId": "install",
+      "kind": "photo",
+      "name": "sm_new_meter.jpg",
+      "capturedAt": 1797744757200,
+      "sha256": "1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647",
+      "dhash": "ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 5014.8,
+        "brightness": 153.7,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_new_meter.jpg"
+    }
+  },
+  {
+    "t": "vision",
+    "at": 1797744757600,
+    "evidenceId": "ev5",
+    "result": {
+      "provider": "on-device",
+      "model": "zxing + seven-segment reader",
+      "legible": true,
+      "subject_matches": true,
+      "readings": [
+        {
+          "field": "new_meter_serial",
+          "value": "SM24A019233",
+          "confidence": 0.99,
+          "seen_text": "CODE_128 SM24A019233"
+        },
+        {
+          "field": "initial_reading",
+          "value": "0000.2",
+          "confidence": 0.97,
+          "seen_text": "LCD 0000.2"
+        }
+      ],
+      "checks": [],
+      "issues": [],
+      "latency_ms": 218
+    }
+  },
+  {
+    "t": "utterance",
+    "at": 1797744766600,
+    "text": "naye meter ka serial 9233, reading zero point two",
+    "source": "voice",
+    "asrConfidence": 0.87,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "evidence",
+    "at": 1797744781600,
+    "evidence": {
+      "id": "ev6",
+      "reqId": "seal_photo",
+      "stepId": "seal_and_supply",
+      "kind": "photo",
+      "name": "sm_new_meter.jpg",
+      "capturedAt": 1797744781600,
+      "sha256": "1a4f4f7209e0249be949abb77df00bf8b0ff38db3fcb97b0a964604008237647",
+      "dhash": "ff00ca60cf0ccf0cc6d4c294c6b4cf0ce6c0c6c0c66cc66cc66ce980ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 5014.8,
+        "brightness": 153.7,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_new_meter.jpg"
+    }
+  },
+  {
+    "t": "evidence",
+    "at": 1797744796600,
+    "evidence": {
+      "id": "ev7",
+      "reqId": "seal_photo",
+      "stepId": "seal_and_supply",
+      "kind": "photo",
+      "name": "sm_seal.jpg",
+      "capturedAt": 1797744796600,
+      "sha256": "c4c07b29efcc25eda9627b9207b92310ef3c6e5412560f29c84693a7ad02ab5f",
+      "dhash": "ff00ff00ff00f306f366f266f266c456b05ef05ef706f306f306ff00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 2986.2,
+        "brightness": 181.5,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_seal.jpg"
+    }
+  },
+  {
+    "t": "vision",
+    "at": 1797744797000,
+    "evidenceId": "ev7",
+    "result": {
+      "provider": "on-device",
+      "model": "zxing + seven-segment reader",
+      "legible": true,
+      "subject_matches": true,
+      "readings": [
+        {
+          "field": "seal_number",
+          "value": "SL778201",
+          "confidence": 0.99,
+          "seen_text": "CODE_128 SL778201"
+        }
+      ],
+      "checks": [],
+      "issues": [],
+      "latency_ms": 73
+    }
+  },
+  {
+    "t": "utterance",
+    "at": 1797744806000,
+    "text": "English mein bolo please",
+    "source": "voice",
+    "asrConfidence": 0.9,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744815000,
+    "text": "seal number seven seven eight two zero one, voltage two hundred thirty one, supply is on",
+    "source": "voice",
+    "asrConfidence": 0.86,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "utterance",
+    "at": 1797744824000,
+    "text": "ok finish, I am leaving the site",
+    "source": "voice",
+    "asrConfidence": 0.9,
+    "asrProvider": "scripted"
+  },
+  {
+    "t": "evidence",
+    "at": 1797744839000,
+    "evidence": {
+      "id": "ev8",
+      "reqId": "consumer_ack",
+      "stepId": "acknowledgement",
+      "kind": "document",
+      "name": "sm_ack.jpg",
+      "capturedAt": 1797744839000,
+      "sha256": "3c8ca4bdee9e31dfda647a91ef4052d8f8eace6fa055fc91a57d68c12cfbf45a",
+      "dhash": "ff00f520fb00f8c0fcc0fab0fb58f780fd18fb60fe80ff10ff30fb00ff00ff00",
+      "geo": {
+        "lat": 26.45002,
+        "lon": 80.33182000000001,
+        "accuracy": 9
+      },
+      "quality": {
+        "sharpness": 3751.2,
+        "brightness": 166.6,
+        "glare": 0,
+        "width": 960,
+        "height": 720,
+        "verdict": "ok"
+      },
+      "fixture": "sm_ack.jpg"
+    }
+  },
+  {
+    "t": "exit",
+    "at": 1797744844000
+  }
+]

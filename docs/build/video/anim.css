@@ -1,0 +1,14 @@
+@import url('../fonts.css');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { background: #14201b; color: #f2f5f1; font-family: 'Outfit', sans-serif; -webkit-font-smoothing: antialiased; position: relative; }
+.hi { font-family: 'Noto Sans Devanagari', sans-serif; }
+.mono { font-family: 'IBM Plex Mono', monospace; }
+.glow { position: absolute; border-radius: 50%; pointer-events: none; }
+.g1 { width: 1100px; height: 900px; left: -300px; top: -260px; background: radial-gradient(closest-side, rgba(23, 121, 94, 0.55), transparent 72%); animation: d1 14s ease-in-out infinite alternate; }
+.g2 { width: 1200px; height: 1000px; right: -380px; bottom: -420px; background: radial-gradient(closest-side, rgba(23, 121, 94, 0.32), transparent 70%); animation: d2 16s ease-in-out infinite alternate; }
+@keyframes d1 { to { transform: translate(240px, 120px) scale(1.15); } }
+@keyframes d2 { to { transform: translate(-200px, -90px) scale(0.9); } }
+.grain { position: absolute; inset: 0; opacity: 0.06; background-image: radial-gradient(rgba(255,255,255,.9) 0.6px, transparent 0.8px); background-size: 6px 6px; }
+.rise { animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes rise { from { transform: translateY(36px); filter: blur(10px); opacity: 0; } }

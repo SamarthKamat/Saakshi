@@ -1,0 +1,87 @@
+[
+ {
+  "id": "stress1",
+  "kind": "stress",
+  "n": 1,
+  "of": 8,
+  "title": "Blurred photo",
+  "sub": "Rejected, with a tip to retake it"
+ },
+ {
+  "id": "stress2",
+  "kind": "stress",
+  "n": 2,
+  "of": 8,
+  "title": "Street noise",
+  "sub": "Too unsure to guess: asked to repeat"
+ },
+ {
+  "id": "stress3",
+  "kind": "stress",
+  "n": 3,
+  "of": 8,
+  "title": "Misread digit",
+  "sub": "Said <b>4521</b>, photo shows <b>4527</b>: stopped"
+ },
+ {
+  "id": "stress4",
+  "kind": "stress",
+  "n": 4,
+  "of": 8,
+  "title": "Asked to certify safety",
+  "sub": "Routed to the Junior Engineer"
+ },
+ {
+  "id": "stress5",
+  "kind": "stress",
+  "n": 5,
+  "of": 8,
+  "title": "Contradiction",
+  "sub": "Earth wire connected, then missing"
+ },
+ {
+  "id": "stress6",
+  "kind": "stress",
+  "n": 6,
+  "of": 8,
+  "title": "Reused photo",
+  "sub": "Same picture as the meter photo: refused"
+ },
+ {
+  "id": "stress7",
+  "kind": "stress",
+  "n": 7,
+  "of": 8,
+  "title": "Switch to English",
+  "sub": "The consumer's son takes over"
+ },
+ {
+  "id": "stress8",
+  "kind": "stress",
+  "n": 8,
+  "of": 8,
+  "title": "Leaving too early",
+  "sub": "Exit gate names the missing signature"
+ },
+ {
+  "id": "ch_stress",
+  "kind": "chapter",
+  "kicker": "THE STRESS TEST",
+  "title": "One visit, 22 steps",
+  "sub": "Played through the real engine and photo reader"
+ },
+ {
+  "id": "ch_dossier",
+  "kind": "chapter",
+  "kicker": "THE DOSSIER",
+  "title": "What the office receives",
+  "sub": "Facts, witnesses, rules, escalations and an audit chain"
+ },
+ {
+  "id": "ch_results",
+  "kind": "chapter",
+  "kicker": "MEASURED RESULTS",
+  "title": "Held-out tests",
+  "sub": "124 unseen utterances and 26 planted field faults"
+ }
+]

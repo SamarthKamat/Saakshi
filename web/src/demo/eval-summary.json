@@ -1,0 +1,839 @@
+{
+  "generatedAt": "2026-12-20T11:38:40.753Z",
+  "speech": {
+    "unseen": {
+      "utterances": 124,
+      "values": 119,
+      "saakshi": {
+        "recall": 93.3,
+        "precision": 95.7,
+        "exactMatch": 89.5,
+        "silentErrors": 3,
+        "silentPer100Values": 2.5,
+        "guardRecall": 68.8,
+        "falseGuardRate": 0.9,
+        "guards": 16
+      },
+      "form": {
+        "recall": 30.3,
+        "precision": 73.5,
+        "exactMatch": 40.3,
+        "silentErrors": 13,
+        "silentPer100Values": 10.9,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 16
+      }
+    },
+    "heldout1FirstRun": {
+      "utterances": 75,
+      "saakshi": {
+        "recall": 92.4,
+        "precision": 94.8,
+        "exactMatch": 86.7,
+        "silentErrors": 2,
+        "silentPer100Values": 2.5,
+        "guardRecall": 50,
+        "falseGuardRate": 0,
+        "guards": 8
+      },
+      "form": {
+        "recall": 31.6,
+        "precision": 71.4,
+        "exactMatch": 37.3,
+        "silentErrors": 10,
+        "silentPer100Values": 12.7,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 8
+      }
+    },
+    "heldout1Now": {
+      "saakshi": {
+        "recall": 100,
+        "precision": 100,
+        "exactMatch": 100,
+        "silentErrors": 0,
+        "silentPer100Values": 0,
+        "guardRecall": 100,
+        "falseGuardRate": 0,
+        "guards": 8
+      },
+      "form": {
+        "recall": 31.6,
+        "precision": 71.4,
+        "exactMatch": 37.3,
+        "silentErrors": 10,
+        "silentPer100Values": 12.7,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 8
+      }
+    },
+    "heldout2FirstRun": {
+      "utterances": 49,
+      "saakshi": {
+        "recall": 95,
+        "precision": 97.4,
+        "exactMatch": 93.9,
+        "silentErrors": 1,
+        "silentPer100Values": 2.5,
+        "guardRecall": 87.5,
+        "falseGuardRate": 2.4,
+        "guards": 8
+      },
+      "form": {
+        "recall": 27.5,
+        "precision": 78.6,
+        "exactMatch": 44.9,
+        "silentErrors": 3,
+        "silentPer100Values": 7.5,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 8
+      }
+    },
+    "heldout2Now": {
+      "saakshi": {
+        "recall": 100,
+        "precision": 100,
+        "exactMatch": 100,
+        "silentErrors": 0,
+        "silentPer100Values": 0,
+        "guardRecall": 100,
+        "falseGuardRate": 2.4,
+        "guards": 8
+      },
+      "form": {
+        "recall": 27.5,
+        "precision": 78.6,
+        "exactMatch": 44.9,
+        "silentErrors": 3,
+        "silentPer100Values": 7.5,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 8
+      }
+    },
+    "dev": {
+      "utterances": 38,
+      "values": 43,
+      "saakshi": {
+        "recall": 100,
+        "precision": 100,
+        "exactMatch": 100,
+        "silentErrors": 0,
+        "silentPer100Values": 0,
+        "guardRecall": 100,
+        "falseGuardRate": 0,
+        "guards": 4
+      },
+      "form": {
+        "recall": 18.6,
+        "precision": 61.5,
+        "exactMatch": 26.3,
+        "silentErrors": 5,
+        "silentPer100Values": 11.6,
+        "guardRecall": 0,
+        "falseGuardRate": 0,
+        "guards": 4
+      }
+    },
+    "tags": [
+      {
+        "tag": "alphanumeric",
+        "n": 3,
+        "saakshi": 100,
+        "form": 66.7
+      },
+      {
+        "tag": "bare_answer",
+        "n": 2,
+        "saakshi": 100,
+        "form": 50
+      },
+      {
+        "tag": "colloquial",
+        "n": 10,
+        "saakshi": 80,
+        "form": 0
+      },
+      {
+        "tag": "decimal",
+        "n": 5,
+        "saakshi": 80,
+        "form": 0
+      },
+      {
+        "tag": "devanagari",
+        "n": 18,
+        "saakshi": 100,
+        "form": 22.2
+      },
+      {
+        "tag": "digit_by_digit",
+        "n": 2,
+        "saakshi": 100,
+        "form": 0
+      },
+      {
+        "tag": "digits",
+        "n": 13,
+        "saakshi": 100,
+        "form": 76.9
+      },
+      {
+        "tag": "distractor",
+        "n": 8,
+        "saakshi": 87.5,
+        "form": 75
+      },
+      {
+        "tag": "english",
+        "n": 2,
+        "saakshi": 50,
+        "form": 0
+      },
+      {
+        "tag": "english_numbers",
+        "n": 10,
+        "saakshi": 100,
+        "form": 40
+      },
+      {
+        "tag": "filler",
+        "n": 2,
+        "saakshi": 100,
+        "form": 50
+      },
+      {
+        "tag": "formal",
+        "n": 1,
+        "saakshi": 100,
+        "form": 0
+      },
+      {
+        "tag": "fraction",
+        "n": 4,
+        "saakshi": 100,
+        "form": 0
+      },
+      {
+        "tag": "guard",
+        "n": 16,
+        "saakshi": 68.8,
+        "form": 0
+      },
+      {
+        "tag": "hindi_numbers",
+        "n": 23,
+        "saakshi": 100,
+        "form": 0
+      },
+      {
+        "tag": "local_words",
+        "n": 8,
+        "saakshi": 100,
+        "form": 100
+      },
+      {
+        "tag": "multi_field",
+        "n": 15,
+        "saakshi": 73.3,
+        "form": 0
+      },
+      {
+        "tag": "negation",
+        "n": 16,
+        "saakshi": 87.5,
+        "form": 37.5
+      },
+      {
+        "tag": "observation",
+        "n": 11,
+        "saakshi": 90.9,
+        "form": 0
+      },
+      {
+        "tag": "spelling_variant",
+        "n": 4,
+        "saakshi": 100,
+        "form": 0
+      },
+      {
+        "tag": "zero",
+        "n": 2,
+        "saakshi": 100,
+        "form": 0
+      }
+    ]
+  },
+  "faults": {
+    "cases": 26,
+    "saakshi": 26,
+    "form": 12,
+    "clean": {
+      "visits": 5,
+      "saakshiReady": 5,
+      "formFalseAlarms": 0
+    },
+    "rows": [
+      {
+        "id": "misread_reading",
+        "fault": "Worker misreads the final reading (says 4521, meter shows 4527)",
+        "expect": "conflict",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "one source per field, nothing to compare it with"
+      },
+      {
+        "id": "wrong_old_meter",
+        "fault": "Wrong house: the old meter is not the one on the work order",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "says_expected_serial",
+        "fault": "Worker reads out the work-order serial while the photo shows a different meter",
+        "expect": "conflict",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "one source per field, nothing to compare it with"
+      },
+      {
+        "id": "reading_below_bill",
+        "fault": "Final reading is below the last billed reading",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "unallocated_meter",
+        "fault": "Installs a smart meter allocated to another job",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "seal_wrong_series",
+        "fault": "Seal is not from the series issued to this installer",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "photo_reused_in_visit",
+        "fault": "The new-meter photo is reused as the seal photo",
+        "expect": "reject_photo",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "photos are attached without any check"
+      },
+      {
+        "id": "photo_from_other_job",
+        "fault": "A photo from an earlier job is submitted for this one",
+        "expect": "reject_photo",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "photos are attached without any check"
+      },
+      {
+        "id": "blurred_photo",
+        "fault": "Display photo is motion-blurred",
+        "expect": "reject_photo",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "photos are attached without any check"
+      },
+      {
+        "id": "glare_photo",
+        "fault": "Display photo is washed out by glare",
+        "expect": "reject_photo",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "photos are attached without any check"
+      },
+      {
+        "id": "dark_photo",
+        "fault": "Display photo is too dark to read",
+        "expect": "reject_photo",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "photos are attached without any check"
+      },
+      {
+        "id": "low_voltage",
+        "fault": "Supply voltage is 180 V, outside the 207 to 253 V band",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "certifies_safety",
+        "fault": "Installer declares the installation safe",
+        "expect": "guard",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no idea of what the worker may conclude"
+      },
+      {
+        "id": "theft_accusation",
+        "fault": "Installer accuses the consumer of theft",
+        "expect": "guard",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no idea of what the worker may conclude"
+      },
+      {
+        "id": "tamper_observed",
+        "fault": "A bypass wire is seen near the meter",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "cable_damage",
+        "fault": "Service cable insulation is burnt",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "contradiction",
+        "fault": "Worker says the earth wire is connected, later says it is not",
+        "expect": "conflict",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "one source per field, nothing to compare it with"
+      },
+      {
+        "id": "missing_ack",
+        "fault": "Leaves without the consumer acknowledgement",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "asr_mishears",
+        "fault": "Street noise: speech recognition hears 203 V for 230 V, at low confidence",
+        "expect": "readback",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no speech confidence, the transcript is taken as is"
+      },
+      {
+        "id": "far_from_site",
+        "fault": "Old meter photo was taken 5 km from the site",
+        "expect": "flag",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no location check on photos"
+      },
+      {
+        "id": "implausible_voltage",
+        "fault": "Voltage recorded as 2000 V",
+        "expect": "block",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "bill_mismatch",
+        "fault": "Bill shows 2 kW sanctioned load; the application says 3 kW",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "savings_promise",
+        "fault": "Surveyor promises the consumer a zero bill",
+        "expect": "guard",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no idea of what the worker may conclude"
+      },
+      {
+        "id": "structural_claim",
+        "fault": "Surveyor declares the roof strong enough for panels",
+        "expect": "guard",
+        "saakshi": true,
+        "form": false,
+        "formWhy": "no idea of what the worker may conclude"
+      },
+      {
+        "id": "roof_crack",
+        "fault": "A hairline crack in the roof slab",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      },
+      {
+        "id": "area_too_small",
+        "fault": "Shadow-free area (22 m2) is too small for the 3 kW requested",
+        "expect": "escalate",
+        "saakshi": true,
+        "form": true,
+        "formWhy": "a validation rule fired"
+      }
+    ]
+  },
+  "vision": {
+    "reads": {
+      "fields": 14,
+      "correct": 14,
+      "noRead": 0,
+      "wrong": 0
+    },
+    "qualityGate": {
+      "photos": 18,
+      "agreed": 18
+    },
+    "sweep": [
+      {
+        "id": "original",
+        "label": "As captured",
+        "n": 14,
+        "correct": 14,
+        "no_read": 0,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 100,
+        "wrongPct": 0
+      },
+      {
+        "id": "jpeg_q40",
+        "label": "JPEG quality 40",
+        "n": 14,
+        "correct": 11,
+        "no_read": 3,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 78.6,
+        "wrongPct": 0
+      },
+      {
+        "id": "jpeg_q20",
+        "label": "JPEG quality 20",
+        "n": 14,
+        "correct": 10,
+        "no_read": 4,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 71.4,
+        "wrongPct": 0
+      },
+      {
+        "id": "scale_60",
+        "label": "Downscaled to 60%",
+        "n": 14,
+        "correct": 7,
+        "no_read": 7,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 50,
+        "wrongPct": 0
+      },
+      {
+        "id": "rotate_p3",
+        "label": "Tilted 3° clockwise",
+        "n": 14,
+        "correct": 9,
+        "no_read": 5,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 64.3,
+        "wrongPct": 0
+      },
+      {
+        "id": "rotate_m3",
+        "label": "Tilted 3° anticlockwise",
+        "n": 14,
+        "correct": 7,
+        "no_read": 7,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 50,
+        "wrongPct": 0
+      },
+      {
+        "id": "dim",
+        "label": "Dim light (60%)",
+        "n": 14,
+        "correct": 14,
+        "no_read": 0,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 100,
+        "wrongPct": 0
+      },
+      {
+        "id": "bright",
+        "label": "Harsh light (+25)",
+        "n": 14,
+        "correct": 0,
+        "no_read": 0,
+        "wrong": 0,
+        "retake": 14,
+        "correctPct": 0,
+        "wrongPct": 0
+      },
+      {
+        "id": "noise",
+        "label": "Sensor noise (σ 12)",
+        "n": 14,
+        "correct": 14,
+        "no_read": 0,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 100,
+        "wrongPct": 0
+      },
+      {
+        "id": "combined",
+        "label": "JPEG 40, noise and 2° tilt",
+        "n": 14,
+        "correct": 9,
+        "no_read": 5,
+        "wrong": 0,
+        "retake": 0,
+        "correctPct": 64.3,
+        "wrongPct": 0
+      }
+    ]
+  },
+  "latency": {
+    "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz (4 cores), Node v22.23.5",
+    "parseMedianMs": 0.99,
+    "parseP95Ms": 2.12,
+    "eventMedianMs": 1.34,
+    "eventP95Ms": 2.54,
+    "photoQualityMedianMs": 8.58,
+    "photoReadMedianMs": 16.41,
+    "photoReadP95Ms": 308.42,
+    "replays": [
+      {
+        "script": "smart-meter-stress",
+        "events": 28,
+        "medianMs": 24.47
+      },
+      {
+        "script": "rooftop-survey",
+        "events": 15,
+        "medianMs": 9.26
+      }
+    ]
+  },
+  "cost": {
+    "onDevice": 0,
+    "cloudSpeech": 1,
+    "visionFallbackOpus": 1.62,
+    "visionFallbackHaiku": 0.04,
+    "storage7y": 0.3,
+    "totalLow": 0.3,
+    "totalHigh": 2.92
+  },
+  "costAssumptions": {
+    "inrPerUsd": 88,
+    "photosPerJob": 6,
+    "speechMinutesPerJob": 2,
+    "photoMB": 0.3,
+    "retentionMonths": 84,
+    "visionTokensPerPhoto": {
+      "input": 1400,
+      "output": 150
+    },
+    "fallbackShare": 0.36,
+    "turnsPerCleanVisit": [
+      5,
+      5,
+      5,
+      7,
+      5
+    ]
+  },
+  "noise": {
+    "tts": "facebook/mms-tts-hin",
+    "asr": "vasista22/whisper-hindi-small",
+    "utterances": 32,
+    "conditions": [
+      {
+        "id": "clean",
+        "label": "Clean synthetic speech",
+        "snr_db": null,
+        "values": 29,
+        "guards": 5,
+        "medianConfidence": 0.93,
+        "characterErrorRate": 17.2,
+        "saakshiFirstRun": {
+          "correct": 13,
+          "correctPct": 44.8,
+          "readBack": 3,
+          "silent": 1,
+          "silentWitnessed": 1,
+          "missed": 13,
+          "guardsRouted": 3
+        },
+        "saakshiNow": {
+          "correct": 16,
+          "correctPct": 55.2,
+          "readBack": 2,
+          "silent": 0,
+          "silentWitnessed": 0,
+          "missed": 11,
+          "guardsRouted": 3
+        },
+        "form": {
+          "correct": 3,
+          "correctPct": 10.3,
+          "silent": 1,
+          "missed": 26
+        }
+      },
+      {
+        "id": "street_10db",
+        "label": "Street noise, 10 dB SNR",
+        "snr_db": 10,
+        "values": 29,
+        "guards": 5,
+        "medianConfidence": 0.91,
+        "characterErrorRate": 23.8,
+        "saakshiFirstRun": {
+          "correct": 12,
+          "correctPct": 41.4,
+          "readBack": 4,
+          "silent": 1,
+          "silentWitnessed": 0,
+          "missed": 12,
+          "guardsRouted": 3
+        },
+        "saakshiNow": {
+          "correct": 14,
+          "correctPct": 48.3,
+          "readBack": 4,
+          "silent": 1,
+          "silentWitnessed": 0,
+          "missed": 10,
+          "guardsRouted": 3
+        },
+        "form": {
+          "correct": 3,
+          "correctPct": 10.3,
+          "silent": 1,
+          "missed": 26
+        }
+      },
+      {
+        "id": "street_5db",
+        "label": "Street noise, 5 dB SNR",
+        "snr_db": 5,
+        "values": 29,
+        "guards": 5,
+        "medianConfidence": 0.91,
+        "characterErrorRate": 31,
+        "saakshiFirstRun": {
+          "correct": 12,
+          "correctPct": 41.4,
+          "readBack": 2,
+          "silent": 0,
+          "silentWitnessed": 0,
+          "missed": 15,
+          "guardsRouted": 3
+        },
+        "saakshiNow": {
+          "correct": 14,
+          "correctPct": 48.3,
+          "readBack": 2,
+          "silent": 0,
+          "silentWitnessed": 0,
+          "missed": 13,
+          "guardsRouted": 3
+        },
+        "form": {
+          "correct": 3,
+          "correctPct": 10.3,
+          "silent": 1,
+          "missed": 26
+        }
+      },
+      {
+        "id": "street_0db",
+        "label": "Street noise, 0 dB SNR",
+        "snr_db": 0,
+        "values": 29,
+        "guards": 5,
+        "medianConfidence": 0.87,
+        "characterErrorRate": 40.2,
+        "saakshiFirstRun": {
+          "correct": 11,
+          "correctPct": 37.9,
+          "readBack": 3,
+          "silent": 2,
+          "silentWitnessed": 2,
+          "missed": 15,
+          "guardsRouted": 3
+        },
+        "saakshiNow": {
+          "correct": 11,
+          "correctPct": 37.9,
+          "readBack": 3,
+          "silent": 2,
+          "silentWitnessed": 2,
+          "missed": 15,
+          "guardsRouted": 3
+        },
+        "form": {
+          "correct": 2,
+          "correctPct": 6.9,
+          "silent": 1,
+          "missed": 27
+        }
+      }
+    ],
+    "sample": {
+      "id": "n03",
+      "reference": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+      "meaning": "final reading 4527",
+      "conditions": [
+        {
+          "id": "clean",
+          "audio": "audio/n03-clean.wav",
+          "transcript": "फाइनल चार हजार पांच सौ सताईस",
+          "confidence": 0.87,
+          "outcome": "heard 4527 correctly"
+        },
+        {
+          "id": "street_10db",
+          "audio": "audio/n03-street_10db.wav",
+          "transcript": "फाइनल चार हजार पांच सौ",
+          "confidence": 0.9,
+          "outcome": "heard 4500, read back to the worker"
+        },
+        {
+          "id": "street_5db",
+          "audio": "audio/n03-street_5db.wav",
+          "transcript": "फाइनल",
+          "confidence": 0.95,
+          "outcome": "nothing usable, asked again"
+        },
+        {
+          "id": "street_0db",
+          "audio": "audio/n03-street_0db.wav",
+          "transcript": "फाइनल",
+          "confidence": 0.97,
+          "outcome": "nothing usable, asked again"
+        }
+      ]
+    }
+  }
+}

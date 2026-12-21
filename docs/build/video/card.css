@@ -1,0 +1,12 @@
+@import url('../fonts.css');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { background: #f2f5f1; color: #14201b; font-family: 'Outfit', sans-serif; -webkit-font-smoothing: antialiased; }
+.hi { font-family: 'Noto Sans Devanagari', sans-serif; }
+.mono { font-family: 'IBM Plex Mono', monospace; }
+.brand { display: flex; align-items: center; gap: 18px; font-size: 44px; font-weight: 600; letter-spacing: -0.01em; }
+.brand svg { width: 68px; height: 68px; }
+.brand .hi { font-size: 34px; font-weight: 500; color: #46544d; }
+.frame { position: absolute; inset: 0; padding: 120px 140px; display: grid; }
+h1 { font-weight: 600; letter-spacing: -0.035em; line-height: 0.98; }
+.meta { font-family: 'IBM Plex Mono', monospace; font-size: 24px; color: #46544d; letter-spacing: 0.01em; }

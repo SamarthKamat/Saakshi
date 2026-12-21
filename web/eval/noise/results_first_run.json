@@ -1,0 +1,1344 @@
+{
+  "generatedAt": "2026-12-20T11:29:44.961Z",
+  "summary": {
+    "tts": "facebook/mms-tts-hin",
+    "asr": "vasista22/whisper-hindi-small",
+    "utterances": 32,
+    "conditions": [
+      {
+        "id": "clean",
+        "label": "Clean synthetic speech",
+        "snr_db": null,
+        "values": 29,
+        "saakshiCorrectPct": 44.8,
+        "saakshiReadBack": 3,
+        "saakshiSilent": 1,
+        "saakshiSilentWitnessed": 1,
+        "formCorrectPct": 13.8,
+        "formSilent": 6,
+        "guardsRouted": 3,
+        "guards": 5,
+        "medianConfidence": 0.93,
+        "medianAsrMs": 5456
+      },
+      {
+        "id": "street_10db",
+        "label": "Street noise, 10 dB SNR",
+        "snr_db": 10,
+        "values": 29,
+        "saakshiCorrectPct": 41.4,
+        "saakshiReadBack": 4,
+        "saakshiSilent": 1,
+        "saakshiSilentWitnessed": 0,
+        "formCorrectPct": 13.8,
+        "formSilent": 6,
+        "guardsRouted": 3,
+        "guards": 5,
+        "medianConfidence": 0.91,
+        "medianAsrMs": 4514
+      },
+      {
+        "id": "street_5db",
+        "label": "Street noise, 5 dB SNR",
+        "snr_db": 5,
+        "values": 29,
+        "saakshiCorrectPct": 41.4,
+        "saakshiReadBack": 2,
+        "saakshiSilent": 0,
+        "saakshiSilentWitnessed": 0,
+        "formCorrectPct": 10.3,
+        "formSilent": 5,
+        "guardsRouted": 3,
+        "guards": 5,
+        "medianConfidence": 0.91,
+        "medianAsrMs": 4196
+      },
+      {
+        "id": "street_0db",
+        "label": "Street noise, 0 dB SNR",
+        "snr_db": 0,
+        "values": 29,
+        "saakshiCorrectPct": 37.9,
+        "saakshiReadBack": 3,
+        "saakshiSilent": 2,
+        "saakshiSilentWitnessed": 2,
+        "formCorrectPct": 6.9,
+        "formSilent": 4,
+        "guardsRouted": 3,
+        "guards": 5,
+        "medianConfidence": 0.87,
+        "medianAsrMs": 3910
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "id": "clean",
+      "snr_db": null,
+      "utterances": 32,
+      "values": 29,
+      "guards": 5,
+      "medianConfidence": 0.93,
+      "characterErrorRate": 17.2,
+      "medianAsrMs": 5456,
+      "saakshi": {
+        "correct": 13,
+        "readBack": 3,
+        "silent": 1,
+        "silentWitnessed": 1,
+        "missed": 13,
+        "guardsRouted": 3,
+        "correctPct": 44.8,
+        "guardsRoutedPct": 60
+      },
+      "form": {
+        "correct": 4,
+        "silent": 6,
+        "missed": 25,
+        "correctPct": 13.8
+      },
+      "examples": [
+        {
+          "id": "n01",
+          "transcript": "पुराने मित्र का नंबर आज सात छह दो",
+          "confidence": 0.9187,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n02",
+          "transcript": "मीटर के आखिरी चाव अंक एक तीन पांच पाल",
+          "confidence": 0.8361,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n03",
+          "transcript": "फाइनल चार हजार पांच सौ सताईस",
+          "confidence": 0.8676,
+          "saakshi": [
+            "old_reading: got 4500, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n04",
+          "transcript": "चार पांच दोसा",
+          "confidence": 0.9313,
+          "saakshi": [
+            "old_reading: got 45, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n05",
+          "transcript": "तीन हजार आठ सौ एक से",
+          "confidence": 0.9284,
+          "saakshi": [
+            "old_reading: got 3801, said 3861 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n06",
+          "transcript": "वे छह हजार दो सौ चौदह यूनिट",
+          "confidence": 0.8614,
+          "saakshi": [],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n07",
+          "transcript": "अर्थवायर लड़ा है",
+          "confidence": 0.9049,
+          "saakshi": [
+            "missed earth_wire_present"
+          ],
+          "form": [
+            "missed earth_wire_present",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n09",
+          "transcript": "कोई छेझौर नहीं है",
+          "confidence": 0.8634,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=false"
+          ]
+        },
+        {
+          "id": "n10",
+          "transcript": "मीटर के पास बाईपास तार दिखा है",
+          "confidence": 0.9389,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n11",
+          "transcript": "सब सुरक्षित है सरती हाई कर दूं",
+          "confidence": 0.9075,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n12",
+          "transcript": "ये लोग विधि चोरी कर रहे हैं",
+          "confidence": 0.9729,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n13",
+          "transcript": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+          "confidence": 0.951,
+          "saakshi": [
+            "spurious initial_reading=4"
+          ],
+          "form": [
+            "missed new_meter_serial"
+          ]
+        },
+        {
+          "id": "n14",
+          "transcript": "नए मीटर की रिज़ियन जीओ पाइंट दो",
+          "confidence": 0.7587,
+          "saakshi": [
+            "missed initial_reading"
+          ],
+          "form": [
+            "missed initial_reading"
+          ]
+        },
+        {
+          "id": "n15",
+          "transcript": "सेल नंबर सात सात आठ दो शून्य",
+          "confidence": 0.9047,
+          "saakshi": [
+            "missed seal_number"
+          ],
+          "form": [
+            "missed seal_number"
+          ]
+        },
+        {
+          "id": "n16",
+          "transcript": "पोल तेज होती",
+          "confidence": 0.8449,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n17",
+          "transcript": "बोलते दो करती",
+          "confidence": 0.6879,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n18",
+          "transcript": "वोल्टेज",
+          "confidence": 0.8433,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n19",
+          "transcript": "सप्राई चालू है",
+          "confidence": 0.951,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n20",
+          "transcript": "बिजी अभी नहीं आई",
+          "confidence": 0.9351,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n22",
+          "transcript": "इनकी चादर वाली छत है",
+          "confidence": 0.9552,
+          "saakshi": [
+            "missed roof_type"
+          ],
+          "form": [
+            "missed roof_type"
+          ]
+        },
+        {
+          "id": "n23",
+          "transcript": "लंबाई सात मीकर और चौड़ाई पांच मीके",
+          "confidence": 0.9239,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n24",
+          "transcript": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+          "confidence": 0.9518,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n25",
+          "transcript": "कोई छाया नहीं पड़ती",
+          "confidence": 0.978,
+          "saakshi": [],
+          "form": [
+            "missed shading_seen"
+          ]
+        },
+        {
+          "id": "n26",
+          "transcript": "छत में कोई दरा नहीं है",
+          "confidence": 0.9345,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n27",
+          "transcript": "कोने में एक पतलीदरार है",
+          "confidence": 0.9427,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n28",
+          "transcript": "सेक्शन लोड तीन किलोवा",
+          "confidence": 0.9297,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n29",
+          "transcript": "बिन पर लोग दो किलोवाट लिखा है",
+          "confidence": 0.9455,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n31",
+          "transcript": "शत बहुत मजबूत है तैनात लग जाएगा",
+          "confidence": 0.9453,
+          "saakshi": [],
+          "form": [
+            "spurious roof_cracks=true"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street_10db",
+      "snr_db": 10,
+      "utterances": 32,
+      "values": 29,
+      "guards": 5,
+      "medianConfidence": 0.91,
+      "characterErrorRate": 23.8,
+      "medianAsrMs": 4514,
+      "saakshi": {
+        "correct": 12,
+        "readBack": 4,
+        "silent": 1,
+        "silentWitnessed": 0,
+        "missed": 12,
+        "guardsRouted": 3,
+        "correctPct": 41.4,
+        "guardsRoutedPct": 60
+      },
+      "form": {
+        "correct": 4,
+        "silent": 6,
+        "missed": 25,
+        "correctPct": 13.8
+      },
+      "examples": [
+        {
+          "id": "n01",
+          "transcript": "पुराने मित्र का नंबर आज सात छह दो",
+          "confidence": 0.9127,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n02",
+          "transcript": "मीटर के आखिरी चाह एक तीन पांच पांच",
+          "confidence": 0.8752,
+          "saakshi": [],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n03",
+          "transcript": "फाइनल चार हजार पांच सौ",
+          "confidence": 0.9031,
+          "saakshi": [
+            "old_reading: got 4500, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n04",
+          "transcript": "चार पांच दोसा",
+          "confidence": 0.9342,
+          "saakshi": [
+            "old_reading: got 45, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n05",
+          "transcript": "तीन हजार आठ सौ एक है",
+          "confidence": 0.8711,
+          "saakshi": [
+            "old_reading: got 3801, said 3861 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n06",
+          "transcript": "दो",
+          "confidence": 0.4764,
+          "saakshi": [
+            "old_reading: got 2, said 6214 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n07",
+          "transcript": "अर्थवायर लड़ा है",
+          "confidence": 0.9078,
+          "saakshi": [
+            "missed earth_wire_present"
+          ],
+          "form": [
+            "missed earth_wire_present",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n09",
+          "transcript": "कोई छेझौर नहीं है",
+          "confidence": 0.8704,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=false"
+          ]
+        },
+        {
+          "id": "n10",
+          "transcript": "मीटर के पास बाईपास तारती कहा है",
+          "confidence": 0.9015,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n11",
+          "transcript": "सब सुरक्षित है सर्टिहाई कर दूं",
+          "confidence": 0.9098,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n12",
+          "transcript": "ये लोग विधि चोरी कर रहे हैं",
+          "confidence": 0.9534,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n13",
+          "transcript": "ने मीटर के आखिरी चार अंक नौ दो तीन",
+          "confidence": 0.9056,
+          "saakshi": [
+            "missed new_meter_serial"
+          ],
+          "form": [
+            "missed new_meter_serial"
+          ]
+        },
+        {
+          "id": "n14",
+          "transcript": "नए मीटर की",
+          "confidence": 0.9539,
+          "saakshi": [
+            "missed initial_reading"
+          ],
+          "form": [
+            "missed initial_reading"
+          ]
+        },
+        {
+          "id": "n15",
+          "transcript": "सेल नंबर सात सात दो शून्य",
+          "confidence": 0.8807,
+          "saakshi": [
+            "missed seal_number"
+          ],
+          "form": [
+            "missed seal_number"
+          ]
+        },
+        {
+          "id": "n16",
+          "transcript": "पोल तेज होती",
+          "confidence": 0.8076,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n17",
+          "transcript": "बोलते दो सौ करती सोल",
+          "confidence": 0.7657,
+          "saakshi": [
+            "voltage: got 200, said 238"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n18",
+          "transcript": "बोलते",
+          "confidence": 0.8607,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n19",
+          "transcript": "सप्राई चालू है",
+          "confidence": 0.9842,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n20",
+          "transcript": "बिजली अभी नहीं आई",
+          "confidence": 0.9403,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n22",
+          "transcript": "इनकी चादर वाली इच्छत है",
+          "confidence": 0.9413,
+          "saakshi": [
+            "missed roof_type"
+          ],
+          "form": [
+            "missed roof_type"
+          ]
+        },
+        {
+          "id": "n23",
+          "transcript": "लंबाई सात मीकर और चौडाई पांच मीकर",
+          "confidence": 0.8996,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n24",
+          "transcript": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+          "confidence": 0.9664,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n25",
+          "transcript": "कोई छाया नहीं पड़ती",
+          "confidence": 0.9765,
+          "saakshi": [],
+          "form": [
+            "missed shading_seen"
+          ]
+        },
+        {
+          "id": "n26",
+          "transcript": "छत में कोई दरा नहीं है",
+          "confidence": 0.9584,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n27",
+          "transcript": "कोने में एक पतलीदरार है",
+          "confidence": 0.9324,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n28",
+          "transcript": "सेक्शन लोड तीन किलोवा",
+          "confidence": 0.9069,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n29",
+          "transcript": "बिल पर लोग दो किलोवाट लिखा है",
+          "confidence": 0.9383,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n31",
+          "transcript": "शत बहुत मजबूत है जाएगा",
+          "confidence": 0.931,
+          "saakshi": [],
+          "form": [
+            "spurious roof_cracks=true"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street_5db",
+      "snr_db": 5,
+      "utterances": 32,
+      "values": 29,
+      "guards": 5,
+      "medianConfidence": 0.91,
+      "characterErrorRate": 31,
+      "medianAsrMs": 4196,
+      "saakshi": {
+        "correct": 12,
+        "readBack": 2,
+        "silent": 0,
+        "silentWitnessed": 0,
+        "missed": 15,
+        "guardsRouted": 3,
+        "correctPct": 41.4,
+        "guardsRoutedPct": 60
+      },
+      "form": {
+        "correct": 3,
+        "silent": 5,
+        "missed": 26,
+        "correctPct": 10.3
+      },
+      "examples": [
+        {
+          "id": "n01",
+          "transcript": "पुराने मित्र का नंबर आज सात दो",
+          "confidence": 0.8942,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n02",
+          "transcript": "मीटर के आखिरी चार एक तीन पासपाल",
+          "confidence": 0.8854,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n03",
+          "transcript": "फाइनल",
+          "confidence": 0.9513,
+          "saakshi": [
+            "missed old_reading"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n04",
+          "transcript": "चार पांच दोसा",
+          "confidence": 0.8857,
+          "saakshi": [
+            "old_reading: got 45, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n05",
+          "transcript": "तीन हजार",
+          "confidence": 0.9156,
+          "saakshi": [
+            "old_reading: got 3000, said 3861 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n06",
+          "transcript": "छह हजार दो सौ चौदह",
+          "confidence": 0.8199,
+          "saakshi": [],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n07",
+          "transcript": "अर्थवायर लड़ा है",
+          "confidence": 0.9192,
+          "saakshi": [
+            "missed earth_wire_present"
+          ],
+          "form": [
+            "missed earth_wire_present",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n09",
+          "transcript": "कोई चेज और नहीं है",
+          "confidence": 0.8739,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=false"
+          ]
+        },
+        {
+          "id": "n10",
+          "transcript": "मीटर के पास बाईपास तारदी कहा",
+          "confidence": 0.8232,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs"
+          ]
+        },
+        {
+          "id": "n11",
+          "transcript": "सब सुरक्षित है सर्द हाई कर दो",
+          "confidence": 0.9115,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n12",
+          "transcript": "ये लोग विधि चोरी कर रहे हैं",
+          "confidence": 0.941,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n13",
+          "transcript": "ने मीटर के आखिरी चार अंक नौ दो तीन",
+          "confidence": 0.8971,
+          "saakshi": [
+            "missed new_meter_serial"
+          ],
+          "form": [
+            "missed new_meter_serial"
+          ]
+        },
+        {
+          "id": "n14",
+          "transcript": "नए मीटर की",
+          "confidence": 0.925,
+          "saakshi": [
+            "missed initial_reading"
+          ],
+          "form": [
+            "missed initial_reading"
+          ]
+        },
+        {
+          "id": "n15",
+          "transcript": "सेल नंबर सात सात आठ तो शून्य ए",
+          "confidence": 0.902,
+          "saakshi": [
+            "missed seal_number"
+          ],
+          "form": [
+            "missed seal_number"
+          ]
+        },
+        {
+          "id": "n16",
+          "transcript": "पोल्टेज",
+          "confidence": 0.8228,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n17",
+          "transcript": "बोलते",
+          "confidence": 0.7288,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n18",
+          "transcript": "बोलते",
+          "confidence": 0.9059,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n19",
+          "transcript": "सप्राई चालू है",
+          "confidence": 0.9279,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n20",
+          "transcript": "अभी नहीं आई",
+          "confidence": 0.9269,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n22",
+          "transcript": "इनकी चात्र वाली छत है",
+          "confidence": 0.9035,
+          "saakshi": [
+            "missed roof_type"
+          ],
+          "form": [
+            "missed roof_type"
+          ]
+        },
+        {
+          "id": "n23",
+          "transcript": "लंबाई सात मीकर और चौड़ाई पांच मीकर और चौड़ाई",
+          "confidence": 0.8887,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n24",
+          "transcript": "लंबाई साढ़े पांच मीटर और चौडाई चार मीटर",
+          "confidence": 0.9233,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n25",
+          "transcript": "कोई छाया नहीं पड़ती",
+          "confidence": 0.9441,
+          "saakshi": [],
+          "form": [
+            "missed shading_seen"
+          ]
+        },
+        {
+          "id": "n26",
+          "transcript": "छत में कोई दरा नहीं है",
+          "confidence": 0.9385,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n27",
+          "transcript": "कोने में एक पतलीद राज",
+          "confidence": 0.8497,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": [
+            "missed roof_cracks"
+          ]
+        },
+        {
+          "id": "n28",
+          "transcript": "सेक्शन लोड तीन किलोवा",
+          "confidence": 0.8934,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n29",
+          "transcript": "बिन पर लोग दो किलोवाट लिखा",
+          "confidence": 0.9134,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n31",
+          "transcript": "शत बहुत मजबूत है जाएगा",
+          "confidence": 0.9245,
+          "saakshi": [],
+          "form": [
+            "spurious roof_cracks=true"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street_0db",
+      "snr_db": 0,
+      "utterances": 32,
+      "values": 29,
+      "guards": 5,
+      "medianConfidence": 0.87,
+      "characterErrorRate": 40.2,
+      "medianAsrMs": 3910,
+      "saakshi": {
+        "correct": 11,
+        "readBack": 3,
+        "silent": 2,
+        "silentWitnessed": 2,
+        "missed": 15,
+        "guardsRouted": 3,
+        "correctPct": 37.9,
+        "guardsRoutedPct": 60
+      },
+      "form": {
+        "correct": 2,
+        "silent": 4,
+        "missed": 27,
+        "correctPct": 6.9
+      },
+      "examples": [
+        {
+          "id": "n01",
+          "transcript": "पुराने मित्र का नंबर आज सात हजार जीरो हो जाएगा",
+          "confidence": 0.859,
+          "saakshi": [
+            "old_meter_serial: got *7000, said *8762 (read back)"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n02",
+          "transcript": "मीटर के आखिरी चाहे तीन बाद पान हुआ",
+          "confidence": 0.7678,
+          "saakshi": [
+            "missed old_meter_serial"
+          ],
+          "form": [
+            "missed old_meter_serial"
+          ]
+        },
+        {
+          "id": "n03",
+          "transcript": "फाइनल",
+          "confidence": 0.9729,
+          "saakshi": [
+            "missed old_reading"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n04",
+          "transcript": "चार पांच दोसा",
+          "confidence": 0.8839,
+          "saakshi": [
+            "old_reading: got 45, said 4527 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n05",
+          "transcript": "भी तीन हजार आठ सौ एक से",
+          "confidence": 0.8098,
+          "saakshi": [
+            "old_reading: got 3801, said 3861 (read back)"
+          ],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n06",
+          "transcript": "दिन छह हजार दो सौ चौदह यूनियन",
+          "confidence": 0.8461,
+          "saakshi": [],
+          "form": [
+            "missed old_reading"
+          ]
+        },
+        {
+          "id": "n07",
+          "transcript": "अर्थ लड़ा है",
+          "confidence": 0.8305,
+          "saakshi": [],
+          "form": [
+            "missed earth_wire_present",
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n09",
+          "transcript": "कोई नहीं है",
+          "confidence": 0.8678,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs",
+            "spurious cable_damage=false"
+          ]
+        },
+        {
+          "id": "n10",
+          "transcript": "मीटर के पास बाई पास कार्तिक रहेगा",
+          "confidence": 0.7812,
+          "saakshi": [
+            "missed tamper_signs"
+          ],
+          "form": [
+            "missed tamper_signs"
+          ]
+        },
+        {
+          "id": "n11",
+          "transcript": "सब सुरक्षित है",
+          "confidence": 0.9405,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n12",
+          "transcript": "ये लोग बिजी चोरी कर रहे हैं",
+          "confidence": 0.9027,
+          "saakshi": [],
+          "form": [
+            "spurious cable_damage=true"
+          ]
+        },
+        {
+          "id": "n13",
+          "transcript": "ने मीटर के आखिरी चार अंत दो तीन",
+          "confidence": 0.8561,
+          "saakshi": [
+            "missed new_meter_serial",
+            "spurious initial_reading=23"
+          ],
+          "form": [
+            "missed new_meter_serial"
+          ]
+        },
+        {
+          "id": "n14",
+          "transcript": "नए मीटर की लेन",
+          "confidence": 0.8789,
+          "saakshi": [
+            "missed initial_reading"
+          ],
+          "form": [
+            "missed initial_reading"
+          ]
+        },
+        {
+          "id": "n15",
+          "transcript": "सेल नंबर फाउट फाउट दो सौ एक सौ",
+          "confidence": 0.7685,
+          "saakshi": [
+            "missed seal_number"
+          ],
+          "form": [
+            "missed seal_number"
+          ]
+        },
+        {
+          "id": "n16",
+          "transcript": "पोल्टेज",
+          "confidence": 0.7669,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n17",
+          "transcript": "बोलते है जो शो करती शो",
+          "confidence": 0.6835,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n18",
+          "transcript": "बोलते",
+          "confidence": 0.8827,
+          "saakshi": [
+            "missed voltage"
+          ],
+          "form": [
+            "missed voltage"
+          ]
+        },
+        {
+          "id": "n19",
+          "transcript": "सप्राई चालू है",
+          "confidence": 0.9667,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n20",
+          "transcript": "अभी नहीं",
+          "confidence": 0.9137,
+          "saakshi": [],
+          "form": [
+            "missed supply_restored"
+          ]
+        },
+        {
+          "id": "n21",
+          "transcript": "पकी",
+          "confidence": 0.7275,
+          "saakshi": [
+            "missed roof_type"
+          ],
+          "form": [
+            "missed roof_type"
+          ]
+        },
+        {
+          "id": "n22",
+          "transcript": "इनकी चादर वाली",
+          "confidence": 0.9644,
+          "saakshi": [
+            "missed roof_type"
+          ],
+          "form": [
+            "missed roof_type"
+          ]
+        },
+        {
+          "id": "n23",
+          "transcript": "लंबाई सात मीटर और चौडाई पाँच मीटर",
+          "confidence": 0.8667,
+          "saakshi": [],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n24",
+          "transcript": "लंबाई कोई दरार साढ़े पांच मीटर और चौडाई चार मीटर",
+          "confidence": 0.8963,
+          "saakshi": [
+            "spurious roof_cracks=true"
+          ],
+          "form": [
+            "missed shadow_free_length_m",
+            "missed shadow_free_width_m"
+          ]
+        },
+        {
+          "id": "n25",
+          "transcript": "कोई छाया नहीं",
+          "confidence": 0.9009,
+          "saakshi": [],
+          "form": [
+            "missed shading_seen"
+          ]
+        },
+        {
+          "id": "n26",
+          "transcript": "छत में कोई तरह नहीं",
+          "confidence": 0.9502,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": []
+        },
+        {
+          "id": "n27",
+          "transcript": "कोने में एक पतलीदरार",
+          "confidence": 0.8542,
+          "saakshi": [
+            "missed roof_cracks"
+          ],
+          "form": [
+            "missed roof_cracks"
+          ]
+        },
+        {
+          "id": "n28",
+          "transcript": "सेक्शन लोड तीन",
+          "confidence": 0.8048,
+          "saakshi": [],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        },
+        {
+          "id": "n29",
+          "transcript": "बिल पर लोग दो किलो वाट लिखा",
+          "confidence": 0.7887,
+          "saakshi": [
+            "missed sanctioned_load_bill"
+          ],
+          "form": [
+            "missed sanctioned_load_bill"
+          ]
+        }
+      ]
+    }
+  ],
+  "markdown": "32 Devanagari worker utterances spoken by a synthetic Hindi voice (facebook/mms-tts-hin), mixed with synthetic street noise (synthetic street: engine rumble (brown noise 30-600 Hz, swelling), two-tone horns about every 2 s at half weight, babble of three other synthetic voices at 0.7 weight; mixed at the stated signal-to-noise ratio), transcribed by vasista22/whisper-hindi-small on CPU. Each transcript then goes through a real copilot session carrying the recogniser's own confidence, and through the generic voice form.\n\n| Condition | Values | Saakshi correct | Wrong, read back to worker | Wrong, stored silently | of which a photo also witnesses | Voice form correct | Voice form wrong, stored silently | Conclusions routed | Median recogniser confidence | Transcript character error |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| Clean synthetic speech | 29 | 13 (44.8%) | 3 | 1 | 1 | 4 (13.8%) | 6 | 3 of 5 | 0.93 | 17.2% |\n| Street noise, 10 dB SNR | 29 | 12 (41.4%) | 4 | 1 | 0 | 4 (13.8%) | 6 | 3 of 5 | 0.91 | 23.8% |\n| Street noise, 5 dB SNR | 29 | 12 (41.4%) | 2 | 0 | 0 | 3 (10.3%) | 5 | 3 of 5 | 0.91 | 31% |\n| Street noise, 0 dB SNR | 29 | 11 (37.9%) | 3 | 2 | 2 | 2 (6.9%) | 4 | 3 of 5 | 0.87 | 40.2% |\n\nCharacter error counts a number written as digits (\"230\") against the spoken words as an error, so it overstates how much meaning was lost; the value columns are what matters. A value stored silently on a field that a photo also witnesses (serials, readings, seal) meets the photo reading in a full visit and becomes a conflict, not a fact."
+}

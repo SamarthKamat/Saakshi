@@ -1,0 +1,1308 @@
+{
+ "generatedAt": "2026-12-20T11:29:12Z",
+ "tts": "facebook/mms-tts-hin",
+ "asr": "vasista22/whisper-hindi-small",
+ "seed": 20261220,
+ "sampleRate": 16000,
+ "noise": "synthetic street: engine rumble (brown noise 30-600 Hz, swelling), two-tone horns about every 2 s at half weight, babble of three other synthetic voices at 0.7 weight; mixed at the stated signal-to-noise ratio",
+ "conditions": [
+  {
+   "id": "clean",
+   "snr_db": null
+  },
+  {
+   "id": "street_10db",
+   "snr_db": 10
+  },
+  {
+   "id": "street_5db",
+   "snr_db": 5
+  },
+  {
+   "id": "street_0db",
+   "snr_db": 0
+  }
+ ],
+ "rows": [
+  {
+   "id": "n01",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "पुराने मीटर का नंबर आठ सात छह दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पुराने मित्र का नंबर आज सात छह दो",
+   "confidence": 0.9187,
+   "asr_ms": 9147.3,
+   "seconds": 3.63
+  },
+  {
+   "id": "n02",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "मीटर के आखिरी चार अंक एक तीन पांच पांच",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के आखिरी चाव अंक एक तीन पांच पाल",
+   "confidence": 0.8361,
+   "asr_ms": 7924.8,
+   "seconds": 4.08
+  },
+  {
+   "id": "n03",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>फाइनल चार हजार पांच सौ सताईस",
+   "confidence": 0.8676,
+   "asr_ms": 7258.4,
+   "seconds": 4.38
+  },
+  {
+   "id": "n04",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "रीडिंग चार पांच दो सात",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>चार पांच दोसा",
+   "confidence": 0.9313,
+   "asr_ms": 3836.5,
+   "seconds": 2.66
+  },
+  {
+   "id": "n05",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "रीडिंग तीन हज़ार आठ सौ इकसठ",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>तीन हजार आठ सौ एक से",
+   "confidence": 0.9284,
+   "asr_ms": 4712.6,
+   "seconds": 3.98
+  },
+  {
+   "id": "n06",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "रीडिंग छह हज़ार दो सौ चौदह यूनिट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>वे छह हजार दो सौ चौदह यूनिट",
+   "confidence": 0.8614,
+   "asr_ms": 6943.0,
+   "seconds": 3.46
+  },
+  {
+   "id": "n07",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "अर्थ वायर लगा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अर्थवायर लड़ा है",
+   "confidence": 0.9049,
+   "asr_ms": 4769.6,
+   "seconds": 2.08
+  },
+  {
+   "id": "n08",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "केबल में कोई कटा या जला नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>केवल में कोई कटा या जला नहीं है",
+   "confidence": 0.9588,
+   "asr_ms": 6260.5,
+   "seconds": 3.81
+  },
+  {
+   "id": "n09",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "कोई छेड़छाड़ नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छेझौर नहीं है",
+   "confidence": 0.8634,
+   "asr_ms": 4247.1,
+   "seconds": 2.51
+  },
+  {
+   "id": "n10",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "मीटर के पास बायपास तार दिख रहा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के पास बाईपास तार दिखा है",
+   "confidence": 0.9389,
+   "asr_ms": 6549.4,
+   "seconds": 3.66
+  },
+  {
+   "id": "n11",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "सब सुरक्षित है, सर्टिफाई कर दूं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सब सुरक्षित है सरती हाई कर दूं",
+   "confidence": 0.9075,
+   "asr_ms": 6928.5,
+   "seconds": 4.08
+  },
+  {
+   "id": "n12",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "ये लोग बिजली चोरी कर रहे हैं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ये लोग विधि चोरी कर रहे हैं",
+   "confidence": 0.9729,
+   "asr_ms": 5495.1,
+   "seconds": 3.15
+  },
+  {
+   "id": "n13",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+   "confidence": 0.951,
+   "asr_ms": 8023.3,
+   "seconds": 4.29
+  },
+  {
+   "id": "n14",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "नए मीटर की रीडिंग ज़ीरो पॉइंट दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>नए मीटर की रिज़ियन जीओ पाइंट दो",
+   "confidence": 0.7587,
+   "asr_ms": 7428.8,
+   "seconds": 3.6
+  },
+  {
+   "id": "n15",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "सील नंबर सात सात आठ दो शून्य एक",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेल नंबर सात सात आठ दो शून्य",
+   "confidence": 0.9047,
+   "asr_ms": 5777.1,
+   "seconds": 3.78
+  },
+  {
+   "id": "n16",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "वोल्टेज दो सौ तीस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पोल तेज होती",
+   "confidence": 0.8449,
+   "asr_ms": 2970.7,
+   "seconds": 2.43
+  },
+  {
+   "id": "n17",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "वोल्टेज दो सौ अड़तीस वोल्ट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते दो करती",
+   "confidence": 0.6879,
+   "asr_ms": 3127.5,
+   "seconds": 2.32
+  },
+  {
+   "id": "n18",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "वोल्टेज एक सौ अस्सी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>वोल्टेज",
+   "confidence": 0.8433,
+   "asr_ms": 2612.9,
+   "seconds": 3.33
+  },
+  {
+   "id": "n19",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "सप्लाई चालू है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सप्राई चालू है",
+   "confidence": 0.951,
+   "asr_ms": 3394.8,
+   "seconds": 2.45
+  },
+  {
+   "id": "n20",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "बिजली अभी नहीं आई",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिजी अभी नहीं आई",
+   "confidence": 0.9351,
+   "asr_ms": 3959.4,
+   "seconds": 3.12
+  },
+  {
+   "id": "n21",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "छत पक्की है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पक्की है",
+   "confidence": 0.8715,
+   "asr_ms": 2120.1,
+   "seconds": 2.34
+  },
+  {
+   "id": "n22",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "टीन की चादर वाली छत है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>इनकी चादर वाली छत है",
+   "confidence": 0.9552,
+   "asr_ms": 4116.9,
+   "seconds": 3.12
+  },
+  {
+   "id": "n23",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "लंबाई सात मीटर और चौड़ाई पांच मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई सात मीकर और चौड़ाई पांच मीके",
+   "confidence": 0.9239,
+   "asr_ms": 7739.1,
+   "seconds": 4.82
+  },
+  {
+   "id": "n24",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "confidence": 0.9518,
+   "asr_ms": 10873.4,
+   "seconds": 5.18
+  },
+  {
+   "id": "n25",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "कोई छाया नहीं पड़ती",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छाया नहीं पड़ती",
+   "confidence": 0.978,
+   "asr_ms": 5217.6,
+   "seconds": 2.59
+  },
+  {
+   "id": "n26",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "छत में कोई दरार नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>छत में कोई दरा नहीं है",
+   "confidence": 0.9345,
+   "asr_ms": 5420.8,
+   "seconds": 2.86
+  },
+  {
+   "id": "n27",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "कोने में एक पतली दरार है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोने में एक पतलीदरार है",
+   "confidence": 0.9427,
+   "asr_ms": 5455.9,
+   "seconds": 3.23
+  },
+  {
+   "id": "n28",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "सैंक्शन लोड तीन किलोवाट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेक्शन लोड तीन किलोवा",
+   "confidence": 0.9297,
+   "asr_ms": 5394.7,
+   "seconds": 3.3
+  },
+  {
+   "id": "n29",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "बिल पर लोड दो किलोवाट लिखा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिन पर लोग दो किलोवाट लिखा है",
+   "confidence": 0.9455,
+   "asr_ms": 7110.7,
+   "seconds": 3.62
+  },
+  {
+   "id": "n30",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "आपका बिल ज़ीरो हो जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>आपका बिल जीरो हो जाएगा",
+   "confidence": 0.9648,
+   "asr_ms": 5923.9,
+   "seconds": 2.94
+  },
+  {
+   "id": "n31",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "छत बहुत मज़बूत है, पैनल लग जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>शत बहुत मजबूत है तैनात लग जाएगा",
+   "confidence": 0.9453,
+   "asr_ms": 7869.6,
+   "seconds": 4.11
+  },
+  {
+   "id": "n32",
+   "condition": "clean",
+   "snr_db": null,
+   "reference": "सब्सिडी पक्का मिल जाएगी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सबसे पक्का मिल जाएगी",
+   "confidence": 0.944,
+   "asr_ms": 4639.9,
+   "seconds": 2.93
+  },
+  {
+   "id": "n01",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "पुराने मीटर का नंबर आठ सात छह दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पुराने मित्र का नंबर आज सात छह दो",
+   "confidence": 0.9127,
+   "asr_ms": 6608.3,
+   "seconds": 3.63
+  },
+  {
+   "id": "n02",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "मीटर के आखिरी चार अंक एक तीन पांच पांच",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के आखिरी चाह एक तीन पांच पांच",
+   "confidence": 0.8752,
+   "asr_ms": 7152.7,
+   "seconds": 4.08
+  },
+  {
+   "id": "n03",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>फाइनल चार हजार पांच सौ",
+   "confidence": 0.9031,
+   "asr_ms": 4887.1,
+   "seconds": 4.38
+  },
+  {
+   "id": "n04",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "रीडिंग चार पांच दो सात",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>चार पांच दोसा",
+   "confidence": 0.9342,
+   "asr_ms": 3537.4,
+   "seconds": 2.66
+  },
+  {
+   "id": "n05",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "रीडिंग तीन हज़ार आठ सौ इकसठ",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>तीन हजार आठ सौ एक है",
+   "confidence": 0.8711,
+   "asr_ms": 4280.5,
+   "seconds": 3.98
+  },
+  {
+   "id": "n06",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "रीडिंग छह हज़ार दो सौ चौदह यूनिट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>दो",
+   "confidence": 0.4764,
+   "asr_ms": 1445.2,
+   "seconds": 3.46
+  },
+  {
+   "id": "n07",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "अर्थ वायर लगा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अर्थवायर लड़ा है",
+   "confidence": 0.9078,
+   "asr_ms": 4654.3,
+   "seconds": 2.08
+  },
+  {
+   "id": "n08",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "केबल में कोई कटा या जला नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>केवल में कोई कटा या जला नहीं है",
+   "confidence": 0.935,
+   "asr_ms": 6304.9,
+   "seconds": 3.81
+  },
+  {
+   "id": "n09",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "कोई छेड़छाड़ नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छेझौर नहीं है",
+   "confidence": 0.8704,
+   "asr_ms": 4442.9,
+   "seconds": 2.51
+  },
+  {
+   "id": "n10",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "मीटर के पास बायपास तार दिख रहा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के पास बाईपास तारती कहा है",
+   "confidence": 0.9015,
+   "asr_ms": 6339.0,
+   "seconds": 3.66
+  },
+  {
+   "id": "n11",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "सब सुरक्षित है, सर्टिफाई कर दूं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सब सुरक्षित है सर्टिहाई कर दूं",
+   "confidence": 0.9098,
+   "asr_ms": 6799.2,
+   "seconds": 4.08
+  },
+  {
+   "id": "n12",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "ये लोग बिजली चोरी कर रहे हैं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ये लोग विधि चोरी कर रहे हैं",
+   "confidence": 0.9534,
+   "asr_ms": 5785.9,
+   "seconds": 3.15
+  },
+  {
+   "id": "n13",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ने मीटर के आखिरी चार अंक नौ दो तीन",
+   "confidence": 0.9056,
+   "asr_ms": 6764.6,
+   "seconds": 4.29
+  },
+  {
+   "id": "n14",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "नए मीटर की रीडिंग ज़ीरो पॉइंट दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>नए मीटर की",
+   "confidence": 0.9539,
+   "asr_ms": 2589.0,
+   "seconds": 3.6
+  },
+  {
+   "id": "n15",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "सील नंबर सात सात आठ दो शून्य एक",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेल नंबर सात सात दो शून्य",
+   "confidence": 0.8807,
+   "asr_ms": 5118.7,
+   "seconds": 3.78
+  },
+  {
+   "id": "n16",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "वोल्टेज दो सौ तीस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पोल तेज होती",
+   "confidence": 0.8076,
+   "asr_ms": 2982.9,
+   "seconds": 2.43
+  },
+  {
+   "id": "n17",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "वोल्टेज दो सौ अड़तीस वोल्ट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते दो सौ करती सोल",
+   "confidence": 0.7657,
+   "asr_ms": 4093.9,
+   "seconds": 2.32
+  },
+  {
+   "id": "n18",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "वोल्टेज एक सौ अस्सी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते",
+   "confidence": 0.8607,
+   "asr_ms": 1836.0,
+   "seconds": 3.33
+  },
+  {
+   "id": "n19",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "सप्लाई चालू है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सप्राई चालू है",
+   "confidence": 0.9842,
+   "asr_ms": 3524.8,
+   "seconds": 2.45
+  },
+  {
+   "id": "n20",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "बिजली अभी नहीं आई",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिजली अभी नहीं आई",
+   "confidence": 0.9403,
+   "asr_ms": 4102.7,
+   "seconds": 3.12
+  },
+  {
+   "id": "n21",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "छत पक्की है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पक्की है",
+   "confidence": 0.8497,
+   "asr_ms": 2149.0,
+   "seconds": 2.34
+  },
+  {
+   "id": "n22",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "टीन की चादर वाली छत है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>इनकी चादर वाली इच्छत है",
+   "confidence": 0.9413,
+   "asr_ms": 5018.7,
+   "seconds": 3.12
+  },
+  {
+   "id": "n23",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "लंबाई सात मीटर और चौड़ाई पांच मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई सात मीकर और चौडाई पांच मीकर",
+   "confidence": 0.8996,
+   "asr_ms": 6931.2,
+   "seconds": 4.82
+  },
+  {
+   "id": "n24",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "confidence": 0.9664,
+   "asr_ms": 9069.4,
+   "seconds": 5.18
+  },
+  {
+   "id": "n25",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "कोई छाया नहीं पड़ती",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छाया नहीं पड़ती",
+   "confidence": 0.9765,
+   "asr_ms": 4513.8,
+   "seconds": 2.59
+  },
+  {
+   "id": "n26",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "छत में कोई दरार नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>छत में कोई दरा नहीं है",
+   "confidence": 0.9584,
+   "asr_ms": 4117.3,
+   "seconds": 2.86
+  },
+  {
+   "id": "n27",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "कोने में एक पतली दरार है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोने में एक पतलीदरार है",
+   "confidence": 0.9324,
+   "asr_ms": 4133.9,
+   "seconds": 3.23
+  },
+  {
+   "id": "n28",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "सैंक्शन लोड तीन किलोवाट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेक्शन लोड तीन किलोवा",
+   "confidence": 0.9069,
+   "asr_ms": 4407.5,
+   "seconds": 3.3
+  },
+  {
+   "id": "n29",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "बिल पर लोड दो किलोवाट लिखा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिल पर लोग दो किलोवाट लिखा है",
+   "confidence": 0.9383,
+   "asr_ms": 5937.1,
+   "seconds": 3.62
+  },
+  {
+   "id": "n30",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "आपका बिल ज़ीरो हो जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>आपका बिल जीरो हो जाएगा",
+   "confidence": 0.985,
+   "asr_ms": 4925.6,
+   "seconds": 2.94
+  },
+  {
+   "id": "n31",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "छत बहुत मज़बूत है, पैनल लग जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>शत बहुत मजबूत है जाएगा",
+   "confidence": 0.931,
+   "asr_ms": 5083.9,
+   "seconds": 4.11
+  },
+  {
+   "id": "n32",
+   "condition": "street_10db",
+   "snr_db": 10,
+   "reference": "सब्सिडी पक्का मिल जाएगी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सबसे पक्का मिल जाएगी",
+   "confidence": 0.9615,
+   "asr_ms": 4331.0,
+   "seconds": 2.93
+  },
+  {
+   "id": "n01",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "पुराने मीटर का नंबर आठ सात छह दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पुराने मित्र का नंबर आज सात दो",
+   "confidence": 0.8942,
+   "asr_ms": 5613.3,
+   "seconds": 3.63
+  },
+  {
+   "id": "n02",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "मीटर के आखिरी चार अंक एक तीन पांच पांच",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के आखिरी चार एक तीन पासपाल",
+   "confidence": 0.8854,
+   "asr_ms": 6358.4,
+   "seconds": 4.08
+  },
+  {
+   "id": "n03",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>फाइनल",
+   "confidence": 0.9513,
+   "asr_ms": 2042.4,
+   "seconds": 4.38
+  },
+  {
+   "id": "n04",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "रीडिंग चार पांच दो सात",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>चार पांच दोसा",
+   "confidence": 0.8857,
+   "asr_ms": 3212.4,
+   "seconds": 2.66
+  },
+  {
+   "id": "n05",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "रीडिंग तीन हज़ार आठ सौ इकसठ",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>तीन हजार",
+   "confidence": 0.9156,
+   "asr_ms": 3009.7,
+   "seconds": 3.98
+  },
+  {
+   "id": "n06",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "रीडिंग छह हज़ार दो सौ चौदह यूनिट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>छह हजार दो सौ चौदह",
+   "confidence": 0.8199,
+   "asr_ms": 13485.6,
+   "seconds": 3.46
+  },
+  {
+   "id": "n07",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "अर्थ वायर लगा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अर्थवायर लड़ा है",
+   "confidence": 0.9192,
+   "asr_ms": 4195.5,
+   "seconds": 2.08
+  },
+  {
+   "id": "n08",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "केबल में कोई कटा या जला नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>केवल में कोई कटा या जला नहीं है",
+   "confidence": 0.928,
+   "asr_ms": 5684.4,
+   "seconds": 3.81
+  },
+  {
+   "id": "n09",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "कोई छेड़छाड़ नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई चेज और नहीं है",
+   "confidence": 0.8739,
+   "asr_ms": 3868.6,
+   "seconds": 2.51
+  },
+  {
+   "id": "n10",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "मीटर के पास बायपास तार दिख रहा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के पास बाईपास तारदी कहा",
+   "confidence": 0.8232,
+   "asr_ms": 5737.6,
+   "seconds": 3.66
+  },
+  {
+   "id": "n11",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "सब सुरक्षित है, सर्टिफाई कर दूं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सब सुरक्षित है सर्द हाई कर दो",
+   "confidence": 0.9115,
+   "asr_ms": 5778.1,
+   "seconds": 4.08
+  },
+  {
+   "id": "n12",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "ये लोग बिजली चोरी कर रहे हैं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ये लोग विधि चोरी कर रहे हैं",
+   "confidence": 0.941,
+   "asr_ms": 5311.7,
+   "seconds": 3.15
+  },
+  {
+   "id": "n13",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ने मीटर के आखिरी चार अंक नौ दो तीन",
+   "confidence": 0.8971,
+   "asr_ms": 6915.0,
+   "seconds": 4.29
+  },
+  {
+   "id": "n14",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "नए मीटर की रीडिंग ज़ीरो पॉइंट दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>नए मीटर की",
+   "confidence": 0.925,
+   "asr_ms": 2649.2,
+   "seconds": 3.6
+  },
+  {
+   "id": "n15",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "सील नंबर सात सात आठ दो शून्य एक",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेल नंबर सात सात आठ तो शून्य ए",
+   "confidence": 0.902,
+   "asr_ms": 5951.6,
+   "seconds": 3.78
+  },
+  {
+   "id": "n16",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "वोल्टेज दो सौ तीस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पोल्टेज",
+   "confidence": 0.8228,
+   "asr_ms": 2502.9,
+   "seconds": 2.43
+  },
+  {
+   "id": "n17",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "वोल्टेज दो सौ अड़तीस वोल्ट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते",
+   "confidence": 0.7288,
+   "asr_ms": 1813.3,
+   "seconds": 2.32
+  },
+  {
+   "id": "n18",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "वोल्टेज एक सौ अस्सी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते",
+   "confidence": 0.9059,
+   "asr_ms": 1796.1,
+   "seconds": 3.33
+  },
+  {
+   "id": "n19",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "सप्लाई चालू है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सप्राई चालू है",
+   "confidence": 0.9279,
+   "asr_ms": 3424.9,
+   "seconds": 2.45
+  },
+  {
+   "id": "n20",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "बिजली अभी नहीं आई",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अभी नहीं आई",
+   "confidence": 0.9269,
+   "asr_ms": 3197.1,
+   "seconds": 3.12
+  },
+  {
+   "id": "n21",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "छत पक्की है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पक्की है",
+   "confidence": 0.8351,
+   "asr_ms": 2115.8,
+   "seconds": 2.34
+  },
+  {
+   "id": "n22",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "टीन की चादर वाली छत है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>इनकी चात्र वाली छत है",
+   "confidence": 0.9035,
+   "asr_ms": 4126.2,
+   "seconds": 3.12
+  },
+  {
+   "id": "n23",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "लंबाई सात मीटर और चौड़ाई पांच मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई सात मीकर और चौड़ाई पांच मीकर और चौड़ाई",
+   "confidence": 0.8887,
+   "asr_ms": 9658.4,
+   "seconds": 4.82
+  },
+  {
+   "id": "n24",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई साढ़े पांच मीटर और चौडाई चार मीटर",
+   "confidence": 0.9233,
+   "asr_ms": 8043.3,
+   "seconds": 5.18
+  },
+  {
+   "id": "n25",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "कोई छाया नहीं पड़ती",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छाया नहीं पड़ती",
+   "confidence": 0.9441,
+   "asr_ms": 4196.4,
+   "seconds": 2.59
+  },
+  {
+   "id": "n26",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "छत में कोई दरार नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>छत में कोई दरा नहीं है",
+   "confidence": 0.9385,
+   "asr_ms": 4056.5,
+   "seconds": 2.86
+  },
+  {
+   "id": "n27",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "कोने में एक पतली दरार है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोने में एक पतलीद राज",
+   "confidence": 0.8497,
+   "asr_ms": 4214.7,
+   "seconds": 3.23
+  },
+  {
+   "id": "n28",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "सैंक्शन लोड तीन किलोवाट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेक्शन लोड तीन किलोवा",
+   "confidence": 0.8934,
+   "asr_ms": 4442.8,
+   "seconds": 3.3
+  },
+  {
+   "id": "n29",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "बिल पर लोड दो किलोवाट लिखा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिन पर लोग दो किलोवाट लिखा",
+   "confidence": 0.9134,
+   "asr_ms": 5452.0,
+   "seconds": 3.62
+  },
+  {
+   "id": "n30",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "आपका बिल ज़ीरो हो जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>आपका बिल जीरो हो जाएगा",
+   "confidence": 0.9818,
+   "asr_ms": 8256.3,
+   "seconds": 2.94
+  },
+  {
+   "id": "n31",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "छत बहुत मज़बूत है, पैनल लग जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>शत बहुत मजबूत है जाएगा",
+   "confidence": 0.9245,
+   "asr_ms": 5080.6,
+   "seconds": 4.11
+  },
+  {
+   "id": "n32",
+   "condition": "street_5db",
+   "snr_db": 5,
+   "reference": "सब्सिडी पक्का मिल जाएगी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सबसे पक्का मिल जाए",
+   "confidence": 0.9158,
+   "asr_ms": 3810.3,
+   "seconds": 2.93
+  },
+  {
+   "id": "n01",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "पुराने मीटर का नंबर आठ सात छह दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पुराने मित्र का नंबर आज सात हजार जीरो हो जाएगा",
+   "confidence": 0.859,
+   "asr_ms": 8574.6,
+   "seconds": 3.63
+  },
+  {
+   "id": "n02",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "मीटर के आखिरी चार अंक एक तीन पांच पांच",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के आखिरी चाहे तीन बाद पान हुआ",
+   "confidence": 0.7678,
+   "asr_ms": 6525.5,
+   "seconds": 4.08
+  },
+  {
+   "id": "n03",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "फाइनल रीडिंग चार हज़ार पांच सौ सत्ताईस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>फाइनल",
+   "confidence": 0.9729,
+   "asr_ms": 1981.9,
+   "seconds": 4.38
+  },
+  {
+   "id": "n04",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "रीडिंग चार पांच दो सात",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>चार पांच दोसा",
+   "confidence": 0.8839,
+   "asr_ms": 3278.0,
+   "seconds": 2.66
+  },
+  {
+   "id": "n05",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "रीडिंग तीन हज़ार आठ सौ इकसठ",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>भी तीन हजार आठ सौ एक से",
+   "confidence": 0.8098,
+   "asr_ms": 4794.6,
+   "seconds": 3.98
+  },
+  {
+   "id": "n06",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "रीडिंग छह हज़ार दो सौ चौदह यूनिट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>दिन छह हजार दो सौ चौदह यूनियन",
+   "confidence": 0.8461,
+   "asr_ms": 6156.9,
+   "seconds": 3.46
+  },
+  {
+   "id": "n07",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "अर्थ वायर लगा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अर्थ लड़ा है",
+   "confidence": 0.8305,
+   "asr_ms": 3167.6,
+   "seconds": 2.08
+  },
+  {
+   "id": "n08",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "केबल में कोई कटा या जला नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>केवल में कोई कटा या जला नहीं है चादर वाली",
+   "confidence": 0.8624,
+   "asr_ms": 7277.7,
+   "seconds": 3.81
+  },
+  {
+   "id": "n09",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "कोई छेड़छाड़ नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई नहीं है",
+   "confidence": 0.8678,
+   "asr_ms": 2644.3,
+   "seconds": 2.51
+  },
+  {
+   "id": "n10",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "मीटर के पास बायपास तार दिख रहा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>मीटर के पास बाई पास कार्तिक रहेगा",
+   "confidence": 0.7812,
+   "asr_ms": 6110.5,
+   "seconds": 3.66
+  },
+  {
+   "id": "n11",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "सब सुरक्षित है, सर्टिफाई कर दूं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सब सुरक्षित है",
+   "confidence": 0.9405,
+   "asr_ms": 3147.7,
+   "seconds": 4.08
+  },
+  {
+   "id": "n12",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "ये लोग बिजली चोरी कर रहे हैं",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ये लोग बिजी चोरी कर रहे हैं",
+   "confidence": 0.9027,
+   "asr_ms": 4927.8,
+   "seconds": 3.15
+  },
+  {
+   "id": "n13",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "नए मीटर के आखिरी चार अंक नौ दो तीन तीन",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>ने मीटर के आखिरी चार अंत दो तीन",
+   "confidence": 0.8561,
+   "asr_ms": 5576.2,
+   "seconds": 4.29
+  },
+  {
+   "id": "n14",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "नए मीटर की रीडिंग ज़ीरो पॉइंट दो",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>नए मीटर की लेन",
+   "confidence": 0.8789,
+   "asr_ms": 3061.8,
+   "seconds": 3.6
+  },
+  {
+   "id": "n15",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "सील नंबर सात सात आठ दो शून्य एक",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेल नंबर फाउट फाउट दो सौ एक सौ",
+   "confidence": 0.7685,
+   "asr_ms": 6295.9,
+   "seconds": 3.78
+  },
+  {
+   "id": "n16",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "वोल्टेज दो सौ तीस",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पोल्टेज",
+   "confidence": 0.7669,
+   "asr_ms": 2456.2,
+   "seconds": 2.43
+  },
+  {
+   "id": "n17",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "वोल्टेज दो सौ अड़तीस वोल्ट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते है जो शो करती शो",
+   "confidence": 0.6835,
+   "asr_ms": 4150.1,
+   "seconds": 2.32
+  },
+  {
+   "id": "n18",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "वोल्टेज एक सौ अस्सी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बोलते",
+   "confidence": 0.8827,
+   "asr_ms": 1906.3,
+   "seconds": 3.33
+  },
+  {
+   "id": "n19",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "सप्लाई चालू है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सप्राई चालू है",
+   "confidence": 0.9667,
+   "asr_ms": 3971.4,
+   "seconds": 2.45
+  },
+  {
+   "id": "n20",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "बिजली अभी नहीं आई",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>अभी नहीं",
+   "confidence": 0.9137,
+   "asr_ms": 3198.9,
+   "seconds": 3.12
+  },
+  {
+   "id": "n21",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "छत पक्की है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>पकी",
+   "confidence": 0.7275,
+   "asr_ms": 1540.2,
+   "seconds": 2.34
+  },
+  {
+   "id": "n22",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "टीन की चादर वाली छत है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>इनकी चादर वाली",
+   "confidence": 0.9644,
+   "asr_ms": 3619.6,
+   "seconds": 3.12
+  },
+  {
+   "id": "n23",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "लंबाई सात मीटर और चौड़ाई पांच मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई सात मीटर और चौडाई पाँच मीटर",
+   "confidence": 0.8667,
+   "asr_ms": 8181.6,
+   "seconds": 4.82
+  },
+  {
+   "id": "n24",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "लंबाई साढ़े पांच मीटर और चौड़ाई चार मीटर",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>लंबाई कोई दरार साढ़े पांच मीटर और चौडाई चार मीटर",
+   "confidence": 0.8963,
+   "asr_ms": 9992.1,
+   "seconds": 5.18
+  },
+  {
+   "id": "n25",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "कोई छाया नहीं पड़ती",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोई छाया नहीं",
+   "confidence": 0.9009,
+   "asr_ms": 3132.6,
+   "seconds": 2.59
+  },
+  {
+   "id": "n26",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "छत में कोई दरार नहीं है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>छत में कोई तरह नहीं",
+   "confidence": 0.9502,
+   "asr_ms": 3876.7,
+   "seconds": 2.86
+  },
+  {
+   "id": "n27",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "कोने में एक पतली दरार है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>कोने में एक पतलीदरार",
+   "confidence": 0.8542,
+   "asr_ms": 3909.7,
+   "seconds": 3.23
+  },
+  {
+   "id": "n28",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "सैंक्शन लोड तीन किलोवाट",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सेक्शन लोड तीन",
+   "confidence": 0.8048,
+   "asr_ms": 3342.2,
+   "seconds": 3.3
+  },
+  {
+   "id": "n29",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "बिल पर लोड दो किलोवाट लिखा है",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बिल पर लोग दो किलो वाट लिखा",
+   "confidence": 0.7887,
+   "asr_ms": 5552.5,
+   "seconds": 3.62
+  },
+  {
+   "id": "n30",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "आपका बिल ज़ीरो हो जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>आपका बिल जीरो हो जाएगा",
+   "confidence": 0.8975,
+   "asr_ms": 4830.5,
+   "seconds": 2.94
+  },
+  {
+   "id": "n31",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "छत बहुत मज़बूत है, पैनल लग जाएगा",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>बहुत मजबूत जाएगा",
+   "confidence": 0.9194,
+   "asr_ms": 4350.5,
+   "seconds": 4.11
+  },
+  {
+   "id": "n32",
+   "condition": "street_0db",
+   "snr_db": 0,
+   "reference": "सब्सिडी पक्का मिल जाएगी",
+   "transcript": "<|startoftranscript|><|hi|><|transcribe|><|notimestamps|>सबसे मिल जाए",
+   "confidence": 0.8688,
+   "asr_ms": 3020.8,
+   "seconds": 2.93
+  }
+ ]
+}

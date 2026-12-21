@@ -1,0 +1,123 @@
+{
+ "sm_old_label.jpg": {
+  "req": "old_meter_label",
+  "truth": {
+   "old_meter_serial": "EM418762"
+  },
+  "note": "Old meter nameplate (Code128 barcode)"
+ },
+ "sm_wrong_label.jpg": {
+  "req": "old_meter_label",
+  "truth": {
+   "old_meter_serial": "EM901355"
+  },
+  "note": "Nameplate of a different meter (wrong address)"
+ },
+ "sm_old_display.jpg": {
+  "req": "old_meter_display",
+  "truth": {
+   "old_reading": 4527
+  },
+  "note": "Old meter LCD showing 04527 kWh"
+ },
+ "sm_old_display_blur.jpg": {
+  "req": "old_meter_display",
+  "truth": {
+   "old_reading": 4527
+  },
+  "note": "Same display, motion-blurred (stress)"
+ },
+ "sm_old_display_glare.jpg": {
+  "req": "old_meter_display",
+  "truth": {
+   "old_reading": 4527
+  },
+  "note": "Same display with glare (stress)"
+ },
+ "sm_old_display_dark.jpg": {
+  "req": "old_meter_display",
+  "truth": {
+   "old_reading": 4527
+  },
+  "note": "Same display in a dark meter room (stress)"
+ },
+ "sm_low_display.jpg": {
+  "req": "old_meter_display",
+  "truth": {
+   "old_reading": 3861
+  },
+  "note": "A reading below the last bill (unseen test)"
+ },
+ "sm_meter_board.jpg": {
+  "req": "meter_board",
+  "truth": {},
+  "note": "Meter board with service cable and earth wire"
+ },
+ "sm_new_meter.jpg": {
+  "req": "new_meter_photo",
+  "truth": {
+   "new_meter_serial": "SM24A019233",
+   "initial_reading": 0.2
+  },
+  "note": "Installed smart meter: barcode and LCD 0000.2"
+ },
+ "sm_new_meter_other.jpg": {
+  "req": "new_meter_photo",
+  "truth": {
+   "new_meter_serial": "SM24A019871",
+   "initial_reading": 0.0
+  },
+  "note": "A smart meter not allocated to this job (unseen test)"
+ },
+ "sm_seal.jpg": {
+  "req": "seal_photo",
+  "truth": {
+   "seal_number": "SL778201"
+  },
+  "note": "Seal with printed number and barcode"
+ },
+ "sm_seal_wrong_series.jpg": {
+  "req": "seal_photo",
+  "truth": {
+   "seal_number": "SL779455"
+  },
+  "note": "Seal from another installer series (unseen test)"
+ },
+ "sm_ack.jpg": {
+  "req": "consumer_ack",
+  "truth": {},
+  "note": "Signed acknowledgement slip"
+ },
+ "rs_roof_overview.jpg": {
+  "req": "roof_overview",
+  "truth": {},
+  "note": "Flat RCC roof with water tank"
+ },
+ "rs_roof_condition.jpg": {
+  "req": "roof_condition",
+  "truth": {},
+  "note": "Roof surface close-up with a hairline crack"
+ },
+ "rs_bill.jpg": {
+  "req": "electricity_bill",
+  "truth": {
+   "sanctioned_load_bill": 3.0
+  },
+  "note": "Electricity bill with QR code (load 3.0 kW)"
+ },
+ "rs_bill_2kw.jpg": {
+  "req": "electricity_bill",
+  "truth": {
+   "sanctioned_load_bill": 2.0
+  },
+  "note": "Bill showing 2.0 kW, different from the application (unseen test)"
+ },
+ "sm_new_meter_prev_job.jpg": {
+  "req": "new_meter_photo",
+  "truth": {
+   "new_meter_serial": "SM24A018766",
+   "initial_reading": 0.1
+  },
+  "note": "Installed-meter photo already submitted for job WO-2026-117355 (cross-job reuse test)"
+ }
+}

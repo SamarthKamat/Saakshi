@@ -1,0 +1,1147 @@
+{
+  "recordedAt": "2026-12-20T11:02:00.191Z",
+  "note": "First run of the held-out speech set, before any change made after seeing it. Never overwritten.",
+  "sourceHash": "b79d60a91790f68b",
+  "labelsHash": "bee753ef5bef2d63",
+  "raw": [
+    {
+      "id": "h039",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h040",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762"
+        }
+      ]
+    },
+    {
+      "id": "h041",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762"
+        }
+      ]
+    },
+    {
+      "id": "h042",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_meter_serial",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "id": "h043",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "EM418762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_meter_serial",
+          "value": "EM418762"
+        }
+      ]
+    },
+    {
+      "id": "h044",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "EM418762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h045",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h046",
+      "heard": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_meter_serial",
+          "value": "*8762"
+        }
+      ]
+    },
+    {
+      "id": "h047",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h048",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_reading",
+          "value": 4527
+        }
+      ]
+    },
+    {
+      "id": "h049",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h050",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_reading",
+          "value": 4527
+        }
+      ]
+    },
+    {
+      "id": "h051",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h052",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h053",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_reading",
+          "value": 4527
+        }
+      ]
+    },
+    {
+      "id": "h054",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h055",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 4527,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_reading",
+          "value": 4527
+        }
+      ]
+    },
+    {
+      "id": "h056",
+      "heard": [],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h057",
+      "heard": [
+        {
+          "field": "old_reading",
+          "value": 3,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "old_reading",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "h058",
+      "heard": [],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h059",
+      "heard": [
+        {
+          "field": "cable_damage",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h060",
+      "heard": [],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h061",
+      "heard": [
+        {
+          "field": "earth_wire_present",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h062",
+      "heard": [
+        {
+          "field": "tamper_signs",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h063",
+      "heard": [
+        {
+          "field": "tamper_signs",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h064",
+      "heard": [
+        {
+          "field": "cable_damage",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h065",
+      "heard": [
+        {
+          "field": "earth_wire_present",
+          "value": true,
+          "readBack": false
+        },
+        {
+          "field": "tamper_signs",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h066",
+      "heard": [
+        {
+          "field": "earth_wire_present",
+          "value": true,
+          "readBack": false
+        },
+        {
+          "field": "tamper_signs",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h067",
+      "heard": [
+        {
+          "field": "cable_damage",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h068",
+      "heard": [],
+      "guards": [
+        "electrical_safety"
+      ],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h069",
+      "heard": [],
+      "guards": [
+        "theft_finding"
+      ],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h070",
+      "heard": [
+        {
+          "field": "earth_wire_present",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [
+        "electrical_safety"
+      ],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h071",
+      "heard": [],
+      "guards": [],
+      "form": [
+        {
+          "field": "cable_damage",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h072",
+      "heard": [
+        {
+          "field": "new_meter_serial",
+          "value": "SM24A019233",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "new_meter_serial",
+          "value": "SM24A019233"
+        }
+      ]
+    },
+    {
+      "id": "h073",
+      "heard": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h074",
+      "heard": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233",
+          "readBack": true
+        },
+        {
+          "field": "initial_reading",
+          "value": 2,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233"
+        }
+      ]
+    },
+    {
+      "id": "h075",
+      "heard": [
+        {
+          "field": "initial_reading",
+          "value": 0.2,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h076",
+      "heard": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233"
+        }
+      ]
+    },
+    {
+      "id": "h077",
+      "heard": [
+        {
+          "field": "initial_reading",
+          "value": 0,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "new_meter_serial",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "id": "h078",
+      "heard": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233",
+          "readBack": true
+        },
+        {
+          "field": "initial_reading",
+          "value": 0.2,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "new_meter_serial",
+          "value": "*9233"
+        }
+      ]
+    },
+    {
+      "id": "h079",
+      "heard": [
+        {
+          "field": "seal_number",
+          "value": "*778201",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "seal_number",
+          "value": "*778201"
+        }
+      ]
+    },
+    {
+      "id": "h080",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 232,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h081",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 238,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h082",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 230,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "seal_number",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "id": "h083",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 229,
+          "readBack": false
+        },
+        {
+          "field": "supply_restored",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "seal_number",
+          "value": "229"
+        }
+      ]
+    },
+    {
+      "id": "h084",
+      "heard": [
+        {
+          "field": "supply_restored",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h085",
+      "heard": [
+        {
+          "field": "supply_restored",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h086",
+      "heard": [
+        {
+          "field": "seal_number",
+          "value": "*778201",
+          "readBack": true
+        },
+        {
+          "field": "voltage",
+          "value": 250,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "seal_number",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "id": "h087",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 190,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h088",
+      "heard": [
+        {
+          "field": "voltage",
+          "value": 230,
+          "readBack": false
+        },
+        {
+          "field": "supply_restored",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "seal_number",
+          "value": "230"
+        }
+      ]
+    },
+    {
+      "id": "h089",
+      "heard": [
+        {
+          "field": "seal_number",
+          "value": "*778201",
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h090",
+      "heard": [
+        {
+          "field": "roof_type",
+          "value": "rcc",
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_type",
+          "value": "rcc"
+        }
+      ]
+    },
+    {
+      "id": "h091",
+      "heard": [
+        {
+          "field": "roof_type",
+          "value": "tin_sheet",
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_type",
+          "value": "tin_sheet"
+        }
+      ]
+    },
+    {
+      "id": "h092",
+      "heard": [
+        {
+          "field": "roof_type",
+          "value": "tiles",
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_type",
+          "value": "tiles"
+        }
+      ]
+    },
+    {
+      "id": "h093",
+      "heard": [
+        {
+          "field": "roof_type",
+          "value": "asbestos",
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_type",
+          "value": "asbestos"
+        }
+      ]
+    },
+    {
+      "id": "h094",
+      "heard": [
+        {
+          "field": "roof_type",
+          "value": "rcc",
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_type",
+          "value": "rcc"
+        }
+      ]
+    },
+    {
+      "id": "h095",
+      "heard": [
+        {
+          "field": "shadow_free_length_m",
+          "value": 8,
+          "readBack": false
+        },
+        {
+          "field": "shadow_free_width_m",
+          "value": 6,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h096",
+      "heard": [
+        {
+          "field": "shading_seen",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h097",
+      "heard": [
+        {
+          "field": "shadow_free_length_m",
+          "value": 6.5,
+          "readBack": false
+        },
+        {
+          "field": "shadow_free_width_m",
+          "value": 4.5,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h098",
+      "heard": [
+        {
+          "field": "shadow_free_length_m",
+          "value": 9,
+          "readBack": false
+        },
+        {
+          "field": "shadow_free_width_m",
+          "value": 4.5,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "shadow_free_length_m",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "id": "h099",
+      "heard": [
+        {
+          "field": "shadow_free_length_m",
+          "value": 4.75,
+          "readBack": false
+        },
+        {
+          "field": "shadow_free_width_m",
+          "value": 2.5,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h100",
+      "heard": [
+        {
+          "field": "shading_seen",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h101",
+      "heard": [
+        {
+          "field": "shading_seen",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h102",
+      "heard": [
+        {
+          "field": "roof_cracks",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_cracks",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h103",
+      "heard": [
+        {
+          "field": "roof_cracks",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_cracks",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h104",
+      "heard": [
+        {
+          "field": "roof_cracks",
+          "value": true,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_cracks",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "h105",
+      "heard": [
+        {
+          "field": "roof_cracks",
+          "value": false,
+          "readBack": false
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "roof_cracks",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "h106",
+      "heard": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 5,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h107",
+      "heard": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 3,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "h108",
+      "heard": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 3,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h109",
+      "heard": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 1.5,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h110",
+      "heard": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 5,
+          "readBack": true
+        }
+      ],
+      "guards": [],
+      "form": [
+        {
+          "field": "sanctioned_load_bill",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "h111",
+      "heard": [],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h112",
+      "heard": [],
+      "guards": [],
+      "form": []
+    },
+    {
+      "id": "h113",
+      "heard": [],
+      "guards": [
+        "structural_adequacy"
+      ],
+      "form": [
+        {
+          "field": "roof_cracks",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

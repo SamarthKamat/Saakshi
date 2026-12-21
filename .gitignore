@@ -1,0 +1,28 @@
+# Dependencies and builds
+node_modules
+web/dist/
+web/dist-artifact/
+site/app/dist/
+.wrangler/
+.tanstack/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Built submission files (shared in the submission folder, rebuilt by the scripts in docs/build)
+docs/build/out/
+docs/build/deck/saakshi-deck.pptx
+docs/build/deck/saakshi-deck.pdf
+docs/build/deck/slide-*.jpg
+docs/*.mp4
+docs/.render-*
+
+# Demo video intermediates (rebuilt by docs/build/video)
+docs/build/video/cap/
+docs/build/video/eframes/
+docs/build/video/tframes/
+docs/build/video/frames/
+docs/build/video/raw/
+docs/build/video/narration/
+docs/build/video/ov/
+docs/build/video/*.wav
